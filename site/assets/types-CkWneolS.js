@@ -1,9 +1,9 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/rust-crypto-BOC-Z_00.js","assets/defineProperty-Df_FyI5P.js","assets/events-CLlx15qY.js","assets/chunk-Dmt67uKV.js"])))=>i.map(i=>d[i]);
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/rust-crypto-BwKKB3Bc.js","assets/defineProperty-Df_FyI5P.js","assets/events-CLlx15qY.js","assets/chunk-Dmt67uKV.js"])))=>i.map(i=>d[i]);
 import { a as e, n as t, r as n, s as r, t as i } from "./chunk-Dmt67uKV.js";
 import { t as a } from "./preload-helper-DhKjosWM.js";
 import { t as o } from "./defineProperty-Df_FyI5P.js";
 import { t as s } from "./events-CLlx15qY.js";
-let VF, ZO, ZE, TM, vL, tA, bD, EN, cL, Mk, xD, JM, bL, CA, rO, OP, SL, gA, SD, pP, EL, hA, j, hP, ML, Wk, dD, $M, QI, pk, _D, UM, eL, Ik, hD, GM, fL, zk, fD, QM, YI, lk, O, EM, GI, dk, gD, HM, lL, Lk, pD, eN, wL, Bk, wD, hN, jL, Kk, CD, tN, CL, fA, k, fP, NL, Vk, A, nN, HF, sk, nD, jM, dL, Pk, DD, ZM, X, L, iO, PP, yL, TA, OD, kP, tL, Nk, mD, KM, iL, Fk, yD, qM, nL, I, vD, WM, qI, ok, oD, wM, KI, ak, sD, DM, RI, ck, D, AM, IL, l, BA, cO, GP, sR, LE, Yj, DO, _F, WL, z, N, LP, Q, BE, Xj, OO, nF, qL, JT, fj, gO, KP, KE, OM, F, BF, HL, WT, sj, hO, BP, zL, T, LA, fO, JP, UL, KT, aj, dO, qP, cR, E, H, AO, hF, TL, nA, uD, gN, xL, eA, TD, sP, ZL, _E, Uj, kO, eF, LL, qT, ij, P, WP, $, sE, CM, YO, mF, oR, vE, U, TO, fF, VL, GT, rj, pO, VP, WI, mk, lD, kM, xR, oE, iM, jO, pF, rR, wE, Qj, EO, rF, MR, WE, K, XO, gF, Z, YT, xj, SO, HP, GL, B, oO, UP, kL, R, kD, DP, KL, bA, aO, FP, RL, DA, M, zP, sL, jk, ED, XM;
+let UF, ZO, ZE, TM, bL, tA, bD, EN, uL, Mk, xD, JM, SL, CA, rO, AP, wL, gA, SD, hP, OL, hA, j, _P, PL, Wk, dD, $M, eL, pk, _D, UM, nL, Ik, hD, GM, mL, zk, fD, QM, ZI, lk, O, EM, qI, dk, gD, HM, dL, Lk, pD, eN, EL, Bk, wD, hN, NL, Kk, CD, tN, TL, fA, k, mP, FL, Vk, A, nN, WF, sk, nD, jM, pL, Pk, DD, ZM, X, L, iO, IP, xL, TA, OD, jP, rL, Nk, mD, KM, oL, Fk, yD, qM, iL, I, vD, WM, YI, ok, oD, wM, JI, ak, sD, DM, BI, ck, D, AM, RL, l, BA, cO, qP, lR, LE, Yj, DO, yF, KL, z, N, zP, Q, BE, Xj, OO, iF, YL, JT, fj, gO, JP, KE, OM, F, HF, WL, WT, sj, hO, HP, VL, T, LA, fO, XP, GL, KT, aj, dO, YP, uR, E, H, AO, _F, DL, nA, uD, gN, CL, eA, TD, lP, $L, _E, Uj, kO, nF, zL, qT, ij, P, KP, $, sE, CM, YO, gF, cR, vE, U, TO, mF, UL, GT, rj, pO, UP, KI, mk, lD, kM, CR, oE, iM, jO, hF, aR, wE, Qj, EO, aF, PR, WE, K, XO, vF, Z, YT, xj, SO, WP, qL, B, oO, GP, jL, R, kD, kP, JL, bA, aO, LP, BL, DA, M, VP, lL, jk, ED, XM;
 let __tla = (async () => {
   function c(e2, t2, n2, r2, i2, a2, o2) {
     try {
@@ -14279,7 +14279,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
       this.eventTimelineSet = e3, o(this, `roomId`, void 0), o(this, `name`, void 0), o(this, `events`, []), o(this, `baseIndex`, 0), o(this, `startState`, void 0), o(this, `endState`, void 0), o(this, `startToken`, null), o(this, `endToken`, null), o(this, `prevTimeline`, null), o(this, `nextTimeline`, null), o(this, `paginationRequests`, {
         [M.Backward]: null,
         [M.Forward]: null
-      }), this.roomId = e3.room?.roomId ?? null, this.roomId && (this.startState = new rR(this.roomId), this.endState = new rR(this.roomId)), this.paginationRequests = {
+      }), this.roomId = e3.room?.roomId ?? null, this.roomId && (this.startState = new aR(this.roomId), this.endState = new aR(this.roomId)), this.paginationRequests = {
         b: null,
         f: null
       }, this.name = this.roomId + `:` + (/* @__PURE__ */ new Date()).toISOString();
@@ -14840,7 +14840,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
     }
     check(e2) {
       var t2, n2 = e2.getUnsigned()?.[`m.relations`] || {}, r2 = Object.keys(n2), i2 = [];
-      return this.userId && n2 != null && (t2 = n2[UL.name]) != null && t2.current_user_participated && i2.push(this.userId), this.checkFields(e2.getRoomId(), e2.getSender(), e2.getType(), e2.getContent() ? e2.getContent().url !== void 0 : false, r2, i2);
+      return this.userId && n2 != null && (t2 = n2[GL.name]) != null && t2.current_user_participated && i2.push(this.userId), this.checkFields(e2.getRoomId(), e2.getSender(), e2.getType(), e2.getContent() ? e2.getContent().url !== void 0 : false, r2, i2);
     }
     toJSON() {
       return Object.fromEntries(Object.entries({
@@ -14851,8 +14851,8 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         senders: this.filterJson.senders,
         not_senders: this.filterJson.not_senders,
         contains_url: this.filterJson.contains_url,
-        [VL.name]: this.filterJson[VL.name],
-        [HL.name]: this.filterJson[HL.name]
+        [UL.name]: this.filterJson[UL.name],
+        [WL.name]: this.filterJson[WL.name]
       }).filter((e2) => {
         var [t2, n2] = e2;
         return n2;
@@ -14878,9 +14878,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
       }
       var f2 = this.filterJson.contains_url;
       if (f2 !== void 0 && f2 !== r2) return false;
-      var p2 = this.filterJson[HL.name];
+      var p2 = this.filterJson[WL.name];
       if (p2 !== void 0 && !this.arrayMatchesFilter(p2, i2)) return false;
-      var m2 = this.filterJson[VL.name];
+      var m2 = this.filterJson[UL.name];
       return !(m2 !== void 0 && !this.arrayMatchesFilter(m2, a2));
     }
     arrayMatchesFilter(e2, t2) {
@@ -15254,14 +15254,14 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
   }
   function ek(e2, t2, n2) {
     var r2 = arguments.length > 3 && arguments[3] !== void 0 ? arguments[3] : false;
-    return new ZL({
+    return new $L({
       content: {
         [t2.getId()]: {
           [n2]: {
             [e2]: $O({
               ts: t2.getTs()
             }, !r2 && {
-              thread_id: ML(t2)
+              thread_id: PL(t2)
             })
           }
         }
@@ -15290,7 +15290,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
     wouldRegressReceipt(e2, t2, n2) {
       var r2 = t2.getId();
       if (!r2) return false;
-      var i2 = this.getReadReceiptForUserId(e2, false, n2);
+      var i2 = this.getReadReceiptForUserId(e2, true, n2);
       if (!i2) return false;
       if (i2.eventId === r2) return true;
       var a2 = this.getUnfilteredTimelineSet().compareEventOrdering(i2.eventId, r2);
@@ -15307,7 +15307,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
       if (!n2) return false;
       if (!((t2 = e2.data) != null && t2.thread_id)) return true;
       if (e2.data.thread_id === `main`) {
-        if (NL(n2)) return true;
+        if (FL(n2)) return true;
       } else if (n2.threadRootId === e2.data.thread_id) return true;
       return D.warn(`Ignoring receipt because its thread_id (${e2.data.thread_id}) disagrees with the thread root (${n2.threadRootId}) of the referenced event (event ID = ${e2.eventId})`), false;
     }
@@ -15478,7 +15478,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
       if (n2 && Ck(n2.eventId, t2, this.room)) return true;
       var r2 = this.room.findEventById(t2);
       if (!r2) return D.warn(`hasUserReadEvent event ID ${t2} not found in room ${this.room.roomId}: this shouldn't happen!`), false;
-      var i2 = ML(r2), a2 = this.threadedReceipts.get(i2, e2);
+      var i2 = PL(r2), a2 = this.threadedReceipts.get(i2, e2);
       return !!(a2 && Ck(a2.eventId, t2, this.room) || this.userSentLatestEventInThread(i2, e2));
     }
     userSentLatestEventInThread(e2, t2) {
@@ -15562,7 +15562,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
   function Tk(e2, t2, n2) {
     var r2 = e2.findEventById(t2), i2 = e2.findEventById(n2);
     if (!r2 || !i2) return null;
-    var a2 = NL(r2), o2 = NL(i2);
+    var a2 = FL(r2), o2 = FL(i2);
     return a2 && o2 ? Ek(e2, t2, n2, r2, i2) : Dk(t2, n2, r2, i2);
   }
   function Ek(e2, t2, n2, r2, i2) {
@@ -15570,7 +15570,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
     return o2 === null ? a2.getTimelineForEvent(t2) === a2.getLiveTimeline() ? 1 : a2.getTimelineForEvent(n2) === a2.getLiveTimeline() ? -1 : Ok(r2, i2) : o2;
   }
   function Dk(e2, t2, n2, r2) {
-    var i2 = ML(n2), a2 = ML(r2), o2 = n2.getThread();
+    var i2 = PL(n2), a2 = PL(r2), o2 = n2.getThread();
     return o2 && i2 === a2 ? o2.timelineSet.compareEventOrdering(e2, t2) : Ok(n2, r2);
   }
   function Ok(e2, t2) {
@@ -16222,10 +16222,10 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
   CA = class extends rk {
     constructor(e2, t2, n2) {
       var r2, i2 = arguments.length > 3 && arguments[3] !== void 0 ? arguments[3] : {};
-      super(), r2 = this, this.roomId = e2, this.client = t2, this.myUserId = n2, this.opts = i2, o(this, `reEmitter`, void 0), o(this, `txnToEvent`, /* @__PURE__ */ new Map()), o(this, `notificationCounts`, {}), o(this, `bumpStamp`, void 0), o(this, `threadNotifications`, /* @__PURE__ */ new Map()), o(this, `cachedThreadReadReceipts`, /* @__PURE__ */ new Map()), o(this, `oldestThreadedReceiptTs`, 1 / 0), o(this, `unthreadedReceipts`, /* @__PURE__ */ new Map()), o(this, `timelineSets`, void 0), o(this, `polls`, /* @__PURE__ */ new Map()), o(this, `threadsTimelineSets`, []), o(this, `filteredTimelineSets`, {}), o(this, `timelineNeedsRefresh`, false), o(this, `pendingEventList`, void 0), o(this, `blacklistUnverifiedDevices`, void 0), o(this, `selfMembership`, void 0), o(this, `heroes`, null), o(this, `getTypeWarning`, false), o(this, `membersPromise`, void 0), o(this, `fullRosterFetched`, false), o(this, `name`, void 0), o(this, `normalizedName`, void 0), o(this, `tags`, {}), o(this, `accountData`, /* @__PURE__ */ new Map()), o(this, `summary`, null), o(this, `oldState`, void 0), o(this, `currentState`, void 0), o(this, `relations`, void 0), o(this, `threads`, /* @__PURE__ */ new Map()), o(this, `visibilityEvents`, /* @__PURE__ */ new Map()), o(this, `roomReceipts`, new hk(this)), o(this, `threadTimelineSetsPromise`, null), o(this, `backgroundBackfillPromise`, void 0), o(this, `threadsReady`, false), o(this, `updateThreadRootEvents`, (e3, t3, n3) => {
+      super(), r2 = this, this.roomId = e2, this.client = t2, this.myUserId = n2, this.opts = i2, o(this, `reEmitter`, void 0), o(this, `txnToEvent`, /* @__PURE__ */ new Map()), o(this, `notificationCounts`, {}), o(this, `bumpStamp`, void 0), o(this, `threadNotifications`, /* @__PURE__ */ new Map()), o(this, `cachedThreadReadReceipts`, /* @__PURE__ */ new Map()), o(this, `oldestThreadedReceiptTs`, 1 / 0), o(this, `unthreadedReceipts`, /* @__PURE__ */ new Map()), o(this, `timelineSets`, void 0), o(this, `polls`, /* @__PURE__ */ new Map()), o(this, `threadsTimelineSets`, []), o(this, `filteredTimelineSets`, {}), o(this, `timelineNeedsRefresh`, false), o(this, `pendingEventList`, void 0), o(this, `blacklistUnverifiedDevices`, void 0), o(this, `selfMembership`, void 0), o(this, `heroes`, null), o(this, `getTypeWarning`, false), o(this, `membersPromise`, void 0), o(this, `fullRosterFetched`, false), o(this, `membersLoadGen`, 0), o(this, `inFlightForceLoad`, void 0), o(this, `name`, void 0), o(this, `normalizedName`, void 0), o(this, `tags`, {}), o(this, `accountData`, /* @__PURE__ */ new Map()), o(this, `summary`, null), o(this, `oldState`, void 0), o(this, `currentState`, void 0), o(this, `relations`, void 0), o(this, `threads`, /* @__PURE__ */ new Map()), o(this, `visibilityEvents`, /* @__PURE__ */ new Map()), o(this, `roomReceipts`, new hk(this)), o(this, `threadTimelineSetsPromise`, null), o(this, `backgroundBackfillPromise`, void 0), o(this, `threadsReady`, false), o(this, `updateThreadRootEvents`, (e3, t3, n3) => {
         e3.length && (this.updateThreadRootEvent(this.threadsTimelineSets?.[0], e3, t3, n3), e3.hasCurrentUserParticipated && this.updateThreadRootEvent(this.threadsTimelineSets?.[1], e3, t3, n3));
       }), o(this, `updateThreadRootEvent`, (e3, t3, n3, r3) => {
-        e3 && t3.rootEvent && (r3 && e3.removeEvent(t3.id), zL.hasServerSideSupport ? e3.addLiveEvent(t3.rootEvent, {
+        e3 && t3.rootEvent && (r3 && e3.removeEvent(t3.id), VL.hasServerSideSupport ? e3.addLiveEvent(t3.rootEvent, {
           duplicateStrategy: dO.Replace,
           fromCache: false,
           roomState: this.currentState,
@@ -16243,12 +16243,12 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
           if (r3 !== j.Ban && !(r3 === j.Leave && e3.getStateKey() !== e3.getSender()) || e3.getContent()[`org.matrix.msc4293.redact_events`] !== true || !this.getLiveTimeline().getState(M.Forward).maySendRedactionForEvent(e3, e3.getSender())) return;
           for (var i3 of this.getTimelineSets().map((e4) => e4.getTimelines()).reduce((e4, t4) => (e4.push(...t4), e4), []).map((t4) => t4.getEvents().filter((t5) => t5.getSender() === e3.getStateKey())).reduce((e4, t4) => (e4.push(...t4), t4), [])) this.applyEventAsRedaction(e3, i3);
         }
-      }), this.setMaxListeners(100), this.reEmitter = new hO(this), i2.pendingEventOrdering = i2.pendingEventOrdering || yL.Chronological, this.name = e2, this.normalizedName = e2, this.relations = new lO(this.client, this), this.on(R.Receipt, this.onReceipt), this.timelineSets = [
+      }), this.setMaxListeners(100), this.reEmitter = new hO(this), i2.pendingEventOrdering = i2.pendingEventOrdering || xL.Chronological, this.name = e2, this.normalizedName = e2, this.relations = new lO(this.client, this), this.on(R.Receipt, this.onReceipt), this.timelineSets = [
         new fO(this, i2)
       ], this.reEmitter.reEmit(this.getUnfilteredTimelineSet(), [
         R.Timeline,
         R.TimelineReset
-      ]), this.fixUpLegacyTimelineFields(), this.opts.pendingEventOrdering === yL.Detached && (this.pendingEventList = [], this.client.store.getPendingEvents(this.roomId).then((e3) => {
+      ]), this.fixUpLegacyTimelineFields(), this.opts.pendingEventOrdering === xL.Detached && (this.pendingEventList = [], this.client.store.getPendingEvents(this.roomId).then((e3) => {
         var n3 = this.client.getEventMapper({
           decrypt: false
         });
@@ -16271,7 +16271,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         if ((t2 = e2.client) != null && t2.supportsThreads()) try {
           e2.threadTimelineSetsPromise = Promise.all([
             e2.createThreadTimelineSet(),
-            e2.createThreadTimelineSet(GL.My)
+            e2.createThreadTimelineSet(qL.My)
           ]);
           var n2 = yield e2.threadTimelineSetsPromise;
           return e2.threadsTimelineSets[0] = n2[0], e2.threadsTimelineSets[1] = n2[1], n2;
@@ -16433,7 +16433,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         if (r2) {
           for (var i2 of n2) if (i2.fromMSC4186) {
             var a2 = new kD(this.roomId, i2.userId);
-            return a2.setMembershipEvent(new ZL({
+            return a2.setMembershipEvent(new $L({
               event_id: `$` + this.roomId + i2.userId + (/* @__PURE__ */ new Date()).getTime(),
               type: k.RoomMember,
               state_key: i2.userId,
@@ -16510,16 +16510,21 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
       }), this.membersPromise = e2, this.membersPromise;
     }
     forceLoadMembers() {
+      if (this.inFlightForceLoad) return this.inFlightForceLoad;
+      var e2 = this.membersLoadGen;
       this.currentState.markOutOfBandMembersStarted();
-      var e2 = this.loadMembersFromServer().then((e3) => {
-        var t2 = e3.filter(UE).map(this.client.getEventMapper());
-        this.currentState.setOutOfBandMembers(t2), this.fullRosterFetched = true, D.log(`LL: forceLoadMembers got ${t2.length} members for room ${this.roomId}`);
-        var n2 = this.currentState.getMembers().filter((e4) => e4.isOutOfBand()).map((e4) => e4.events.member?.event);
-        return this.client.store.setOutOfBandMembers(this.roomId, n2).catch((e4) => D.log(`LL: storing OOB room members failed, oh well`, e4)), true;
-      }).catch((e3) => {
-        throw this.membersPromise = void 0, this.currentState.markOutOfBandMembersFailed(), e3;
+      var t2 = this.loadMembersFromServer().then((t3) => {
+        if (e2 !== this.membersLoadGen) return false;
+        var n2 = t3.filter(UE).map(this.client.getEventMapper());
+        this.currentState.reconcileOutOfBandMembers(n2), this.fullRosterFetched = true, D.log(`LL: forceLoadMembers got ${n2.length} members for room ${this.roomId}`);
+        var r2 = this.currentState.getMembers().filter((e3) => e3.isOutOfBand()).map((e3) => e3.events.member?.event);
+        return this.client.store.setOutOfBandMembers(this.roomId, r2).catch((e3) => D.log(`LL: storing OOB room members failed, oh well`, e3)), true;
+      }).catch((t3) => {
+        throw e2 === this.membersLoadGen && (this.membersPromise = void 0, this.currentState.markOutOfBandMembersFailed()), t3;
+      }).finally(() => {
+        this.inFlightForceLoad === t2 && (this.inFlightForceLoad = void 0);
       });
-      return this.membersPromise = e2, e2;
+      return this.inFlightForceLoad = t2, this.membersPromise = t2, t2;
     }
     clearLoadedMembersIfNeeded() {
       var e2 = this;
@@ -16528,7 +16533,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
       })();
     }
     invalidateLoadedMembers() {
-      this.membersPromise = void 0, this.fullRosterFetched = false, this.currentState.markOutOfBandMembersFailed();
+      this.membersLoadGen++, this.inFlightForceLoad = void 0, this.membersPromise = void 0, this.fullRosterFetched = false, this.currentState.markOutOfBandMembersFailed();
     }
     cleanupAfterLeaving() {
       this.clearLoadedMembersIfNeeded().catch((e2) => {
@@ -16804,7 +16809,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
     }
     hasMembershipState(e2, t2) {
       var n2 = this.getMember(e2);
-      return n2 ? n2.membership === t2 : false;
+      return n2 ? n2.membership === t2 : e2 === this.myUserId && this.selfMembership === t2;
     }
     getOrCreateFilteredTimelineSet(e2) {
       var { prepopulateTimeline: t2 = true, useSyncEvents: n2 = true, pendingEvents: r2 = true } = arguments.length > 1 && arguments[1] !== void 0 ? arguments[1] : {};
@@ -16835,16 +16840,16 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
     getThreadListFilter() {
       var e2 = arguments, t2 = this;
       return l(function* () {
-        var n2 = e2.length > 0 && e2[0] !== void 0 ? e2[0] : GL.All, r2 = t2.client.getUserId(), i2 = new SO(r2), a2 = {
+        var n2 = e2.length > 0 && e2[0] !== void 0 ? e2[0] : qL.All, r2 = t2.client.getUserId(), i2 = new SO(r2), a2 = {
           room: {
             timeline: {
-              [HL.name]: [
-                UL.name
+              [WL.name]: [
+                GL.name
               ]
             }
           }
         };
-        return n2 === GL.My && (a2.room.timeline[VL.name] = [
+        return n2 === qL.My && (a2.room.timeline[UL.name] = [
           r2
         ]), i2.setDefinition(a2), i2.filterId = yield t2.client.getOrCreateFilter(`THREAD_PANEL_${t2.roomId}_${n2}`, i2), i2;
       })();
@@ -16853,13 +16858,13 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
       var t2 = this;
       return l(function* () {
         var n2;
-        if (zL.hasServerSideListSupport) n2 = new fO(t2, yA(yA({}, t2.opts), {}, {
+        if (VL.hasServerSideListSupport) n2 = new fO(t2, yA(yA({}, t2.opts), {}, {
           pendingEvents: false
-        }), void 0, void 0, e2 ?? GL.All), t2.reEmitter.reEmit(n2, [
+        }), void 0, void 0, e2 ?? qL.All), t2.reEmitter.reEmit(n2, [
           R.Timeline,
           R.TimelineReset
         ]);
-        else if (zL.hasServerSideSupport) {
+        else if (VL.hasServerSideSupport) {
           var r2 = yield t2.getThreadListFilter(e2);
           n2 = t2.getOrCreateFilteredTimelineSet(r2, {
             prepopulateTimeline: false,
@@ -16872,7 +16877,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
           var [, i2] = r3;
           if (i2.length !== 0) {
             var a2 = i2.timeline.some((e3) => e3.getSender() === t2.client.getUserId());
-            (e2 !== GL.My || a2) && n2.getLiveTimeline().addEvent(i2.rootEvent, {
+            (e2 !== qL.My || a2) && n2.getLiveTimeline().addEvent(i2.rootEvent, {
               toStartOfTimeline: false,
               addToState: false
             });
@@ -16889,15 +16894,15 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
       return l(function* () {
         var t2, n2;
         if (!(e2.threadsReady || !e2.client.supportsThreads())) {
-          if (zL.hasServerSideListSupport) yield Promise.all([
-            e2.fetchRoomThreadList(GL.All),
-            e2.fetchRoomThreadList(GL.My)
+          if (VL.hasServerSideListSupport) yield Promise.all([
+            e2.fetchRoomThreadList(qL.All),
+            e2.fetchRoomThreadList(qL.My)
           ]);
           else if (!((t2 = (n2 = e2.client).isFullLazyLoading) != null && t2.call(n2))) {
             var r2 = yield e2.getThreadListFilter(), { chunk: i2 } = yield e2.client.createMessagesRequest(e2.roomId, ``, 2 ** 53 - 1, M.Backward, r2);
             if (!i2.length) return;
             var a2 = i2.map(e2.client.getEventMapper()).sort((e3, t3) => {
-              var n3 = e3.getServerAggregatedRelation(UL.name), r3 = t3.getServerAggregatedRelation(UL.name);
+              var n3 = e3.getServerAggregatedRelation(GL.name), r3 = t3.getServerAggregatedRelation(GL.name);
               return n3.latest_event.origin_server_ts - r3.latest_event.origin_server_ts;
             }), o2, s2 = e2.getLiveTimeline().getState(N.FORWARDS);
             for (var c2 of a2) {
@@ -16908,7 +16913,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                 roomState: s2
               };
               (l2 = e2.threadsTimelineSets[0]) == null || l2.addLiveEvent(c2, u2);
-              var d2 = c2.getServerAggregatedRelation(UL.name);
+              var d2 = c2.getServerAggregatedRelation(GL.name);
               if (d2 != null && d2.current_user_participated) {
                 var f2;
                 (f2 = e2.threadsTimelineSets[1]) == null || f2.addLiveEvent(c2, u2), o2 = c2;
@@ -16916,8 +16921,8 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             }
             e2.processThreadRoots(a2, true), e2.client.decryptEventIfNeeded(a2[a2.length - 1]), o2 && e2.client.decryptEventIfNeeded(o2);
           }
-          e2.on(IL.NewReply, e2.onThreadReply), e2.on(IL.Update, e2.onThreadUpdate), e2.on(IL.Delete, e2.onThreadDelete);
-          var p2 = e2.getUnfilteredTimelineSet().getLiveTimeline().getEvents().filter((e3) => !e3.isRedacted() && WL(e3));
+          e2.on(RL.NewReply, e2.onThreadReply), e2.on(RL.Update, e2.onThreadUpdate), e2.on(RL.Delete, e2.onThreadDelete);
+          var p2 = e2.getUnfilteredTimelineSet().getLiveTimeline().getEvents().filter((e3) => !e3.isRedacted() && KL(e3));
           p2.length > 0 && e2.processThreadedEvents(p2, false), e2.backfillOrphanedThreadRoots(), e2.threadsReady = true;
         }
       })();
@@ -16960,7 +16965,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
       var t2 = this;
       return l(function* () {
         if (t2.client.supportsThreads() && t2.threadsTimelineSets.length !== 0) {
-          var n2 = e2 === GL.My ? t2.threadsTimelineSets[1] : t2.threadsTimelineSets[0], { chunk: r2, end: i2 } = yield t2.client.createThreadListMessagesRequest(t2.roomId, null, void 0, M.Backward, n2.threadListType, n2.getFilter());
+          var n2 = e2 === qL.My ? t2.threadsTimelineSets[1] : t2.threadsTimelineSets[0], { chunk: r2, end: i2 } = yield t2.client.createThreadListMessagesRequest(t2.roomId, null, void 0, M.Backward, n2.threadListType, n2.getFilter());
           if (n2.getLiveTimeline().setPaginationToken(i2 ?? null, M.Backward), r2.length) {
             var a2 = r2.map(t2.client.getEventMapper());
             t2.processThreadRoots(a2, true);
@@ -17005,7 +17010,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         shouldLiveInThread: true,
         threadId: e2.getId()
       };
-      var i2 = WL(e2), a2 = e2.getAssociatedId(), o2 = e2.threadRootId;
+      var i2 = KL(e2), a2 = e2.getAssociatedId(), o2 = e2.threadRootId;
       if (a2 && !i2 && (o2 === a2 || n2 != null && n2.has(a2))) return {
         shouldLiveInRoom: true,
         shouldLiveInThread: false
@@ -17055,19 +17060,19 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         var i2 = this.relations.getAllChildEventsForEvent(t2.getId());
         i2 != null && i2.length && (n2 = n2.concat(i2.filter((e3) => !e3.isRelation(A.Replace))));
       }
-      var a2 = new zL(e2, t2, {
+      var a2 = new VL(e2, t2, {
         room: this,
         client: this.client,
         pendingEventOrdering: this.opts.pendingEventOrdering,
         receipts: this.cachedThreadReadReceipts.get(e2) ?? []
       });
       return this.reEmitter.reEmit(a2, [
-        IL.Delete,
-        IL.Update,
-        IL.NewReply,
+        RL.Delete,
+        RL.Update,
+        RL.NewReply,
         R.Timeline,
         R.TimelineReset
-      ]), this.cachedThreadReadReceipts.delete(e2), this.threads.set(a2.id, a2), a2.addEvents(n2, false), this.threadsReady && a2.initialEventsFetched && this.updateThreadRootEvents(a2, r2, false), this.emit(IL.New, a2, r2), a2;
+      ]), this.cachedThreadReadReceipts.delete(e2), this.threads.set(a2.id, a2), a2.addEvents(n2, false), this.threadsReady && a2.initialEventsFetched && this.updateThreadRootEvents(a2, r2, false), this.emit(RL.New, a2, r2), a2;
     }
     applyEventAsRedaction(e2, t2) {
       var n2 = t2.threadRootId;
@@ -17090,14 +17095,14 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         var n2 = t2.getId();
         if (n2 !== void 0) {
           var r2 = this.threads.get(n2);
-          r2 && !r2.rootEvent && (r2.rootEvent = t2, r2.emit(IL.Update, r2));
+          r2 && !r2.rootEvent && (r2.rootEvent = t2, r2.emit(RL.Update, r2));
         }
       }
     }
     backfillOrphanedThreadRoots() {
       for (var e2 of this.threads.values()) if (!e2.rootEvent) {
         var t2 = this.findEventById(e2.id);
-        t2 && (e2.rootEvent = t2, e2.emit(IL.Update, e2));
+        t2 && (e2.rootEvent = t2, e2.emit(RL.Update, e2));
       }
     }
     addLiveEvent(e2, t2) {
@@ -17225,7 +17230,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
           }
           var { shouldLiveInRoom: m2, shouldLiveInThread: h2, threadId: g2 = `` } = n2.eventShouldLiveIn(d2, u2, s2);
           if (!h2 && !m2 && d2.isRelation()) try {
-            var _2 = new ZL(yield n2.client.fetchRoomEvent(n2.roomId, d2.relationEventId));
+            var _2 = new $L(yield n2.client.fetchRoomEvent(n2.roomId, d2.relationEventId));
             if (u2.push(_2), _2.threadRootId) {
               s2.add(_2.threadRootId);
               var v2 = d2.getUnsigned();
@@ -17315,7 +17320,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         var t2 = e2.getContent().membership;
         this.updateMyMembership(t2), t2 === j.Invite && (e2.getUnsigned().invite_room_state || []).forEach((e3) => {
           this.currentState.getStateEvents(e3.type, e3.state_key) || this.currentState.setStateEvents([
-            new ZL({
+            new $L({
               type: e3.type,
               state_key: e3.state_key,
               content: e3.content,
@@ -17659,7 +17664,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
       initialSyncLimit: 8,
       resolveInvitesToProfiles: false,
       pollTimeout: 30 * 1e3,
-      pendingEventOrdering: yL.Chronological,
+      pendingEventOrdering: xL.Chronological,
       threadSupport: false
     }, e2);
   }
@@ -18250,7 +18255,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
       }
       return e3;
     }).forEach(function(e3) {
-      var r2 = e3.message, i2 = r2.content, a2 = new ZL(Object.assign({}, r2));
+      var r2 = e3.message, i2 = r2.content, a2 = new $L(Object.assign({}, r2));
       if (r2.type === `m.key.verification.start` || r2.type === `m.key.verification.request`) {
         var o2 = i2.transaction_id;
         n2.includes(o2) && a2.flagCancelled();
@@ -22638,7 +22643,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
     var n2 = !!t2.preventReEmit, r2 = t2.decrypt !== false;
     function i2(t3) {
       var a2 = e2.getRoom(t3.room_id), o2;
-      a2 && t3.state_key === void 0 && (o2 = a2.findEventById(t3.event_id)), !o2 || o2.status ? o2 = new ZL(t3) : (o2.setUnsigned(iN(iN({}, o2.getUnsigned()), t3.unsigned)), n2 = true);
+      a2 && t3.state_key === void 0 && (o2 = a2.findEventById(t3.event_id)), !o2 || o2.status ? o2 = new $L(t3) : (o2.setUnsigned(iN(iN({}, o2.getUnsigned()), t3.unsigned)), n2 = true);
       var s2 = o2.getServerAggregatedRelation(A.Replace);
       if (s2 != null && s2.content) {
         var c2 = i2(s2);
@@ -23434,7 +23439,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
   ];
   AN = class e2 extends O {
     constructor(e3, t2, n2, r2, i2, a2) {
-      super(), this.proxyBaseUrl = e3, this.roomSubscriptionInfo = n2, this.client = r2, this.timeoutMS = i2, this.connId = a2, o(this, `lists`, void 0), o(this, `listModifiedCount`, 0), o(this, `terminated`, false), o(this, `forceReinit`, false), o(this, `extensions`, {}), o(this, `desiredRoomSubscriptions`, /* @__PURE__ */ new Set()), o(this, `confirmedRoomSubscriptions`, /* @__PURE__ */ new Set()), o(this, `customSubscriptions`, /* @__PURE__ */ new Map()), o(this, `roomIdToCustomSubscription`, /* @__PURE__ */ new Map()), o(this, `pendingReq`, void 0), o(this, `abortController`, void 0), o(this, `abortedByUs`, false), o(this, `initialRanges`, /* @__PURE__ */ new Map()), this.lists = /* @__PURE__ */ new Map(), t2.forEach((e4, t3) => {
+      super(), this.proxyBaseUrl = e3, this.roomSubscriptionInfo = n2, this.client = r2, this.timeoutMS = i2, this.connId = a2, o(this, `lists`, void 0), o(this, `listModifiedCount`, 0), o(this, `terminated`, false), o(this, `forceReinit`, false), o(this, `sleepCancel`, void 0), o(this, `beforePersistPos`, void 0), o(this, `extensions`, {}), o(this, `desiredRoomSubscriptions`, /* @__PURE__ */ new Set()), o(this, `confirmedRoomSubscriptions`, /* @__PURE__ */ new Set()), o(this, `customSubscriptions`, /* @__PURE__ */ new Map()), o(this, `roomIdToCustomSubscription`, /* @__PURE__ */ new Map()), o(this, `pendingReq`, void 0), o(this, `abortController`, void 0), o(this, `abortedByUs`, false), o(this, `initialRanges`, /* @__PURE__ */ new Map()), this.lists = /* @__PURE__ */ new Map(), t2.forEach((e4, t3) => {
         this.lists.set(t3, new wN(e4)), e4.ranges && this.initialRanges.set(t3, e4.ranges.map((e5) => [
           ...e5
         ]));
@@ -23448,19 +23453,39 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         ]));
       });
     }
+    static getTabConnId(e3) {
+      try {
+        var t2 = `mxjssdk_sss_tab_id`, n2 = globalThis.sessionStorage?.getItem(t2);
+        if (globalThis.sessionStorage && !n2 && (n2 = Math.random().toString(36).slice(2, 10), globalThis.sessionStorage.setItem(t2, n2)), n2) return `${e3}.${n2}`;
+      } catch {
+      }
+      return e3;
+    }
+    setBeforePersistPos(e3) {
+      this.beforePersistPos = e3;
+    }
     static create(t2) {
-      var n2 = arguments.length > 1 && arguments[1] !== void 0 ? arguments[1] : {}, r2 = n2.requiredState ?? DN, i2 = n2.spacesRequiredState ?? ON, a2 = n2.subscriptionRequiredState ?? kN, o2 = n2.windowSize ?? 20, s2 = /* @__PURE__ */ new Map([
+      var n2 = arguments.length > 1 && arguments[1] !== void 0 ? arguments[1] : {}, r2 = t2.getUserId(), i2 = (e3) => !r2 || e3.some((e4) => {
+        var [t3, n3] = e4;
+        return t3 === `m.room.member` && n3 === r2;
+      }) ? e3 : [
+        ...e3,
+        [
+          `m.room.member`,
+          r2
+        ]
+      ], a2 = i2(n2.requiredState ?? DN), o2 = n2.spacesRequiredState ?? ON, s2 = i2(n2.subscriptionRequiredState ?? kN), c2 = n2.windowSize ?? 20, l2 = /* @__PURE__ */ new Map([
         [
           `spaces`,
           {
             ranges: [
               [
                 0,
-                o2 - 1
+                c2 - 1
               ]
             ],
             timeline_limit: 0,
-            required_state: i2,
+            required_state: o2,
             filters: {
               room_types: [
                 `m.space`
@@ -23474,11 +23499,11 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             ranges: [
               [
                 0,
-                o2 - 1
+                c2 - 1
               ]
             ],
             timeline_limit: n2.timelineLimit ?? 1,
-            required_state: r2,
+            required_state: a2,
             filters: {
               not_room_types: [
                 `m.space`
@@ -23486,19 +23511,13 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             }
           }
         ]
-      ]), c2 = {
+      ]), u2 = {
         timeline_limit: n2.roomSubscriptionTimelineLimit ?? 50,
-        required_state: a2
-      }, l2 = `main`;
-      try {
-        var u2 = `mxjssdk_sss_tab_id`, d2 = globalThis.sessionStorage?.getItem(u2);
-        globalThis.sessionStorage && !d2 && (d2 = Math.random().toString(36).slice(2, 10), globalThis.sessionStorage.setItem(u2, d2)), d2 && (l2 = `main.${d2}`);
-      } catch {
-      }
-      var f2 = new e2(t2.baseUrl, s2, c2, t2, n2.timeoutMS ?? 3e4, l2), p2 = (e3) => {
+        required_state: s2
+      }, d2 = e2.getTabConnId(`main`), f2 = new e2(t2.baseUrl, l2, u2, t2, n2.timeoutMS ?? 3e4, d2), p2 = (e3) => {
         var t3, r3 = f2.getListData(e3);
         if (r3) {
-          var i3 = ((t3 = f2.getListParams(e3)) == null || (t3 = t3.ranges) == null || (t3 = t3[0]) == null ? void 0 : t3[1]) ?? o2 - 1;
+          var i3 = ((t3 = f2.getListParams(e3)) == null || (t3 = t3.ranges) == null || (t3 = t3[0]) == null ? void 0 : t3[1]) ?? c2 - 1;
           if (r3.joinedCount > i3 + 1) {
             var a3 = Math.min(i3 + (n2.growBy ?? 50), r3.joinedCount);
             f2.setListRanges(e3, [
@@ -23525,7 +23544,48 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
       this.customSubscriptions.set(e3, t2);
     }
     useCustomSubscription(e3, t2) {
+      if (!t2) {
+        if (!this.roomIdToCustomSubscription.has(e3)) return;
+        this.roomIdToCustomSubscription.delete(e3), this.confirmedRoomSubscriptions.delete(e3);
+        return;
+      }
       this.roomIdToCustomSubscription.get(e3) !== t2 && (this.roomIdToCustomSubscription.set(e3, t2), this.confirmedRoomSubscriptions.delete(e3));
+    }
+    subscribeRoom(e3) {
+      var t2 = this.desiredRoomSubscriptions.has(e3), n2 = this.roomIdToCustomSubscription.has(e3);
+      t2 || this.desiredRoomSubscriptions.add(e3), n2 && (this.roomIdToCustomSubscription.delete(e3), this.confirmedRoomSubscriptions.delete(e3)), (!t2 || n2) && this.resend();
+    }
+    unsubscribeRoom(e3) {
+      var t2 = this.desiredRoomSubscriptions.delete(e3);
+      this.roomIdToCustomSubscription.delete(e3), t2 && this.resend();
+    }
+    isCatchingUp() {
+      for (var e3 of this.lists.values()) {
+        var t2, n2 = (t2 = e3.getList(false).ranges) == null || (t2 = t2[0]) == null ? void 0 : t2[1];
+        if (n2 !== void 0 && e3.joinedCount > n2 + 1) return true;
+      }
+      return false;
+    }
+    getListProgress() {
+      var e3 = (e4) => {
+        var t3, n3 = this.lists.get(e4);
+        if (!n3) return [
+          0,
+          0
+        ];
+        var r3 = n3.joinedCount || 0, i3 = ((t3 = n3.getList(false).ranges) == null || (t3 = t3[0]) == null ? void 0 : t3[1]) ?? -1;
+        return [
+          r3 > 0 ? Math.min(r3, i3 + 1) : 0,
+          r3
+        ];
+      }, [t2, n2] = e3(`all`), [r2, i2] = e3(`spaces`);
+      return {
+        allLoaded: t2,
+        allTotal: n2,
+        spacesLoaded: r2,
+        spacesTotal: i2,
+        catchingUp: this.isCatchingUp()
+      };
     }
     getListData(e3) {
       var t2 = this.lists.get(e3);
@@ -23588,18 +23648,35 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
     invokeLifecycleListeners(e3, t2, n2) {
       this.emit(EN.Lifecycle, e3, t2, n2);
     }
+    wakeFromSleep() {
+      if (this.sleepCancel) {
+        var e3 = this.sleepCancel;
+        this.sleepCancel = void 0, e3();
+      }
+    }
+    interruptibleSleep(e3) {
+      return this.terminated || e3 <= 0 ? Promise.resolve() : new Promise((t2) => {
+        var n2 = setTimeout(() => {
+          this.sleepCancel === r2 && (this.sleepCancel = void 0), t2();
+        }, e3), r2 = () => {
+          clearTimeout(n2), t2();
+        };
+        this.sleepCancel = r2;
+      });
+    }
     resend() {
+      this.wakeFromSleep();
     }
     resendInterrupting() {
       var e3;
-      this.abortedByUs = true, (e3 = this.abortController) == null || e3.abort(), this.abortController = new AbortController();
+      this.abortedByUs = true, this.wakeFromSleep(), (e3 = this.abortController) == null || e3.abort(), this.abortController = new AbortController();
     }
     poke() {
       this.terminated || this.resendInterrupting();
     }
     stop() {
       var e3;
-      this.terminated = true, this.abortedByUs = true, (e3 = this.abortController) == null || e3.abort(), this.removeAllListeners(EN.Lifecycle), this.removeAllListeners(EN.RoomData);
+      this.terminated = true, this.abortedByUs = true, this.wakeFromSleep(), (e3 = this.abortController) == null || e3.abort(), this.removeAllListeners(EN.Lifecycle), this.removeAllListeners(EN.RoomData);
     }
     posStorageKey() {
       return `mxjssdk_sss_pos_${this.client.getUserId() ?? `@unknown:unknown`}_${this.client.getDeviceId() ?? `nodevice`}_${this.connId ?? `main`}`;
@@ -23641,67 +23718,73 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
           (r2 = localStorage) == null || r2.removeItem(`mxjssdk_sss_pos_${i2}_${a2}_main`);
         } catch {
         }
-        for (var o2 = 0, s2 = 0, c2 = /* @__PURE__ */ new Map(), l2 = 0, u2 = 350, d2 = 12, f2 = function* () {
-          e3.forceReinit && (e3.forceReinit = false, n2 = void 0, e3.persistPos(void 0), e3.shrinkToInitialWindows(), e3.lists.forEach((e4) => e4.setModified(true)), e3.confirmedRoomSubscriptions = /* @__PURE__ */ new Set());
-          var t3;
+        for (var o2 = 0, s2 = 0, c2 = /* @__PURE__ */ new Map(), l2 = 0, u2 = true, d2 = 350, f2 = 12, p2 = 50, m2 = function* () {
+          e3.forceReinit && (e3.forceReinit = false, n2 = void 0, e3.persistPos(void 0), e3.shrinkToInitialWindows(), e3.lists.forEach((e4) => e4.setModified(true)), e3.confirmedRoomSubscriptions = /* @__PURE__ */ new Set(), c2.clear());
+          var t3, r3 = {}, i3 = [], a3 = [];
           try {
-            var r3 = {};
+            var m3 = {};
             e3.lists.forEach((e4, t4) => {
-              r3[t4] = e4.getList(true);
-            });
-            var i3 = Object.entries(r3).some((e4) => {
+              m3[t4] = e4.getList(true);
+            }), r3 = m3;
+            var h2 = Object.entries(m3).some((e4) => {
               var [t4, n3] = e4;
               return c2.get(t4) !== JSON.stringify(n3.ranges ?? []);
-            }), a3 = jN(e3.desiredRoomSubscriptions, e3.confirmedRoomSubscriptions).size > 0, f3 = n2 === void 0, p2 = f3 ? 0 : l2 > 0 ? Math.min(u2, e3.timeoutMS) : e3.timeoutMS;
-            !f3 && l2 > 0 && --l2;
-            var m2 = yN({
-              lists: r3,
+            }), g2 = Array.from(jN(e3.desiredRoomSubscriptions, e3.confirmedRoomSubscriptions));
+            g2.length > p2 && g2.sort((t4, n3) => (e3.roomIdToCustomSubscription.has(t4) ? 1 : 0) - (e3.roomIdToCustomSubscription.has(n3) ? 1 : 0)), i3 = g2.slice(0, p2), a3 = Array.from(jN(e3.confirmedRoomSubscriptions, e3.desiredRoomSubscriptions));
+            var _2 = i3.length > 0, v2 = n2 === void 0, y2 = v2 || u2 || h2 || _2 ? 0 : l2 > 0 ? Math.min(d2, e3.timeoutMS) : e3.timeoutMS;
+            !v2 && !u2 && !h2 && !_2 && l2 > 0 && --l2;
+            var b2 = yN({
+              lists: m3,
               pos: n2,
-              timeout: p2,
-              clientTimeout: f3 || i3 || a3 ? Math.max(p2 + bN, xN) : p2 + bN,
-              extensions: yield e3.getExtensionRequest(f3)
+              timeout: y2,
+              clientTimeout: v2 || h2 || _2 ? Math.max(y2 + bN, xN) : y2 + bN,
+              extensions: yield e3.getExtensionRequest(v2)
             }, e3.connId ? {
               conn_id: e3.connId
-            } : {}), h2 = jN(e3.desiredRoomSubscriptions, e3.confirmedRoomSubscriptions), g2 = jN(e3.confirmedRoomSubscriptions, e3.desiredRoomSubscriptions);
-            if (g2.size > 0 && (m2.unsubscribe_rooms = Array.from(g2)), h2.size > 0) {
-              m2.room_subscriptions = {};
-              for (var _2 of h2) {
-                var v2 = e3.roomIdToCustomSubscription.get(_2), y2 = e3.roomSubscriptionInfo;
-                v2 && e3.customSubscriptions.has(v2) && (y2 = e3.customSubscriptions.get(v2)), m2.room_subscriptions[_2] = y2;
+            } : {});
+            if (a3.length > 0 && (b2.unsubscribe_rooms = a3), i3.length > 0) {
+              b2.room_subscriptions = {};
+              for (var x2 of i3) {
+                var S2 = e3.roomIdToCustomSubscription.get(x2), ee2 = e3.roomSubscriptionInfo;
+                S2 && e3.customSubscriptions.has(S2) && (ee2 = e3.customSubscriptions.get(S2)), b2.room_subscriptions[x2] = ee2;
               }
             }
-            e3.abortedByUs = false, e3.pendingReq = e3.client.slidingSync(m2, e3.proxyBaseUrl, e3.abortController.signal), t3 = yield e3.pendingReq, o2 = 0;
-            for (var b2 of h2) e3.confirmedRoomSubscriptions.add(b2);
-            for (var x2 of g2) e3.confirmedRoomSubscriptions.delete(x2);
-            e3.lists.forEach((e4) => {
-              e4.setModified(false);
-            });
-            for (var [S2, ee2] of Object.entries(r3)) c2.set(S2, JSON.stringify(ee2.ranges ?? []));
-            t3.lists = t3.lists ?? {}, t3.rooms = t3.rooms ?? {}, t3.extensions = t3.extensions ?? {};
+            e3.abortedByUs = false, e3.pendingReq = e3.client.slidingSync(b2, e3.proxyBaseUrl, e3.abortController.signal), t3 = yield e3.pendingReq, o2 = 0, u2 = false, t3.lists = t3.lists ?? {}, t3.rooms = t3.rooms ?? {}, t3.extensions = t3.extensions ?? {};
             var C2 = t3.extensions.to_device;
-            Array.isArray(C2?.events) && C2.events.length > 0 && (l2 = d2), Object.keys(t3.lists).forEach((n3) => {
+            Array.isArray(C2?.events) && C2.events.length > 0 && (l2 = f2), Object.keys(t3.lists).forEach((n3) => {
               var r4 = e3.lists.get(n3);
               !r4 || !t3 || (r4.joinedCount = t3.lists[n3].count);
             }), e3.invokeLifecycleListeners(CN.RequestFinished, t3);
           } catch (t4) {
-            if (t4.httpStatus) {
-              e3.invokeLifecycleListeners(CN.RequestFinished, null, t4);
-              var te2 = t4.errcode;
-              if (t4.httpStatus === 400 && (!te2 || te2 === `M_UNKNOWN_POS`)) return e3.resetup(), n2 = void 0, e3.persistPos(void 0), e3.shrinkToInitialWindows(), yield _E(50), 0;
-            } else if (e3.abortedByUs || e3.terminated) return 0;
-            else t4.name === `AbortError` && e3.invokeLifecycleListeners(CN.RequestFinished, null, t4);
+            if (e3.abortedByUs || e3.terminated) return 0;
+            var te2 = t4 instanceof Error ? t4 : Error(String(t4));
+            if (e3.invokeLifecycleListeners(CN.RequestFinished, null, te2), t4.httpStatus) {
+              var ne2 = t4.errcode;
+              if (t4.httpStatus === 400 && (!ne2 || ne2 === `M_UNKNOWN_POS`)) return e3.resetup(), n2 = void 0, e3.persistPos(void 0), e3.shrinkToInitialWindows(), c2.clear(), yield e3.interruptibleSleep(50), 0;
+            }
             D.error(t4), o2 += 1;
-            var ne2 = Math.min(3e4, 1e3 * 2 ** Math.min(o2 - 1, 5));
-            yield _E(ne2 + Math.floor(ne2 * 0.2 * Math.random()));
+            var w2 = Math.min(3e4, 1e3 * 2 ** Math.min(o2 - 1, 5)), re2 = Math.floor(w2 * 0.2 * Math.random());
+            yield e3.interruptibleSleep(w2 + re2);
           }
           if (!t3) return 0;
           try {
-            for (var w2 in yield e3.onPreExtensionsResponse(t3.extensions), t3.rooms) yield e3.invokeRoomDataListeners(w2, t3.rooms[w2]);
-            e3.invokeLifecycleListeners(CN.Complete, t3), yield e3.onPostExtensionsResponse(t3.extensions), s2 = 0, n2 = t3.pos, e3.persistPos(n2);
+            for (var ie2 in yield e3.onPreExtensionsResponse(t3.extensions), t3.rooms) yield e3.invokeRoomDataListeners(ie2, t3.rooms[ie2]);
+            for (var ae2 of i3) e3.confirmedRoomSubscriptions.add(ae2);
+            for (var oe2 of a3) e3.confirmedRoomSubscriptions.delete(oe2);
+            e3.lists.forEach((e4) => {
+              e4.setModified(false);
+            });
+            for (var [se2, ce2] of Object.entries(r3)) c2.set(se2, JSON.stringify(ce2.ranges ?? []));
+            if (e3.invokeLifecycleListeners(CN.Complete, t3), yield e3.onPostExtensionsResponse(t3.extensions), s2 = 0, n2 = t3.pos, e3.beforePersistPos) try {
+              yield e3.beforePersistPos();
+            } catch (e4) {
+              D.warn(`SlidingSync: beforePersistPos failed`, e4);
+            }
+            e3.persistPos(n2);
           } catch (r4) {
-            s2 += 1, s2 >= 3 ? (D.error(`SlidingSync(${e3.connId ?? `main`}): response processing failed ${s2}x; advancing pos past the poisoned batch`, r4), s2 = 0, n2 = t3.pos, e3.persistPos(n2)) : (D.error(`SlidingSync(${e3.connId ?? `main`}): response processing failed; keeping pos for redelivery (attempt ${s2})`, r4), yield _E(1e3 * s2));
+            s2 += 1, s2 >= 3 ? (D.error(`SlidingSync(${e3.connId ?? `main`}): response processing failed ${s2}x; advancing pos past the poisoned batch`, r4), s2 = 0, n2 = t3.pos, e3.persistPos(n2)) : (D.error(`SlidingSync(${e3.connId ?? `main`}): response processing failed; keeping pos for redelivery (attempt ${s2})`, r4), yield e3.interruptibleSleep(1e3 * s2));
           }
-        }; !e3.terminated; ) yield* f2();
+        }; !e3.terminated; ) yield* m2();
       })();
     }
   };
@@ -23801,12 +23884,11 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         ...p2,
         ...m2.filter((e3) => !XN(e3) || !h2.has(XN(e3)))
       ];
-      g2.length > zN && m2.length > 0 && t2.prev_batch ? (s2.timeline = m2, s2.prev_batch = t2.prev_batch) : (s2.timeline = g2, s2.prev_batch = e2.prev_batch);
+      g2.length > zN ? m2.length > 0 && t2.prev_batch ? (s2.timeline = m2, s2.prev_batch = t2.prev_batch) : (s2.timeline = [], s2.prev_batch = void 0, s2.limited = true) : (s2.timeline = g2, s2.prev_batch = e2.prev_batch);
     }
     return YN(s2);
   }
-  let QN, $N, eP, tP, nP, rP, iP, aP, oP;
-  QN = class {
+  var QN = class {
     constructor(e2, t2) {
       this.logger = t2, o(this, `dbPromise`, null), o(this, `records`, /* @__PURE__ */ new Map()), o(this, `dirty`, /* @__PURE__ */ new Set()), o(this, `deletes`, /* @__PURE__ */ new Set()), o(this, `dropped`, false), o(this, `flushTimer`, null), o(this, `closed`, false), o(this, `dbName`, void 0), this.dbName = `mxjssdk_sss_cache_${e2 ?? `anon`}`;
     }
@@ -23880,6 +23962,8 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
           return n2.map((e3) => ({
             roomId: e3.roomId,
             data: PN(PN({}, e3.data), {}, {
+              required_state: (e3.data.required_state ?? []).map((e4) => PN({}, e4)),
+              timeline: (e3.data.timeline ?? []).map((e4) => PN({}, e4)),
               initial: true,
               limited: true
             }),
@@ -23898,9 +23982,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
           this.records.set(e2, PN(PN({
             roomId: e2,
             data: a2,
-            receipt: n2 ?? i2?.receipt,
-            accountData: r2 ?? i2?.accountData,
-            bump: t2.bump_stamp ?? Date.now()
+            receipt: n2 === void 0 ? i2?.receipt : n2,
+            accountData: r2 === void 0 ? i2?.accountData : r2,
+            bump: t2.bump_stamp ?? i2?.bump ?? 0
           }, UN(a2) ? {
             pin: 1
           } : {}), {}, {
@@ -23911,6 +23995,16 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
           return;
         }
         this.flushTimer ||= setTimeout(() => void this.flush(), HN);
+      }
+    }
+    updateRoomMeta(e2, t2, n2) {
+      if (!(this.closed || !this.idb || JN())) {
+        var r2 = this.records.get(e2);
+        r2 && (this.records.set(e2, PN(PN({}, r2), {}, {
+          receipt: t2 === void 0 ? r2.receipt : t2,
+          accountData: n2 === void 0 ? r2.accountData : n2,
+          ts: Date.now()
+        })), this.dirty.add(e2), this.flushTimer ||= setTimeout(() => void this.flush(), HN));
       }
     }
     forget(e2) {
@@ -23953,21 +24047,26 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
           e2.prune();
           var t2 = [
             ...e2.dirty
-          ].map((t3) => e2.records.get(t3)).filter((e3) => !!e3), n2 = [
+          ], n2 = t2.map((t3) => e2.records.get(t3)).filter((e3) => !!e3), r2 = [
             ...e2.deletes
-          ], r2 = e2.dropped;
-          e2.dirty.clear(), e2.deletes.clear();
-          var i2 = yield e2.open();
-          if (i2) try {
-            yield new Promise((a2) => {
-              var o2 = e2.tx(i2, [
+          ], i2 = e2.dropped, a2 = yield e2.open();
+          if (a2) try {
+            if (yield new Promise((t3) => {
+              var o3 = e2.tx(a2, [
                 LN,
                 RN
-              ], `readwrite`), s2 = o2.objectStore(LN);
-              for (var c2 of t2) s2.put(c2);
-              for (var l2 of n2) s2.delete(l2);
-              o2.objectStore(RN).put(IN, `schema`), r2 && o2.objectStore(RN).put(true, `dropped`), o2.oncomplete = () => a2(), o2.onerror = () => a2(), o2.onabort = () => a2();
-            });
+              ], `readwrite`), s3 = o3.objectStore(LN);
+              for (var c2 of n2) s3.put(c2);
+              for (var l2 of r2) s3.delete(l2);
+              o3.objectStore(RN).put(IN, `schema`), i2 && o3.objectStore(RN).put(true, `dropped`), o3.oncomplete = () => t3(true), o3.onerror = () => {
+                e2.logger.warn(`[sss-cache] flush tx error`, o3.error), t3(false);
+              }, o3.onabort = () => {
+                e2.logger.warn(`[sss-cache] flush tx aborted`, o3.error), t3(false);
+              };
+            })) {
+              for (var o2 of t2) e2.dirty.delete(o2);
+              for (var s2 of r2) e2.deletes.delete(s2);
+            }
           } catch (t3) {
             e2.logger.warn(`[sss-cache] flush failed`, t3);
           }
@@ -23999,10 +24098,32 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
       })();
     }
   };
-  $N = 3;
-  eP = 3e4;
-  tP = `lean-materialize`;
-  nP = class {
+  function $N(e2, t2) {
+    var n2 = Object.keys(e2);
+    if (Object.getOwnPropertySymbols) {
+      var r2 = Object.getOwnPropertySymbols(e2);
+      t2 && (r2 = r2.filter(function(t3) {
+        return Object.getOwnPropertyDescriptor(e2, t3).enumerable;
+      })), n2.push.apply(n2, r2);
+    }
+    return n2;
+  }
+  function eP(e2) {
+    for (var t2 = 1; t2 < arguments.length; t2++) {
+      var n2 = arguments[t2] == null ? {} : arguments[t2];
+      t2 % 2 ? $N(Object(n2), true).forEach(function(t3) {
+        o(e2, t3, n2[t3]);
+      }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e2, Object.getOwnPropertyDescriptors(n2)) : $N(Object(n2)).forEach(function(t3) {
+        Object.defineProperty(e2, t3, Object.getOwnPropertyDescriptor(n2, t3));
+      });
+    }
+    return e2;
+  }
+  let tP, nP, rP, iP, aP, oP, sP, cP;
+  tP = 3;
+  nP = 3e4;
+  rP = `lean-materialize`;
+  iP = class {
     constructor(e2) {
       this.crypto = e2;
     }
@@ -24027,7 +24148,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
       })();
     }
   };
-  rP = class {
+  aP = class {
     constructor(e2, t2) {
       this.client = e2, this.cryptoCallbacks = t2, o(this, `nextBatch`, null);
     }
@@ -24054,13 +24175,13 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         HA(t2.cryptoCallbacks ? yield t2.cryptoCallbacks.preprocessToDeviceMessages(n2) : n2.map((e3) => ({
           message: e3,
           encryptionInfo: null
-        })), t2.client), t2.nextBatch = e2.next_batch;
+        })), t2.client), e2.next_batch !== void 0 && (t2.nextBatch = e2.next_batch);
       })();
     }
   };
-  iP = class {
-    constructor(e2) {
-      this.client = e2;
+  oP = class {
+    constructor(e2, t2) {
+      this.client = e2, this.onRoomUpdated = t2;
     }
     name() {
       return `account_data`;
@@ -24079,19 +24200,19 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
       var t2 = this;
       return l(function* () {
         for (var n2 in e2.global && e2.global.length > 0 && t2.processGlobalAccountData(e2.global), e2.rooms) {
-          var r2 = uP(t2.client, n2, e2.rooms[n2]), i2 = t2.client.getRoom(n2);
-          if (!i2) {
+          var r2, i2 = fP(t2.client, n2, e2.rooms[n2]), a2 = t2.client.getRoom(n2);
+          if (!a2) {
             D.debug(`got account data for room but room doesn't exist on client:`, n2);
             continue;
           }
-          i2.addAccountData(r2), r2.forEach((e3) => {
+          a2.addAccountData(i2), i2.forEach((e3) => {
             t2.client.emit(X.Event, e3);
-          });
+          }), (r2 = t2.onRoomUpdated) == null || r2.call(t2, n2);
         }
       })();
     }
     processGlobalAccountData(e2) {
-      var t2 = uP(this.client, void 0, e2), n2 = t2.reduce((e3, t3) => (e3[t3.getType()] = this.client.store.getAccountData(t3.getType()), e3), {});
+      var t2 = fP(this.client, void 0, e2), n2 = t2.reduce((e3, t3) => (e3[t3.getType()] = this.client.store.getAccountData(t3.getType()), e3), {});
       this.client.store.storeAccountDataEvents(t2), t2.forEach((e3) => {
         if (e3.getType() === k.PushRules) {
           var t3 = e3.getContent(), r2 = n2[k.PushRules]?.getContent();
@@ -24102,7 +24223,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
       });
     }
   };
-  aP = class {
+  sP = class {
     constructor(e2) {
       this.client = e2;
     }
@@ -24122,15 +24243,15 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
     onResponse(e2) {
       var t2 = this;
       return l(function* () {
-        if (e2 != null && e2.rooms) for (var n2 in e2.rooms) dP(t2.client, n2, [
+        if (e2 != null && e2.rooms) for (var n2 in e2.rooms) pP(t2.client, n2, [
           e2.rooms[n2]
         ]);
       })();
     }
   };
-  oP = class {
-    constructor(e2) {
-      this.client = e2;
+  cP = class {
+    constructor(e2, t2) {
+      this.client = e2, this.onRoomUpdated = t2;
     }
     name() {
       return `receipts`;
@@ -24148,35 +24269,74 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
     onResponse(e2) {
       var t2 = this;
       return l(function* () {
-        if (e2 != null && e2.rooms) for (var n2 in e2.rooms) dP(t2.client, n2, [
-          e2.rooms[n2]
-        ]);
+        if (e2 != null && e2.rooms) for (var n2 in e2.rooms) {
+          var r2;
+          pP(t2.client, n2, [
+            e2.rooms[n2]
+          ]), (r2 = t2.onRoomUpdated) == null || r2.call(t2, n2);
+        }
       })();
     }
   };
-  sP = class {
+  lP = class {
     constructor(e2, t2, n2, r2) {
-      this.slidingSync = e2, this.client = t2, o(this, `opts`, void 0), o(this, `syncOpts`, void 0), o(this, `syncState`, null), o(this, `syncStateData`, void 0), o(this, `lastPos`, null), o(this, `failCount`, 0), o(this, `encryptionSync`, void 0), o(this, `roomCache`, void 0), o(this, `notifEvents`, []), o(this, `rehydrating`, false), o(this, `liveSyncedRooms`, /* @__PURE__ */ new Set()), o(this, `lastUnknownRoomReinit`, 0), o(this, `leftRoomsSyncApi`, void 0), this.opts = RA(n2), this.syncOpts = zA(r2), this.roomCache = new QN(this.client.getUserId() ?? void 0, this.syncOpts.logger), t2.getNotifTimelineSet() && t2.reEmitter.reEmit(t2.getNotifTimelineSet(), [
+      this.slidingSync = e2, this.client = t2, o(this, `opts`, void 0), o(this, `syncOpts`, void 0), o(this, `syncState`, null), o(this, `syncStateData`, void 0), o(this, `lastPos`, null), o(this, `failCount`, 0), o(this, `encryptionSync`, void 0), o(this, `roomCache`, void 0), o(this, `notifEvents`, []), o(this, `rehydrating`, false), o(this, `liveSyncedRooms`, /* @__PURE__ */ new Set()), o(this, `shelledRooms`, /* @__PURE__ */ new Set()), o(this, `lastUnknownRoomReinit`, 0), o(this, `stopped`, false), o(this, `pushRulesSleepCancel`, void 0), o(this, `onMyMembership`, void 0), o(this, `leftRoomsSyncApi`, void 0), this.opts = RA(n2), this.syncOpts = zA(r2), this.roomCache = new QN(this.client.getUserId() ?? void 0, this.syncOpts.logger), t2.getNotifTimelineSet() && t2.reEmitter.reEmit(t2.getNotifTimelineSet(), [
         R.Timeline,
         R.TimelineReset
-      ]), this.slidingSync.on(EN.Lifecycle, this.onLifecycle.bind(this)), this.slidingSync.on(EN.RoomData, this.onRoomData.bind(this)), this.client.on(R.MyMembership, (e3, t3) => {
-        (t3 === j.Leave || t3 === j.Ban) && (this.roomCache.forget(e3.roomId), this.liveSyncedRooms.delete(e3.roomId));
-      }), [
-        new iP(this.client),
-        new aP(this.client),
-        new oP(this.client)
+      ]), this.slidingSync.on(EN.Lifecycle, this.onLifecycle.bind(this)), this.slidingSync.on(EN.RoomData, this.onRoomData.bind(this)), this.slidingSync.setBeforePersistPos(() => this.roomCache.flush()), this.onMyMembership = (e3, t3) => {
+        (t3 === j.Leave || t3 === j.Ban) && (this.roomCache.forget(e3.roomId), this.liveSyncedRooms.delete(e3.roomId), this.shelledRooms.delete(e3.roomId), this.slidingSync.unsubscribeRoom(e3.roomId));
+      }, this.client.on(R.MyMembership, this.onMyMembership);
+      var i2 = (e3) => {
+        var t3 = this.client.getRoom(e3);
+        if (t3) {
+          var { receipt: n3, accountData: r3 } = this.snapshotRoomMeta(t3);
+          this.roomCache.updateRoomMeta(e3, n3, r3);
+        }
+      };
+      [
+        new oP(this.client, i2),
+        new sP(this.client),
+        new cP(this.client, i2)
       ].forEach((e3) => {
         this.slidingSync.registerExtension(e3);
       }), this.encryptionSync = new AN(this.client.baseUrl, /* @__PURE__ */ new Map(), {
         timeline_limit: 0,
         required_state: []
-      }, this.client, eP, `encryption`);
-      var i2 = [
-        new rP(this.client, this.syncOpts.cryptoCallbacks)
+      }, this.client, nP, AN.getTabConnId(`encryption`)), this.encryptionSync.on(EN.Lifecycle, (e3, t3, n3) => {
+        e3 === CN.RequestFinished && n3 && (this.syncOpts.logger.warn(`encryption sliding sync request failed`, n3), this.shouldAbortSync(n3));
+      });
+      var a2 = [
+        new aP(this.client, this.syncOpts.cryptoCallbacks)
       ];
-      this.syncOpts.cryptoCallbacks && i2.push(new nP(this.syncOpts.cryptoCallbacks)), i2.forEach((e3) => {
+      this.syncOpts.cryptoCallbacks && a2.push(new iP(this.syncOpts.cryptoCallbacks)), a2.forEach((e3) => {
         this.encryptionSync.registerExtension(e3);
       });
+    }
+    snapshotRoomMeta(e2) {
+      var t2, n2 = this.client.getUserId(), r2 = n2 ? e2.getEventReadUpTo(n2, false) : null;
+      if (n2 && r2) {
+        var i2 = e2.findEventById(r2)?.getTs() ?? 0;
+        t2 = {
+          type: `m.receipt`,
+          content: {
+            [r2]: {
+              "m.read": {
+                [n2]: {
+                  ts: i2
+                }
+              }
+            }
+          }
+        };
+      }
+      var a2 = Array.from(e2.accountData.values()).map((e3) => ({
+        type: e3.getType(),
+        content: e3.getContent()
+      }));
+      return {
+        receipt: t2,
+        accountData: a2
+      };
     }
     onRoomData(e2, t2) {
       var n2 = this;
@@ -24191,29 +24351,11 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             }
             r2 = VA(n2.client, e2, n2.opts);
           }
-          if (yield n2.processRoomData(n2.client, r2, t2), !n2.rehydrating) {
-            n2.liveSyncedRooms.add(e2);
-            var a2, o2 = n2.client.getUserId(), s2 = o2 ? r2.getEventReadUpTo(o2, false) : null;
-            if (o2 && s2) {
-              var c2 = r2.findEventById(s2)?.getTs() ?? 0;
-              a2 = {
-                type: `m.receipt`,
-                content: {
-                  [s2]: {
-                    "m.read": {
-                      [o2]: {
-                        ts: c2
-                      }
-                    }
-                  }
-                }
-              };
-            }
-            var l2 = Array.from(r2.accountData.values()).map((e3) => ({
-              type: e3.getType(),
-              content: e3.getContent()
-            }));
-            n2.roomCache.put(e2, t2, a2, l2.length ? l2 : void 0);
+          if (yield n2.processRoomData(n2.client, r2, t2), n2.rehydrating) (t2.timeline?.length ?? 0) === 0 && !t2.invite_state && n2.shelledRooms.add(e2);
+          else {
+            n2.liveSyncedRooms.add(e2), ((t2.timeline?.length ?? 0) > 0 || r2.getLiveTimeline().getEvents().length > 0) && n2.shelledRooms.delete(e2);
+            var { receipt: a2, accountData: o2 } = n2.snapshotRoomMeta(r2);
+            n2.roomCache.put(e2, t2, a2, o2);
           }
         } catch (t3) {
           n2.syncOpts.logger.error(`Failed to process sliding-sync data for room ${e2}; skipping`, t3);
@@ -24224,23 +24366,24 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
       switch (n2 && this.syncOpts.logger.debug(`onLifecycle`, e2, n2), e2) {
         case CN.Complete:
           if (this.purgeNotifications(), !t2) break;
+          var r2 = this.slidingSync.isCatchingUp();
           this.lastPos || this.updateSyncState(B.Prepared, {
             oldSyncToken: void 0,
             nextSyncToken: t2.pos,
-            catchingUp: false,
+            catchingUp: r2,
             fromCache: false
           }), this.updateSyncState(B.Syncing, {
             oldSyncToken: this.lastPos,
             nextSyncToken: t2.pos,
-            catchingUp: false,
+            catchingUp: r2,
             fromCache: false
           }), this.lastPos = t2.pos;
           break;
         case CN.RequestFinished:
           if (n2) {
-            if (this.failCount += 1, this.updateSyncState(this.failCount > $N ? B.Error : B.Reconnecting, {
-              error: new Mk(n2)
-            }), this.shouldAbortSync(new Mk(n2))) return;
+            if (this.failCount += 1, this.updateSyncState(this.failCount > tP ? B.Error : B.Reconnecting, {
+              error: n2
+            }), this.shouldAbortSync(n2)) return;
           } else this.failCount = 0, this.syncOpts.logger.debug(`SlidingSyncState.RequestFinished with ${Object.keys(t2?.rooms || []).length} rooms`);
           break;
       }
@@ -24302,7 +24445,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
       });
     }
     shouldAbortSync(e2) {
-      return e2.errcode === `M_UNKNOWN_TOKEN` ? (this.syncOpts.logger.warn(`Token no longer valid - assuming logout`), this.stop(), this.updateSyncState(B.Error, {
+      return (e2.errcode ?? e2.data?.errcode) === `M_UNKNOWN_TOKEN` ? (this.syncOpts.logger.warn(`Token no longer valid - assuming logout`), this.stop(), this.updateSyncState(B.Error, {
         error: e2
       }), true) : false;
     }
@@ -24310,8 +24453,8 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
       var r2 = this;
       return l(function* () {
         var i2, a2 = !e2.store.getRoom(t2.roomId);
-        n2 = cP(e2, t2.roomId, n2);
-        var o2 = uP(r2.client, t2.roomId, n2.required_state), s2 = uP(r2.client, t2.roomId, n2.timeline, false), c2 = [], u2 = t2.getLiveTimeline().getEvents(), d2 = u2.length > 0, f2 = false;
+        n2 = uP(e2, t2.roomId, n2);
+        var o2 = fP(r2.client, t2.roomId, n2.required_state), s2 = fP(r2.client, t2.roomId, n2.timeline, false), c2 = [], u2 = t2.getLiveTimeline().getEvents(), d2 = u2.length > 0, f2 = false;
         if (n2.limited || n2.initial) {
           var p2 = /* @__PURE__ */ new Set();
           u2.forEach((e3) => {
@@ -24332,8 +24475,8 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
           }
         }
         var y2 = t2.hasEncryptionStateEvent();
-        if (n2.notification_count != null && t2.setUnreadNotificationCount(L.Total, n2.notification_count), n2.highlight_count != null && (!y2 || y2 && t2.getUnreadNotificationCount(L.Highlight) <= 0) && t2.setUnreadNotificationCount(L.Highlight, n2.highlight_count), n2.bump_stamp && t2.setBumpStamp(n2.bump_stamp), Number.isInteger(n2.invited_count) && t2.currentState.setInvitedMemberCount(n2.invited_count), Number.isInteger(n2.joined_count) && (t2.currentState.setJoinedMemberCount(n2.joined_count), y2 && t2.membersLoaded() && n2.joined_count > t2.getJoinedMembers().length && t2.invalidateLoadedMembers()), n2.invite_state) {
-          var b2, x2 = uP(r2.client, t2.roomId, n2.invite_state);
+        if (n2.notification_count != null && t2.setUnreadNotificationCount(L.Total, n2.notification_count), n2.highlight_count != null && (!y2 || y2 && t2.getUnreadNotificationCount(L.Highlight) <= 0) && t2.setUnreadNotificationCount(L.Highlight, n2.highlight_count), n2.bump_stamp && t2.setBumpStamp(n2.bump_stamp), Number.isInteger(n2.invited_count) && t2.currentState.setInvitedMemberCount(n2.invited_count), Number.isInteger(n2.joined_count) && t2.currentState.setJoinedMemberCount(n2.joined_count), n2.invite_state) {
+          var b2, x2 = fP(r2.client, t2.roomId, n2.invite_state);
           yield r2.injectRoomEvents(t2, x2);
           var S2 = r2.client.getUserId(), ee2 = S2 ? t2.currentState.getStateEvents(k.RoomMember, S2) : null, C2 = ee2 == null || (b2 = ee2.getContent()) == null ? void 0 : b2.membership;
           t2.updateMyMembership(C2 ?? j.Invite), n2.initial && a2 && (t2.recalculate(), r2.client.store.storeRoom(t2), r2.client.emit(X.Room, t2)), x2.forEach((e3) => {
@@ -24341,11 +24484,11 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
           });
           return;
         }
-        n2.limited && !f2 && !d2 && t2.getLiveTimeline().setPaginationToken(n2.prev_batch ?? null, N.BACKWARDS);
-        var te2 = !r2.liveSyncedRooms.has(t2.roomId) && (!!n2.initial || r2.lastPos === void 0);
+        !f2 && !d2 && n2.prev_batch && t2.getLiveTimeline().setPaginationToken(n2.prev_batch, N.BACKWARDS);
+        var te2 = !r2.liveSyncedRooms.has(t2.roomId) && (!!n2.initial || !r2.lastPos);
         yield r2.injectRoomEvents(t2, o2, s2, te2), t2.addEphemeralEvents(c2);
         var ne2 = e2.getUserId(), w2 = ne2 ? t2.currentState.getStateEvents(k.RoomMember, ne2) : null, re2 = w2 == null || (i2 = w2.getContent()) == null ? void 0 : i2.membership;
-        t2.updateMyMembership(re2 ?? j.Join), t2.setMSC4186SummaryData(n2.heroes, n2.joined_count, n2.invited_count), t2.recalculate(), n2.initial && a2 && (e2.store.storeRoom(t2), e2.emit(X.Room, t2)), r2.addNotifications(s2);
+        t2.updateMyMembership(re2 ?? j.Join), t2.setMSC4186SummaryData(n2.heroes, n2.joined_count, n2.invited_count), y2 && Number.isInteger(n2.joined_count) && t2.membersLoaded() && n2.joined_count !== t2.getJoinedMembers().length && t2.invalidateLoadedMembers(), t2.recalculate(), n2.initial && a2 && (e2.store.storeRoom(t2), e2.emit(X.Room, t2)), r2.addNotifications(s2);
         var ie2 = (function() {
           var n3 = l(function* (n4) {
             e2.emit(X.Event, n4), n4.isState() && n4.getType() == k.RoomEncryption && r2.syncOpts.cryptoCallbacks && (yield r2.syncOpts.cryptoCallbacks.onCryptoEvent(t2, n4));
@@ -24367,10 +24510,21 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
           for (var c2 of t2) r2.client.getPushActionsForEvent(c2);
           o2.initialiseState(t2);
         }
-        s2 || (e2.oldState.setStateEvents(t2), e2.currentState.setStateEvents(t2)), yield e2.addLiveEvents(i2, {
+        if (s2 || (e2.oldState.setStateEvents(t2), e2.currentState.setStateEvents(t2)), yield e2.addLiveEvents(i2, {
           fromCache: a2,
-          addToState: false
-        }), e2.recalculate(), r2.resolveInvites(e2);
+          addToState: true
+        }), t2.length > 0 && i2.some((e3) => e3.isState())) {
+          var l2 = [];
+          for (var u2 of t2) {
+            var d2 = u2.getId();
+            if (!(!u2.isState() || d2 && d2.startsWith(`$fake-sliding-sync-`))) {
+              var f2 = e2.currentState.getStateEvents(u2.getType(), u2.getStateKey());
+              f2 && f2.getId() !== d2 && l2.push(u2);
+            }
+          }
+          l2.length > 0 && e2.currentState.setStateEvents(l2);
+        }
+        e2.recalculate(), r2.resolveInvites(e2);
       })();
     }
     resolveInvites(e2) {
@@ -24398,6 +24552,12 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
     hasLiveSynced(e2) {
       return this.liveSyncedRooms.has(e2);
     }
+    isRoomShelled(e2) {
+      return this.shelledRooms.has(e2);
+    }
+    getSlidingSyncProgress() {
+      return this.slidingSync.getListProgress();
+    }
     rehydrateFromCache() {
       var e2 = this;
       return l(function* () {
@@ -24412,7 +24572,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         try {
           for (var { roomId: n2, data: r2, receipt: i2, accountData: a2 } of t2) {
             if (yield e2.onRoomData(n2, r2), i2) try {
-              dP(e2.client, n2, [
+              pP(e2.client, n2, [
                 i2
               ]);
             } catch (t3) {
@@ -24420,7 +24580,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             }
             if (a2 != null && a2.length) try {
               var o2 = e2.client.getRoom(n2);
-              o2 && o2.addAccountData(uP(e2.client, n2, a2));
+              o2 && o2.addAccountData(fP(e2.client, n2, a2));
             } catch (t3) {
               e2.syncOpts.logger.debug(`[sss-cache] account_data replay failed`, t3);
             }
@@ -24437,43 +24597,72 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
       var e2 = this;
       return l(function* () {
         var t2;
-        for (e2.syncOpts.logger.debug(`Sliding sync init loop`), ((yield e2.rehydrateFromCache()) === 0 || e2.roomCache.droppedRecords) && (e2.slidingSync.clearPersistedPos(), yield e2.roomCache.clearDropped()); !e2.client.isGuest(); ) try {
-          e2.syncOpts.logger.debug(`Getting push rules...`);
-          var n2 = yield e2.client.getPushRules();
-          e2.syncOpts.logger.debug(`Got push rules`), e2.client.pushRules = n2;
-          break;
-        } catch (t3) {
-          if (e2.syncOpts.logger.error(`Getting push rules failed`, t3), e2.shouldAbortSync(t3)) return;
-        }
-        Promise.all([
+        e2.syncOpts.logger.debug(`Sliding sync init loop`), e2.stopped = false;
+        var n2 = yield e2.rehydrateFromCache();
+        (n2 === 0 || e2.roomCache.droppedRecords) && (e2.slidingSync.clearPersistedPos(), yield e2.roomCache.clearDropped()), n2 > 0 && !e2.stopped && e2.updateSyncState(B.Prepared, {
+          oldSyncToken: void 0,
+          nextSyncToken: void 0,
+          catchingUp: true,
+          fromCache: true
+        });
+        for (var r2 = 0, i2 = function* () {
+          try {
+            e2.syncOpts.logger.debug(`Getting push rules...`);
+            var t3 = yield e2.client.getPushRules();
+            return e2.syncOpts.logger.debug(`Got push rules`), e2.client.pushRules = t3, 0;
+          } catch (t4) {
+            if (e2.stopped) return {
+              v: void 0
+            };
+            e2.syncOpts.logger.error(`Getting push rules failed`, t4);
+            var n3 = t4 instanceof Error ? t4 : Error(String(t4));
+            if (r2 += 1, e2.updateSyncState(r2 > tP ? B.Error : B.Reconnecting, {
+              error: n3
+            }), e2.shouldAbortSync(n3)) return {
+              v: void 0
+            };
+            var i3 = Math.min(3e4, 1e3 * 2 ** Math.min(r2 - 1, 5));
+            yield new Promise((t5) => {
+              var n4 = setTimeout(() => {
+                e2.pushRulesSleepCancel === r3 && (e2.pushRulesSleepCancel = void 0), t5();
+              }, i3), r3 = () => {
+                clearTimeout(n4), t5();
+              };
+              e2.pushRulesSleepCancel = r3;
+            });
+          }
+        }, a2; !e2.client.isGuest() && !e2.stopped && (a2 = yield* i2(), a2 !== 0); ) if (a2) return a2.v;
+        e2.stopped || (Promise.all([
           k.Direct,
-          k.IgnoredUserList,
-          k.PushRules
+          k.IgnoredUserList
         ].map((function() {
           var t3 = l(function* (t4) {
             try {
-              var n3 = yield e2.client.getAccountDataFromServer(t4);
+              var n3 = yield e2.client.getAccountDataFromServer(t4, true);
               if (!n3) return;
-              var [r2] = uP(e2.client, void 0, [
+              var [r3] = fP(e2.client, void 0, [
                 {
                   type: t4,
                   content: n3
                 }
               ]);
-              if (!r2) return;
-              var i2 = e2.client.store.getAccountData(t4);
+              if (!r3) return;
+              var i3 = e2.client.store.getAccountData(t4);
               if (e2.client.store.storeAccountDataEvents([
-                r2
-              ]), e2.client.emit(X.AccountData, r2, i2), t4 === k.Direct && n3 && typeof n3 == `object`) {
-                var a2 = /* @__PURE__ */ new Set();
-                for (var o2 of Object.values(n3)) if (Array.isArray(o2)) for (var s2 of o2) typeof s2 == `string` && a2.add(s2);
-                if (a2.size) {
-                  e2.slidingSync.addCustomSubscription(tP, {
+                r3
+              ]), e2.client.emit(X.AccountData, r3, i3), t4 === k.Direct && n3 && typeof n3 == `object`) {
+                var a3 = /* @__PURE__ */ new Set();
+                for (var o2 of Object.values(n3)) if (Array.isArray(o2)) for (var s2 of o2) typeof s2 == `string` && a3.add(s2);
+                if (a3.size) {
+                  e2.slidingSync.addCustomSubscription(rP, {
                     timeline_limit: 1,
                     required_state: DN
                   });
                   var c2 = e2.slidingSync.getRoomSubscriptions(), l2 = false;
-                  for (var u2 of a2) c2.has(u2) || (c2.add(u2), e2.slidingSync.useCustomSubscription(u2, tP), l2 = true);
+                  for (var u2 of a3) {
+                    var d2 = e2.client.getRoom(u2)?.getMyMembership();
+                    d2 === j.Leave || d2 === j.Ban || c2.has(u2) || (c2.add(u2), e2.slidingSync.useCustomSubscription(u2, rP), l2 = true);
+                  }
                   l2 && e2.slidingSync.modifyRoomSubscriptions(c2);
                 }
               }
@@ -24483,12 +24672,16 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
           return function(e3) {
             return t3.apply(this, arguments);
           };
-        })())), (t2 = e2.encryptionSync) == null || t2.start().catch((t3) => e2.syncOpts.logger.error(`encryption sliding sync failed`, t3)), yield e2.slidingSync.start();
+        })())), (t2 = e2.encryptionSync) == null || t2.start().catch((t3) => e2.syncOpts.logger.error(`encryption sliding sync failed`, t3)), yield e2.slidingSync.start());
       })();
     }
     stop() {
       var e2;
-      this.syncOpts.logger.debug(`SyncApi.stop`), this.slidingSync.stop(), (e2 = this.encryptionSync) == null || e2.stop(), this.roomCache.stop();
+      if (this.syncOpts.logger.debug(`SyncApi.stop`), this.stopped = true, this.pushRulesSleepCancel) {
+        var t2 = this.pushRulesSleepCancel;
+        this.pushRulesSleepCancel = void 0, t2();
+      }
+      this.client.off(R.MyMembership, this.onMyMembership), this.slidingSync.setBeforePersistPos(void 0), this.slidingSync.stop(), (e2 = this.encryptionSync) == null || e2.stop(), this.roomCache.stop(), this.syncState !== B.Stopped && this.updateSyncState(B.Stopped, void 0);
     }
     updateSyncState(e2, t2) {
       var n2 = this.syncState;
@@ -24511,24 +24704,41 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
       }), this.notifEvents = [];
     }
   };
-  function cP(e2, t2, n2) {
+  function uP(e2, t2, n2) {
     if (!n2.name) return n2;
-    for (var r2 of n2.required_state) if (r2.type === k.RoomName && r2.state_key === ``) return r2.content = {
-      name: n2.name
-    }, n2;
-    var i2 = lP(n2, e2.getUserId());
-    return n2.required_state.push({
-      event_id: `$fake-sliding-sync-name-event-` + t2,
-      state_key: ``,
-      type: k.RoomName,
-      content: {
-        name: i2 ?? n2.name
-      },
-      sender: e2.getUserId(),
-      origin_server_ts: (/* @__PURE__ */ new Date()).getTime()
-    }), n2;
+    for (var r2 = n2.required_state ?? [], i2 = 0; i2 < r2.length; i2++) {
+      var a2 = r2[i2];
+      if (a2.type === k.RoomName && a2.state_key === ``) {
+        var o2, s2 = (o2 = a2.event_id) != null && o2.startsWith(`$fake-sliding-sync-name-event-`) ? dP(n2, e2.getUserId()) ?? n2.name : n2.name, c2 = [
+          ...r2
+        ];
+        return c2[i2] = eP(eP({}, a2), {}, {
+          content: {
+            name: s2
+          }
+        }), eP(eP({}, n2), {}, {
+          required_state: c2
+        });
+      }
+    }
+    var l2 = dP(n2, e2.getUserId());
+    return eP(eP({}, n2), {}, {
+      required_state: [
+        ...r2,
+        {
+          event_id: `$fake-sliding-sync-name-event-` + t2,
+          state_key: ``,
+          type: k.RoomName,
+          content: {
+            name: l2 ?? n2.name
+          },
+          sender: e2.getUserId(),
+          origin_server_ts: (/* @__PURE__ */ new Date()).getTime()
+        }
+      ]
+    });
   }
-  function lP(e2, t2) {
+  function dP(e2, t2) {
     var n2 = e2.heroes;
     if (!(!Array.isArray(n2) || n2.length === 0)) {
       var r2 = /* @__PURE__ */ new Set(), i2 = /* @__PURE__ */ new Map();
@@ -24546,7 +24756,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
       if (l2.length !== 0) return l2.length === 1 ? l2[0] : l2.length === 2 ? `${l2[0]} and ${l2[1]}` : `${l2[0]} and ${l2.length - 1} others`;
     }
   }
-  function uP(e2, t2, n2) {
+  function fP(e2, t2, n2) {
     var r2 = arguments.length > 3 && arguments[3] !== void 0 ? arguments[3] : true, i2 = e2.getEventMapper({
       decrypt: r2
     });
@@ -24554,8 +24764,8 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
       return e3.room_id = t2, i2(e3);
     });
   }
-  function dP(e2, t2, n2) {
-    var r2 = uP(e2, t2, n2), i2 = e2.getRoom(t2);
+  function pP(e2, t2, n2) {
+    var r2 = fP(e2, t2, n2), i2 = e2.getRoom(t2);
     if (!i2) {
       D.debug(`got ephemeral events for room but room doesn't exist on client:`, t2);
       return;
@@ -24564,11 +24774,11 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
       e2.emit(X.Event, t3);
     });
   }
-  let mP;
-  fP = new T(`m.beacon_info`, `org.matrix.msc3672.beacon_info`);
-  pP = new T(`m.beacon`, `org.matrix.msc3672.beacon`);
-  mP = false;
-  hP = class e2 {
+  let gP;
+  mP = new T(`m.beacon_info`, `org.matrix.msc3672.beacon_info`);
+  hP = new T(`m.beacon`, `org.matrix.msc3672.beacon`);
+  gP = false;
+  _P = class e2 {
     static RETRY_BACKOFF_RATELIMIT(e3, t2, n2) {
       return Kk(n2, t2, false);
     }
@@ -24583,12 +24793,12 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
           this.disableQueue(e3);
           return;
         }
-        gP(`Queue '%s' has %s pending events`, e3, this.queues[e3].length), Promise.resolve().then(() => this.procFn(t3.event)).then((n3) => {
-          this.removeNextEvent(e3), gP(`Queue '%s' sent event %s`, e3, t3.event.getId()), t3.resolvers.resolve(n3), this.processQueue(e3);
+        vP(`Queue '%s' has %s pending events`, e3, this.queues[e3].length), Promise.resolve().then(() => this.procFn(t3.event)).then((n3) => {
+          this.removeNextEvent(e3), vP(`Queue '%s' sent event %s`, e3, t3.event.getId()), t3.resolvers.resolve(n3), this.processQueue(e3);
         }, (n3) => {
           t3.attempts += 1;
           var r2 = this.retryAlgorithm(t3.event, t3.attempts, n3);
-          gP(`retry(%s) err=%s event_id=%s waitTime=%s`, t3.attempts, n3, t3.event.getId(), r2), r2 === -1 ? (D.info(`Queue '%s' giving up on event %s`, e3, t3.event.getId()), this.clearQueue(e3, n3)) : setTimeout(this.processQueue, r2, e3);
+          vP(`retry(%s) err=%s event_id=%s waitTime=%s`, t3.attempts, n3, t3.event.getId(), r2), r2 === -1 ? (D.info(`Queue '%s' giving up on event %s`, e3, t3.event.getId()), this.clearQueue(e3, n3)) : setTimeout(this.processQueue, r2, e3);
         });
       });
     }
@@ -24616,11 +24826,11 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         event: e3,
         resolvers: n2,
         attempts: 0
-      }), gP(`Queue algorithm dumped event %s into queue '%s'`, e3.getId(), t2), this.startProcessingQueues(), n2.promise;
+      }), vP(`Queue algorithm dumped event %s into queue '%s'`, e3.getId(), t2), this.startProcessingQueues(), n2.promise;
     }
     startProcessingQueues() {
       this.procFn && Object.keys(this.queues).filter((e3) => this.activeQueues.indexOf(e3) === -1 && this.queues[e3].length > 0).forEach((e3) => {
-        this.activeQueues.push(e3), gP(`Spinning up queue: '%s'`, e3), this.processQueue(e3);
+        this.activeQueues.push(e3), vP(`Spinning up queue: '%s'`, e3), this.processQueue(e3);
       });
     }
     disableQueue(e3) {
@@ -24641,12 +24851,12 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
       if (Array.isArray(t2)) return t2.shift();
     }
   };
-  function gP() {
-    mP && D.log(...arguments);
+  function vP() {
+    gP && D.log(...arguments);
   }
-  let _P, vP, yP, bP, xP, SP, CP, wP, TP, EP;
-  _P = 20;
-  vP = class {
+  let yP, bP, xP, SP, CP, wP, TP, EP, DP, OP;
+  yP = 20;
+  bP = class {
     constructor(e2, t2) {
       var n2 = this;
       this.client = e2, this.logger = t2, o(this, `sending`, false), o(this, `running`, true), o(this, `retryTimeout`, null), o(this, `retryAttempts`, 0), o(this, `sendQueue`, l(function* () {
@@ -24659,7 +24869,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             n2.logger.debug(`All queued to-device messages sent`);
           } catch (r2) {
             ++n2.retryAttempts;
-            var t3 = hP.RETRY_BACKOFF_RATELIMIT(null, n2.retryAttempts, r2);
+            var t3 = _P.RETRY_BACKOFF_RATELIMIT(null, n2.retryAttempts, r2);
             if (t3 === -1) {
               Math.floor(r2.httpStatus / 100) === 4 ? (n2.logger.error(`Fatal error when sending to-device message - dropping to-device batch!`, r2), yield n2.client.store.removeToDeviceBatch(e3.id)) : n2.logger.info(`Automatic retry limit reached for to-device messages.`);
               return;
@@ -24682,10 +24892,10 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
     queueBatch(e2) {
       var t2 = this;
       return l(function* () {
-        for (var n2 = [], r2 = 0; r2 < e2.batch.length; r2 += _P) {
+        for (var n2 = [], r2 = 0; r2 < e2.batch.length; r2 += yP) {
           var i2 = {
             eventType: e2.eventType,
-            batch: e2.batch.slice(r2, r2 + _P),
+            batch: e2.batch.slice(r2, r2 + yP),
             txnId: t2.client.makeTxnId()
           };
           n2.push(i2);
@@ -24704,21 +24914,21 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
       })();
     }
   };
-  yP = tO();
-  bP = new yP.UnstableValue(`m.policies`, `org.matrix.msc3847.policies`);
-  xP = new yP.UnstableValue(`m.ignore.invites`, `org.matrix.msc3847.ignore.invites`);
-  SP = (function(e2) {
+  xP = tO();
+  SP = new xP.UnstableValue(`m.policies`, `org.matrix.msc3847.policies`);
+  CP = new xP.UnstableValue(`m.ignore.invites`, `org.matrix.msc3847.ignore.invites`);
+  wP = (function(e2) {
     return e2.Ban = `m.ban`, e2;
   })({});
-  CP = (function(e2) {
+  TP = (function(e2) {
     return e2.User = `m.policy.user`, e2.Room = `m.policy.room`, e2.Server = `m.policy.server`, e2;
   })({});
-  wP = {
-    [CP.User]: k.PolicyRuleUser,
-    [CP.Room]: k.PolicyRuleRoom,
-    [CP.Server]: k.PolicyRuleServer
+  EP = {
+    [TP.User]: k.PolicyRuleUser,
+    [TP.Room]: k.PolicyRuleRoom,
+    [TP.Server]: k.PolicyRuleServer
   };
-  TP = class {
+  DP = class {
     constructor(e2) {
       this.client = e2;
     }
@@ -24726,10 +24936,10 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
       var r2 = this;
       return l(function* () {
         var i2 = yield r2.getOrCreateTargetRoom();
-        return (yield r2.client.sendStateEvent(i2.roomId, wP[e2], {
+        return (yield r2.client.sendStateEvent(i2.roomId, EP[e2], {
           entity: t2,
           reason: n2,
-          recommendation: SP.Ban
+          recommendation: wP.Ban
         })).event_id;
       })();
     }
@@ -24757,27 +24967,27 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
           var c2 = s2.getUnfilteredTimelineSet().getLiveTimeline().getState(N.FORWARDS);
           for (var { scope: l2, entities: u2 } of [
             {
-              scope: CP.Room,
+              scope: TP.Room,
               entities: [
                 r2
               ]
             },
             {
-              scope: CP.User,
+              scope: TP.User,
               entities: [
                 n2
               ]
             },
             {
-              scope: CP.Server,
+              scope: TP.Server,
               entities: [
                 a2,
                 o2
               ]
             }
-          ]) for (var d2 of c2.getStateEvents(wP[l2])) {
+          ]) for (var d2 of c2.getStateEvents(EP[l2])) {
             var f2 = d2.getContent();
-            if (f2?.recommendation == SP.Ban) {
+            if (f2?.recommendation == wP.Ban) {
               var p2 = f2?.entity;
               if (p2) {
                 var m2 = void 0;
@@ -24835,14 +25045,14 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
       var t2 = this;
       return l(function* () {
         var { policies: n2, ignoreInvitesPolicies: r2 } = t2.getPoliciesAndIgnoreInvitesPolicies();
-        e2(r2), n2[xP.name] = r2, yield t2.client.setAccountData(bP.name, n2);
+        e2(r2), n2[CP.name] = r2, yield t2.client.setAccountData(SP.name, n2);
       })();
     }
     getPoliciesAndIgnoreInvitesPolicies() {
       var e2 = {};
       for (var t2 of [
-        bP.name,
-        bP.altName
+        SP.name,
+        SP.altName
       ]) if (t2) {
         var n2 = this.client.getAccountData(t2)?.getContent();
         if (n2) {
@@ -24852,8 +25062,8 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
       }
       var r2 = {}, i2 = false;
       for (var a2 of [
-        xP.name,
-        xP.altName
+        CP.name,
+        CP.altName
       ]) if (a2) {
         var o2 = e2[a2];
         if (o2 && typeof o2 == `object`) {
@@ -24861,23 +25071,23 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
           break;
         }
       }
-      return i2 || (e2[xP.name] = r2), {
+      return i2 || (e2[CP.name] = r2), {
         policies: e2,
         ignoreInvitesPolicies: r2
       };
     }
   };
-  EP = `matrix-js-sdk`;
-  DP = (function(e2) {
+  OP = `matrix-js-sdk`;
+  kP = (function(e2) {
     return e2.Change = `change`, e2;
   })({});
-  OP = (function(e2) {
+  AP = (function(e2) {
     return e2[e2.Unsent = 1] = `Unsent`, e2[e2.Requested = 2] = `Requested`, e2[e2.Ready = 3] = `Ready`, e2[e2.Started = 4] = `Started`, e2[e2.Cancelled = 5] = `Cancelled`, e2[e2.Done = 6] = `Done`, e2;
   })({});
-  kP = (function(e2) {
+  jP = (function(e2) {
     return e2.Cancel = `cancel`, e2.ShowSas = `show_sas`, e2.ShowReciprocateQr = `show_reciprocate_qr`, e2;
   })({});
-  function AP(e2) {
+  function MP(e2) {
     if (e2.length >= 255) throw TypeError(`Alphabet too long`);
     let t2 = new Uint8Array(256);
     for (let e3 = 0; e3 < t2.length; e3++) t2[e3] = 255;
@@ -24938,31 +25148,31 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
       decode: c2
     };
   }
-  var jP = AP(`123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz`), MP = [
+  var NP = MP(`123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz`), PP = [
     139,
     1
-  ], NP = 32;
-  PP = function(e2) {
-    var t2 = new Uint8Array(MP.length + e2.length + 1);
-    t2.set(MP, 0), t2.set(e2, MP.length);
+  ], FP = 32;
+  IP = function(e2) {
+    var t2 = new Uint8Array(PP.length + e2.length + 1);
+    t2.set(PP, 0), t2.set(e2, PP.length);
     for (var n2 = 0, r2 = 0; r2 < t2.length - 1; ++r2) n2 ^= t2[r2];
-    return t2[t2.length - 1] = n2, jP.encode(t2).match(/.{1,4}/g)?.join(` `);
+    return t2[t2.length - 1] = n2, NP.encode(t2).match(/.{1,4}/g)?.join(` `);
   };
-  FP = function(e2) {
-    var t2 = jP.decode(e2.replace(/ /g, ``)), n2 = 0;
+  LP = function(e2) {
+    var t2 = NP.decode(e2.replace(/ /g, ``)), n2 = 0;
     for (var r2 of t2) n2 ^= r2;
     if (n2 !== 0) throw Error(`Incorrect parity`);
-    for (var i2 = 0; i2 < MP.length; ++i2) if (t2[i2] !== MP[i2]) throw Error(`Incorrect prefix`);
-    if (t2.length !== MP.length + NP + 1) throw Error(`Incorrect length`);
-    return Uint8Array.from(t2.slice(MP.length, MP.length + NP));
+    for (var i2 = 0; i2 < PP.length; ++i2) if (t2[i2] !== PP[i2]) throw Error(`Incorrect prefix`);
+    if (t2.length !== PP.length + FP + 1) throw Error(`Incorrect length`);
+    return Uint8Array.from(t2.slice(PP.length, PP.length + FP));
   };
-  var IP = 256;
-  LP = function(e2, t2, n2) {
-    return RP.apply(this, arguments);
+  var RP = 256;
+  zP = function(e2, t2, n2) {
+    return BP.apply(this, arguments);
   };
-  function RP() {
-    return RP = l(function* (e2, t2, n2) {
-      var r2 = arguments.length > 3 && arguments[3] !== void 0 ? arguments[3] : IP;
+  function BP() {
+    return BP = l(function* (e2, t2, n2) {
+      var r2 = arguments.length > 3 && arguments[3] !== void 0 ? arguments[3] : RP;
       if (!globalThis.crypto.subtle || !TextEncoder) throw Error(`Password-based backup is not available on this platform`);
       var i2 = yield globalThis.crypto.subtle.importKey(`raw`, new TextEncoder().encode(e2), {
         name: `PBKDF2`
@@ -24975,24 +25185,24 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         hash: `SHA-512`
       }, i2, r2);
       return new Uint8Array(a2);
-    }), RP.apply(this, arguments);
+    }), BP.apply(this, arguments);
   }
-  let YP;
-  zP = (function(e2) {
+  let ZP;
+  VP = (function(e2) {
     return e2.UserTrustStatusChanged = `userTrustStatusChanged`, e2.KeyBackupStatus = `crypto.keyBackupStatus`, e2.KeyBackupFailed = `crypto.keyBackupFailed`, e2.KeyBackupSessionsRemaining = `crypto.keyBackupSessionsRemaining`, e2.KeyBackupDecryptionKeyCached = `crypto.keyBackupDecryptionKeyCached`, e2.VerificationRequestReceived = `crypto.verificationRequestReceived`, e2.WillUpdateDevices = `crypto.willUpdateDevices`, e2.DevicesUpdated = `crypto.devicesUpdated`, e2.KeysChanged = `crossSigning.keysChanged`, e2.LegacyCryptoStoreMigrationProgress = `crypto.legacyCryptoStoreMigrationProgress`, e2.DehydratedDeviceCreated = `dehydration.DehydratedDeviceCreated`, e2.DehydratedDeviceUploaded = `dehydration.DehydratedDeviceUploaded`, e2.RehydrationStarted = `dehydration.RehydrationStarted`, e2.RehydrationProgress = `dehydration.RehydrationProgress`, e2.RehydrationCompleted = `dehydration.RehydrationCompleted`, e2.RehydrationError = `dehydration.RehydrationError`, e2.DehydrationKeyCached = `dehydration.DehydrationKeyCached`, e2.DehydratedDeviceRotationError = `dehydration.DehydratedDeviceRotationError`, e2;
   })({});
-  BP = (function(e2) {
+  HP = (function(e2) {
     return e2.MEGOLM_UNKNOWN_INBOUND_SESSION_ID = `MEGOLM_UNKNOWN_INBOUND_SESSION_ID`, e2.MEGOLM_KEY_WITHHELD = `MEGOLM_KEY_WITHHELD`, e2.MEGOLM_KEY_WITHHELD_FOR_UNVERIFIED_DEVICE = `MEGOLM_KEY_WITHHELD_FOR_UNVERIFIED_DEVICE`, e2.OLM_UNKNOWN_MESSAGE_INDEX = `OLM_UNKNOWN_MESSAGE_INDEX`, e2.HISTORICAL_MESSAGE_NO_KEY_BACKUP = `HISTORICAL_MESSAGE_NO_KEY_BACKUP`, e2.HISTORICAL_MESSAGE_BACKUP_UNCONFIGURED = `HISTORICAL_MESSAGE_BACKUP_UNCONFIGURED`, e2.HISTORICAL_MESSAGE_WORKING_BACKUP = `HISTORICAL_MESSAGE_WORKING_BACKUP`, e2.HISTORICAL_MESSAGE_USER_NOT_JOINED = `HISTORICAL_MESSAGE_USER_NOT_JOINED`, e2.SENDER_IDENTITY_PREVIOUSLY_VERIFIED = `SENDER_IDENTITY_PREVIOUSLY_VERIFIED`, e2.UNSIGNED_SENDER_DEVICE = `UNSIGNED_SENDER_DEVICE`, e2.UNKNOWN_SENDER_DEVICE = `UNKNOWN_SENDER_DEVICE`, e2.UNKNOWN_ERROR = `UNKNOWN_ERROR`, e2;
   })({});
-  VP = (function(e2) {
+  UP = (function(e2) {
     return e2[e2.AllDevicesIsolationMode = 0] = `AllDevicesIsolationMode`, e2[e2.OnlySignedDevicesIsolationMode = 1] = `OnlySignedDevicesIsolationMode`, e2;
   })({});
-  HP = class {
+  WP = class {
     constructor(e2) {
-      this.errorOnVerifiedUserProblems = e2, o(this, `kind`, VP.AllDevicesIsolationMode);
+      this.errorOnVerifiedUserProblems = e2, o(this, `kind`, UP.AllDevicesIsolationMode);
     }
   };
-  UP = class {
+  GP = class {
     constructor(e2, t2, n2) {
       var r2 = arguments.length > 3 && arguments[3] !== void 0 ? arguments[3] : false;
       this.crossSigningVerified = e2, this.crossSigningVerifiedBefore = t2, this.tofu = n2, o(this, `needsUserApproval`, void 0), this.needsUserApproval = r2;
@@ -25010,7 +25220,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
       return this.tofu;
     }
   };
-  WP = class {
+  KP = class {
     constructor(e2) {
       o(this, `signedByOwner`, void 0), o(this, `crossSigningVerified`, void 0), o(this, `tofu`, void 0), o(this, `localVerified`, void 0), o(this, `trustCrossSignedDevices`, void 0), this.signedByOwner = e2.signedByOwner ?? false, this.crossSigningVerified = e2.crossSigningVerified ?? false, this.tofu = e2.tofu ?? false, this.localVerified = e2.localVerified ?? false, this.trustCrossSignedDevices = e2.trustCrossSignedDevices ?? false;
     }
@@ -25018,31 +25228,31 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
       return this.localVerified || this.trustCrossSignedDevices && this.crossSigningVerified;
     }
   };
-  GP = (function(e2) {
+  qP = (function(e2) {
     return e2.Fetch = `fetch`, e2.LoadKeys = `load_keys`, e2;
   })({});
-  KP = (function(e2) {
+  JP = (function(e2) {
     return e2.Master = `master`, e2.SelfSigning = `self_signing`, e2.UserSigning = `user_signing`, e2;
   })({});
-  qP = (function(e2) {
+  YP = (function(e2) {
     return e2[e2.NONE = 0] = `NONE`, e2[e2.GREY = 1] = `GREY`, e2[e2.RED = 2] = `RED`, e2;
   })({});
-  JP = (function(e2) {
+  XP = (function(e2) {
     return e2[e2.UNKNOWN = 0] = `UNKNOWN`, e2[e2.UNVERIFIED_IDENTITY = 1] = `UNVERIFIED_IDENTITY`, e2[e2.UNSIGNED_DEVICE = 2] = `UNSIGNED_DEVICE`, e2[e2.UNKNOWN_DEVICE = 3] = `UNKNOWN_DEVICE`, e2[e2.AUTHENTICITY_NOT_GUARANTEED = 4] = `AUTHENTICITY_NOT_GUARANTEED`, e2[e2.MISMATCHED_SENDER_KEY = 5] = `MISMATCHED_SENDER_KEY`, e2[e2.SENT_IN_CLEAR = 6] = `SENT_IN_CLEAR`, e2[e2.VERIFICATION_VIOLATION = 7] = `VERIFICATION_VIOLATION`, e2[e2.MISMATCHED_SENDER = 8] = `MISMATCHED_SENDER`, e2;
   })({});
-  YP = new Uint8Array(8);
-  function XP(e2, t2) {
-    return ZP.apply(this, arguments);
+  ZP = new Uint8Array(8);
+  function QP(e2, t2) {
+    return $P.apply(this, arguments);
   }
-  function ZP() {
-    return ZP = l(function* (e2, t2) {
+  function $P() {
+    return $P = l(function* (e2, t2) {
       var n2 = yield globalThis.crypto.subtle.importKey(`raw`, e2, {
         name: `HKDF`
       }, false, [
         `deriveBits`
       ]), r2 = yield globalThis.crypto.subtle.deriveBits({
         name: `HKDF`,
-        salt: YP,
+        salt: ZP,
         info: new TextEncoder().encode(t2),
         hash: `SHA-256`
       }, n2, 512), i2 = r2.slice(0, 32), a2 = r2.slice(32), o2 = globalThis.crypto.subtle.importKey(`raw`, i2, {
@@ -25063,16 +25273,16 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         o2,
         s2
       ]);
-    }), ZP.apply(this, arguments);
+    }), $P.apply(this, arguments);
   }
-  function QP(e2, t2, n2, r2) {
-    return $P.apply(this, arguments);
+  function eF(e2, t2, n2, r2) {
+    return tF.apply(this, arguments);
   }
-  function $P() {
-    return $P = l(function* (e2, t2, n2, r2) {
+  function tF() {
+    return tF = l(function* (e2, t2, n2, r2) {
       var i2;
       r2 ? i2 = sj(r2) : (i2 = new Uint8Array(16), globalThis.crypto.getRandomValues(i2), i2[8] &= 127);
-      var [a2, o2] = yield XP(t2, n2), s2 = new TextEncoder().encode(e2), c2 = yield globalThis.crypto.subtle.encrypt({
+      var [a2, o2] = yield QP(t2, n2), s2 = new TextEncoder().encode(e2), c2 = yield globalThis.crypto.subtle.encrypt({
         name: `AES-CTR`,
         counter: i2,
         length: 64
@@ -25084,14 +25294,14 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         ciphertext: rj(new Uint8Array(c2)),
         mac: rj(new Uint8Array(l2))
       };
-    }), $P.apply(this, arguments);
+    }), tF.apply(this, arguments);
   }
-  eF = function(e2, t2, n2) {
-    return tF.apply(this, arguments);
+  nF = function(e2, t2, n2) {
+    return rF.apply(this, arguments);
   };
-  function tF() {
-    return tF = l(function* (e2, t2, n2) {
-      var [r2, i2] = yield XP(t2, n2), a2 = sj(e2.ciphertext);
+  function rF() {
+    return rF = l(function* (e2, t2, n2) {
+      var [r2, i2] = yield QP(t2, n2), a2 = sj(e2.ciphertext);
       if (!(yield globalThis.crypto.subtle.verify({
         name: `HMAC`
       }, i2, sj(e2.mac), a2))) throw Error(`Error decrypting secret ${n2}: bad MAC`);
@@ -25101,17 +25311,17 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         length: 64
       }, r2, a2);
       return new TextDecoder().decode(new Uint8Array(o2));
-    }), tF.apply(this, arguments);
+    }), rF.apply(this, arguments);
   }
-  let iF;
-  nF = n({
-    SECRET_STORAGE_ALGORITHM_V1_AES: () => rF,
-    ServerSideSecretStorageImpl: () => iF,
-    calculateKeyCheck: () => sF,
-    trimTrailingEquals: () => aF
+  let oF;
+  iF = n({
+    SECRET_STORAGE_ALGORITHM_V1_AES: () => aF,
+    ServerSideSecretStorageImpl: () => oF,
+    calculateKeyCheck: () => lF,
+    trimTrailingEquals: () => sF
   }, 1);
-  rF = `m.secret_storage.v1.aes-hmac-sha2`;
-  iF = class {
+  aF = `m.secret_storage.v1.aes-hmac-sha2`;
+  oF = class {
     constructor(e2, t2) {
       this.accountDataAdapter = e2, this.callbacks = t2;
     }
@@ -25147,7 +25357,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
           algorithm: e2
         };
         t2.name && (i2.name = t2.name), t2.passphrase && (i2.passphrase = t2.passphrase);
-        var { iv: a2, mac: o2 } = yield sF(t2.key);
+        var { iv: a2, mac: o2 } = yield lF(t2.key);
         if (i2.iv = a2, i2.mac = o2, !n2) do
           n2 = fj(32);
         while (yield r2.accountDataAdapter.getAccountDataFromServer(`m.secret_storage.key.${n2}`));
@@ -25177,8 +25387,8 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
     checkKey(e2, t2) {
       return l(function* () {
         if (t2.algorithm === `m.secret_storage.v1.aes-hmac-sha2`) if (t2.mac) {
-          var { mac: n2 } = yield sF(e2, t2.iv);
-          return aF(t2.mac) === aF(n2);
+          var { mac: n2 } = yield lF(e2, t2.iv);
+          return sF(t2.mac) === sF(n2);
         } else return true;
         else throw Error(`Unknown algorithm`);
       })();
@@ -25262,10 +25472,10 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
           i2,
           {
             encrypt: function(e3) {
-              return QP(e3, a2, t2);
+              return eF(e3, a2, t2);
             },
             decrypt: function(e3) {
-              return eF(e3, a2, t2);
+              return nF(e3, a2, t2);
             }
           }
         ];
@@ -25273,29 +25483,29 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
       })();
     }
   };
-  function aF(e2) {
+  function sF(e2) {
     for (var t2 = e2.length; t2 >= 1 && e2.charCodeAt(t2 - 1) == 61; ) t2--;
     return t2 < e2.length ? e2.substring(0, t2) : e2;
   }
-  var oF = `\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0`;
-  function sF(e2, t2) {
-    return QP(oF, e2, ``, t2);
+  var cF = `\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0`;
+  function lF(e2, t2) {
+    return eF(cF, e2, ``, t2);
   }
-  let cF, lF, uF, dF;
-  cF = (e2) => e2.type === `livekit` && `focus_selection` in e2;
-  lF = 1e3 * 60 * 60 * 4;
-  uF = (e2, t2) => {
+  let uF, dF, fF, pF;
+  uF = (e2) => e2.type === `livekit` && `focus_selection` in e2;
+  dF = 1e3 * 60 * 60 * 4;
+  fF = (e2, t2) => {
     var n2 = `Malformed session membership event: `;
     return typeof e2.device_id != `string` && t2.push(n2 + `device_id must be string`), typeof e2.call_id != `string` && t2.push(n2 + `call_id must be string`), typeof e2.application != `string` && t2.push(n2 + `application must be a string`), typeof e2.focus_active?.type != `string` && t2.push(n2 + `focus_active.type must be a string`), Array.isArray(e2.foci_preferred) || t2.push(n2 + `foci_preferred must be an array`), e2.created_ts && typeof e2.created_ts != `number` && t2.push(n2 + `created_ts must be number`), e2.scope && typeof e2.scope != `string` && t2.push(n2 + `scope must be string`), t2.length === 0;
   };
-  dF = class {
+  pF = class {
     static equal(e2, t2) {
       return sE(e2.membershipData, t2.membershipData);
     }
     constructor(e2, t2) {
       this.parentEvent = e2, o(this, `membershipData`, void 0);
       var n2 = [];
-      if (uF(t2, n2)) this.membershipData = t2;
+      if (fF(t2, n2)) this.membershipData = t2;
       else throw Error(`unknown CallMembership data. Does not match MSC4143 call.member (${n2.join(` & `)}) events this could be a legacy membership event: (${t2})`);
     }
     get sender() {
@@ -25329,7 +25539,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
       return this.membershipData.created_ts ?? this.parentEvent.getTs();
     }
     getAbsoluteExpiry() {
-      return this.createdTs() + (this.membershipData.expires ?? lF);
+      return this.createdTs() + (this.membershipData.expires ?? dF);
     }
     getMsUntilExpiry() {
       return this.getAbsoluteExpiry() - Date.now();
@@ -25342,43 +25552,43 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
     }
     getFocusSelection() {
       var e2 = this.membershipData.focus_active;
-      if (cF(e2)) return e2.focus_selection;
+      if (uF(e2)) return e2.focus_selection;
     }
   };
-  fF = (function(e2) {
+  mF = (function(e2) {
     return e2.Cancel = `cancel`, e2.Restart = `restart`, e2.Send = `send`, e2;
   })({});
-  pF = (function(e2) {
+  hF = (function(e2) {
     return e2.TooNew = `TOO_NEW`, e2;
   })({});
-  mF = class extends Error {
+  gF = class extends Error {
     constructor(e2) {
       var t2 = `Crypto store is invalid because ${e2}, please stop the client, delete all data and start the client again`;
       super(t2), this.reason = e2, this.name = `InvalidCryptoStoreError`;
     }
   };
-  o(mF, `TOO_NEW`, pF.TooNew);
-  let vF, yF, bF, xF, SF, J, CF;
-  hF = class extends Error {
+  o(gF, `TOO_NEW`, hF.TooNew);
+  let bF, xF, SF, CF, wF, J, TF;
+  _F = class extends Error {
     constructor(e2, t2) {
       super(e2), this.value = t2;
     }
   };
-  gF = class extends Error {
+  vF = class extends Error {
     constructor() {
       super(`MatrixClient has been stopped`);
     }
   };
-  _F = class extends Error {
+  yF = class extends Error {
     constructor(e2, t2) {
       super(e2), this.clientEndpoint = t2, this.name = `UnsupportedDelayedEventsEndpointError`;
     }
   };
-  vF = (function(e2) {
+  bF = (function(e2) {
     return e2.Disconnected = `Disconnected`, e2.Connecting = `Connecting`, e2.ConnectingFailed = `ConnectingFailed`, e2.Connected = `Connected`, e2.Reconnecting = `Reconnecting`, e2.Disconnecting = `Disconnecting`, e2.Stuck = `Stuck`, e2.Unknown = `Unknown`, e2;
   })({});
-  yF = (e2, t2, n2) => e2.sender === t2 && e2.deviceId === n2;
-  bF = class {
+  xF = (e2, t2, n2) => e2.sender === t2 && e2.deviceId === n2;
+  SF = class {
     constructor(e2, t2) {
       this.membershipLoopHandler = e2, o(this, `logger`, void 0), o(this, `running`, false), o(this, `wakeup`, (e3) => {
         this.logger.error("Cannot call wakeup before calling `startWithJoin()`");
@@ -25456,14 +25666,14 @@ Date.now: "${Date.now()}`);
       });
     }
   };
-  xF = (function(e2) {
+  CF = (function(e2) {
     return e2.StatusChanged = `StatusChanged`, e2.ProbablyLeft = `ProbablyLeft`, e2;
   })({});
-  SF = VT();
+  wF = VT();
   J = (function(e2) {
     return e2.SendDelayedEvent = `SendDelayedEvent`, e2.SendJoinEvent = `SendJoinEvent`, e2.RestartDelayedEvent = `RestartDelayedEvent`, e2.UpdateExpiry = `UpdateExpiry`, e2.SendScheduledDelayedLeaveEvent = `SendScheduledDelayedLeaveEvent`, e2.SendLeaveEvent = `SendLeaveEvent`, e2;
   })({});
-  CF = class e2 extends O {
+  TF = class e2 extends O {
     isActivated() {
       return this.activated;
     }
@@ -25478,7 +25688,7 @@ Date.now: "${Date.now()}`);
       this.fociPreferred = t2, this.focusActive = n2, this.leavePromiseResolvers = void 0, this.activated = true, this.oldStatus = this.status, this.state = e2.defaultState, this.scheduler.startWithJoin().catch((e3) => {
         this.logger.error(`MembershipManager stopped because: `, e3), r2?.(e3);
       }).finally(() => {
-        if (this.activated = false, this.oldStatus && this.oldStatus !== this.status && this.emit(xF.StatusChanged, this.oldStatus, this.status), !this.scheduler.running) {
+        if (this.activated = false, this.oldStatus && this.oldStatus !== this.status && this.emit(CF.StatusChanged, this.oldStatus, this.status), !this.scheduler.running) {
           var e3;
           (e3 = this.leavePromiseResolvers) == null || e3.resolve(true), this.leavePromiseResolvers = void 0;
         }
@@ -25492,7 +25702,7 @@ Date.now: "${Date.now()}`);
       return l(function* () {
         var n2 = t2.client.getUserId(), r2 = t2.client.getDeviceId();
         if (!n2 || !r2) return t2.logger.error(`MembershipManager.onRTCSessionMemberUpdate called without user or device id`), Promise.resolve();
-        if (t2._ownMembership = e3.find((e4) => yF(e4, n2, r2)), t2.isActivated() && !t2._ownMembership) {
+        if (t2._ownMembership = e3.find((e4) => xF(e4, n2, r2)), t2.isActivated() && !t2._ownMembership) {
           var i2 = [
             J.SendDelayedEvent,
             J.SendJoinEvent
@@ -25503,7 +25713,7 @@ Date.now: "${Date.now()}`);
       })();
     }
     getActiveFocus() {
-      if (this.focusActive) if (cF(this.focusActive)) {
+      if (this.focusActive) if (uF(this.focusActive)) {
         if (this.focusActive.focus_selection === `oldest_membership`) return this.getOldestMembership()?.getPreferredFoci()[0];
         if (this.focusActive.focus_selection === `multi_sfu`) return this.fociPreferred?.[0];
       } else this.logger.warn(`Unknown own ActiveFocus type. This makes it impossible to connect to an SFU.`);
@@ -25517,7 +25727,7 @@ Date.now: "${Date.now()}`);
       ];
       if (c2 === null) throw Error(`Missing userId in client`);
       if (l2 === null) throw Error(`Missing deviceId in client`);
-      this.deviceId = l2, this.stateKey = this.makeMembershipStateKey(c2, l2), this.state = e2.defaultState, this.scheduler = new bF((e3) => (this.oldStatus && (this.logger.debug(`MembershipManager applied action changes. Status: ${this.oldStatus} -> ${this.status}`), this.oldStatus !== this.status && this.emit(xF.StatusChanged, this.oldStatus, this.status)), this.oldStatus = this.status, this.logger.debug(`MembershipManager before processing action. status=${this.oldStatus}`), this.membershipLoopHandler(e3)), this.logger);
+      this.deviceId = l2, this.stateKey = this.makeMembershipStateKey(c2, l2), this.state = e2.defaultState, this.scheduler = new SF((e3) => (this.oldStatus && (this.logger.debug(`MembershipManager applied action changes. Status: ${this.oldStatus} -> ${this.status}`), this.oldStatus !== this.status && this.emit(CF.StatusChanged, this.oldStatus, this.status)), this.oldStatus = this.status, this.logger.debug(`MembershipManager before processing action. status=${this.oldStatus}`), this.membershipLoopHandler(e3)), this.logger);
     }
     get ownMembership() {
       return this._ownMembership;
@@ -25537,7 +25747,7 @@ Date.now: "${Date.now()}`);
       return this.joinConfig?.networkErrorRetryMs ?? 3e3;
     }
     get membershipEventExpiryMs() {
-      return this.joinConfig?.membershipEventExpiryMs ?? lF;
+      return this.joinConfig?.membershipEventExpiryMs ?? dF;
     }
     get membershipEventExpiryHeadroomMs() {
       return this.joinConfig?.membershipEventExpiryHeadroomMs ?? 5e3;
@@ -25567,9 +25777,9 @@ Date.now: "${Date.now()}`);
           case J.SendDelayedEvent:
             return t2.state.delayId ? t2.cancelKnownDelayIdBeforeSendDelayedEvent(t2.state.delayId) : t2.sendOrResendDelayedLeaveEvent();
           case J.RestartDelayedEvent:
-            return t2.state.delayId ? t2.restartDelayedEvent(t2.state.delayId) : wF(J.SendDelayedEvent);
+            return t2.state.delayId ? t2.restartDelayedEvent(t2.state.delayId) : EF(J.SendDelayedEvent);
           case J.SendScheduledDelayedLeaveEvent:
-            return t2.state.hasMemberStateEvent ? t2.state.delayId ? t2.sendScheduledDelayedLeaveEventOrFallbackToSendLeaveEvent(t2.state.delayId) : wF(J.SendLeaveEvent) : {
+            return t2.state.hasMemberStateEvent ? t2.state.delayId ? t2.sendScheduledDelayedLeaveEventOrFallbackToSendLeaveEvent(t2.state.delayId) : EF(J.SendLeaveEvent) : {
               replace: []
             };
           case J.SendJoinEvent:
@@ -25588,48 +25798,48 @@ Date.now: "${Date.now()}`);
       return l(function* () {
         return yield e3.client._unstable_sendDelayedStateEvent(e3.room.roomId, {
           delay: e3.delayedLeaveEventDelayMs
-        }, k.GroupCallMemberPrefix, {}, e3.stateKey).then((t2) => (e3.state.expectedServerDelayLeaveTs = Date.now() + e3.delayedLeaveEventDelayMs, e3.setAndEmitProbablyLeft(false), e3.resetRateLimitCounter(J.SendDelayedEvent), e3.state.delayId = t2.delay_id, e3.state.hasMemberStateEvent ? wF(J.RestartDelayedEvent, e3.delayedLeaveEventRestartMs) : wF(J.SendJoinEvent))).catch((t2) => {
+        }, k.GroupCallMemberPrefix, {}, e3.stateKey).then((t2) => (e3.state.expectedServerDelayLeaveTs = Date.now() + e3.delayedLeaveEventDelayMs, e3.setAndEmitProbablyLeft(false), e3.resetRateLimitCounter(J.SendDelayedEvent), e3.state.delayId = t2.delay_id, e3.state.hasMemberStateEvent ? EF(J.RestartDelayedEvent, e3.delayedLeaveEventRestartMs) : EF(J.SendJoinEvent))).catch((t2) => {
           var n2 = J.SendDelayedEvent;
-          if (e3.manageMaxDelayExceededSituation(t2)) return wF(n2);
+          if (e3.manageMaxDelayExceededSituation(t2)) return EF(n2);
           var r2 = e3.actionUpdateFromErrors(t2, n2, `sendDelayedStateEvent`);
           if (r2) return r2;
           if (e3.state.hasMemberStateEvent) {
             if (e3.isUnsupportedDelayedEndpoint(t2)) return {};
             throw Error(`Could not send delayed event, even though delayed events are supported. ` + t2);
-          } else return e3.isUnsupportedDelayedEndpoint(t2) ? e3.logger.info(`Not using delayed event because the endpoint is not supported`) : e3.logger.info(`Not using delayed event because: ` + t2), wF(J.SendJoinEvent);
+          } else return e3.isUnsupportedDelayedEndpoint(t2) ? e3.logger.info(`Not using delayed event because the endpoint is not supported`) : e3.logger.info(`Not using delayed event because: ` + t2), EF(J.SendJoinEvent);
         });
       })();
     }
     cancelKnownDelayIdBeforeSendDelayedEvent(e3) {
       var t2 = this;
       return l(function* () {
-        return yield t2.client._unstable_updateDelayedEvent(e3, fF.Cancel).then(() => (t2.state.delayId = void 0, t2.resetRateLimitCounter(J.SendDelayedEvent), TF(J.SendDelayedEvent))).catch((e4) => {
+        return yield t2.client._unstable_updateDelayedEvent(e3, mF.Cancel).then(() => (t2.state.delayId = void 0, t2.resetRateLimitCounter(J.SendDelayedEvent), DF(J.SendDelayedEvent))).catch((e4) => {
           var n2 = J.SendDelayedEvent, r2 = t2.actionUpdateFromErrors(e4, n2, `updateDelayedEvent`);
           if (r2) return r2;
-          if (t2.isNotFoundError(e4)) return t2.state.delayId = void 0, TF(n2);
-          if (t2.isUnsupportedDelayedEndpoint(e4)) return TF(J.SendJoinEvent);
+          if (t2.isNotFoundError(e4)) return t2.state.delayId = void 0, DF(n2);
+          if (t2.isUnsupportedDelayedEndpoint(e4)) return DF(J.SendJoinEvent);
           throw Error(`We failed to cancel a delayed event where we already had a delay id with an error we cannot automatically handle`);
         });
       })();
     }
     setAndEmitProbablyLeft(e3) {
-      this.state.probablyLeft !== e3 && (this.state.probablyLeft = e3, this.emit(xF.ProbablyLeft, this.state.probablyLeft));
+      this.state.probablyLeft !== e3 && (this.state.probablyLeft = e3, this.emit(CF.ProbablyLeft, this.state.probablyLeft));
     }
     restartDelayedEvent(e3) {
       var t2 = this;
       return l(function* () {
         var n2 = t2.state.expectedServerDelayLeaveTs ? t2.state.expectedServerDelayLeaveTs - Date.now() : void 0, r2 = new Promise((e4, r3) => {
           setTimeout(() => {
-            r3(new SF.AbortError(`Restart delayed event timed out before the HS responded`));
+            r3(new wF.AbortError(`Restart delayed event timed out before the HS responded`));
           }, n2 !== void 0 && !t2.state.probablyLeft ? Math.min(t2.delayedLeaveEventRestartLocalTimeoutMs, n2) : t2.delayedLeaveEventRestartLocalTimeoutMs);
         });
         return yield Promise.race([
-          t2.client._unstable_updateDelayedEvent(e3, fF.Restart),
+          t2.client._unstable_updateDelayedEvent(e3, mF.Restart),
           r2
-        ]).then(() => (t2.state.expectedServerDelayLeaveTs = Date.now() + t2.delayedLeaveEventDelayMs, t2.resetRateLimitCounter(J.RestartDelayedEvent), t2.setAndEmitProbablyLeft(false), wF(J.RestartDelayedEvent, t2.delayedLeaveEventRestartMs))).catch((e4) => {
+        ]).then(() => (t2.state.expectedServerDelayLeaveTs = Date.now() + t2.delayedLeaveEventDelayMs, t2.resetRateLimitCounter(J.RestartDelayedEvent), t2.setAndEmitProbablyLeft(false), EF(J.RestartDelayedEvent, t2.delayedLeaveEventRestartMs))).catch((e4) => {
           t2.state.expectedServerDelayLeaveTs && t2.state.expectedServerDelayLeaveTs <= Date.now() && t2.setAndEmitProbablyLeft(true);
           var n3 = J.RestartDelayedEvent;
-          if (t2.isNotFoundError(e4)) return t2.state.delayId = void 0, wF(J.SendDelayedEvent);
+          if (t2.isNotFoundError(e4)) return t2.state.delayId = void 0, EF(J.SendDelayedEvent);
           if (t2.isUnsupportedDelayedEndpoint(e4)) return {};
           var r3 = t2.actionUpdateFromErrors(e4, n3, `updateDelayedEvent`);
           if (r3) return r3;
@@ -25640,11 +25850,11 @@ Date.now: "${Date.now()}`);
     sendScheduledDelayedLeaveEventOrFallbackToSendLeaveEvent(e3) {
       var t2 = this;
       return l(function* () {
-        return yield t2.client._unstable_updateDelayedEvent(e3, fF.Send).then(() => (t2.state.hasMemberStateEvent = false, t2.resetRateLimitCounter(J.SendScheduledDelayedLeaveEvent), {
+        return yield t2.client._unstable_updateDelayedEvent(e3, mF.Send).then(() => (t2.state.hasMemberStateEvent = false, t2.resetRateLimitCounter(J.SendScheduledDelayedLeaveEvent), {
           replace: []
         })).catch((e4) => {
           var n2 = J.SendLeaveEvent;
-          return t2.isUnsupportedDelayedEndpoint(e4) ? {} : t2.isNotFoundError(e4) ? (t2.state.delayId = void 0, wF(n2)) : t2.actionUpdateFromErrors(e4, n2, `updateDelayedEvent`) || (t2.logger.warn(`Encountered unexpected error during SendScheduledDelayedLeaveEvent. Falling back to SendLeaveEvent`, e4), wF(n2));
+          return t2.isUnsupportedDelayedEndpoint(e4) ? {} : t2.isNotFoundError(e4) ? (t2.state.delayId = void 0, EF(n2)) : t2.actionUpdateFromErrors(e4, n2, `updateDelayedEvent`) || (t2.logger.warn(`Encountered unexpected error during SendScheduledDelayedLeaveEvent. Falling back to SendLeaveEvent`, e4), EF(n2));
         });
       })();
     }
@@ -25711,7 +25921,7 @@ Date.now: "${Date.now()}`);
         scope: `m.room`,
         device_id: this.deviceId,
         expires: e3,
-        focus_active: this.focusActive && cF(this.focusActive) ? {
+        focus_active: this.focusActive && uF(this.focusActive) ? {
           type: `livekit`,
           focus_selection: this.focusActive.focus_selection
         } : {
@@ -25747,7 +25957,7 @@ Date.now: "${Date.now()}`);
           } catch (e4) {
             this.logger.warn(`Error while retrieving a rate-limit retry delay, retrying after default delay of ${a2}`, e4), i2 = a2;
           }
-          return this.state.rateLimitRetries.set(n2, r2 + 1), wF(n2, i2);
+          return this.state.rateLimitRetries.set(n2, r2 + 1), EF(n2, i2);
         }
         throw Error(`Exceeded maximum retries for ` + n2 + ` attempts (client.` + t2 + `): ` + e3);
       }
@@ -25759,11 +25969,11 @@ Date.now: "${Date.now()}`);
       else if (e3 instanceof Pk) this.logger.warn(`Network connection error while sending event, retrying in ` + r2 + ` ` + i2, e3);
       else if ((e3 instanceof jk || e3 instanceof Mk) && typeof e3.httpStatus == `number` && e3.httpStatus >= 500 && e3.httpStatus < 600) this.logger.warn(`Server error while sending event, retrying in ` + r2 + ` ` + i2, e3);
       else return;
-      if (n2 < this.maximumNetworkErrorRetryCount) return this.state.networkErrorRetries.set(t2, n2 + 1), wF(t2, a2);
+      if (n2 < this.maximumNetworkErrorRetryCount) return this.state.networkErrorRetries.set(t2, n2 + 1), EF(t2, a2);
       throw Error(`Reached maximum (` + this.maximumNetworkErrorRetryCount + `) retries cause by: ` + e3);
     }
     isUnsupportedDelayedEndpoint(e3) {
-      return e3 instanceof _F;
+      return e3 instanceof yF;
     }
     resetRateLimitCounter(e3) {
       this.state.rateLimitRetries.set(e3, 0), this.state.networkErrorRetries.set(e3, 0);
@@ -25775,28 +25985,28 @@ Date.now: "${Date.now()}`);
         switch (t2) {
           case J.SendDelayedEvent:
           case J.SendJoinEvent:
-            return vF.Connecting;
+            return bF.Connecting;
           case J.UpdateExpiry:
-            return vF.Connected;
+            return bF.Connected;
           case J.SendScheduledDelayedLeaveEvent:
           case J.SendLeaveEvent:
-            return vF.Disconnecting;
+            return bF.Disconnecting;
           default:
         }
       } else if (e3.length === 2) {
         var n2 = e3.map((e4) => e4.type);
-        if ((n2.includes(J.RestartDelayedEvent) || n2.includes(J.SendDelayedEvent) && this.state.hasMemberStateEvent) && n2.includes(J.UpdateExpiry)) return vF.Connected;
+        if ((n2.includes(J.RestartDelayedEvent) || n2.includes(J.SendDelayedEvent) && this.state.hasMemberStateEvent) && n2.includes(J.UpdateExpiry)) return bF.Connected;
       } else if (e3.length === 3) {
         var r2 = e3.map((e4) => e4.type);
-        if (r2.filter((e4) => e4 === J.RestartDelayedEvent).length === 2 && r2.includes(J.UpdateExpiry)) return vF.Connected;
+        if (r2.filter((e4) => e4 === J.RestartDelayedEvent).length === 2 && r2.includes(J.UpdateExpiry)) return bF.Connected;
       }
-      return this.scheduler.running ? (this.logger.error(`MembershipManager has an unknown state. Actions: `, e3), vF.Unknown) : vF.Disconnected;
+      return this.scheduler.running ? (this.logger.error(`MembershipManager has an unknown state. Actions: `, e3), bF.Unknown) : bF.Disconnected;
     }
     get probablyLeft() {
       return this.state.probablyLeft;
     }
   };
-  function wF(e2, t2) {
+  function EF(e2, t2) {
     return {
       insert: [
         {
@@ -25806,7 +26016,7 @@ Date.now: "${Date.now()}`);
       ]
     };
   }
-  function TF(e2, t2) {
+  function DF(e2, t2) {
     return {
       replace: [
         {
@@ -25816,9 +26026,9 @@ Date.now: "${Date.now()}`);
       ]
     };
   }
-  var EF = (function(e2) {
+  var OF = (function(e2) {
     return e2.ReceivedKeys = `received_keys`, e2.NotSupportedError = `not_supported_error`, e2;
-  })({}), DF = class {
+  })({}), kF = class {
     constructor() {
       o(this, `tsBuffer`, /* @__PURE__ */ new Map());
     }
@@ -25828,17 +26038,17 @@ Date.now: "${Date.now()}`);
       return n2 && n2 > t2.creationTS ? true : (this.tsBuffer.get(e2).set(t2.keyIndex, t2.creationTS), false);
     }
   };
-  function OF(e2, t2) {
+  function AF(e2, t2) {
     return `${e2}:${t2}`;
   }
-  var kF = class extends Error {
+  var jF = class extends Error {
     constructor(e2) {
       super(e2);
     }
     get name() {
       return `NotSupportedError`;
     }
-  }, AF = class extends O {
+  }, MF = class extends O {
     setParentLogger(e2) {
       this.logger = e2.getChild(`[ToDeviceKeyTransport]`);
     }
@@ -25880,14 +26090,14 @@ Date.now: "${Date.now()}`);
         })).filter((e3) => !(e3.userId == r2.userId && e3.deviceId == r2.deviceId));
         a2.length > 0 ? (yield r2.client.encryptAndSendToDevice(k.CallEncryptionKeysPrefix, a2, i2).catch((e3) => {
           var t3 = e3.message;
-          if (t3.includes(`unknown variant`) && t3.includes(`send_to_device`) || t3.includes(`not supported`)) throw new kF(`The widget driver does not support to-device encryption`);
+          if (t3.includes(`unknown variant`) && t3.includes(`send_to_device`) || t3.includes(`not supported`)) throw new jF(`The widget driver does not support to-device encryption`);
         }), r2.statistics.counters.roomEventEncryptionKeysSent += 1) : r2.logger.warn(`No targets found for sending key`);
       })();
     }
     receiveCallKeyEvent(e2, t2) {
       this.statistics.counters.roomEventEncryptionKeysReceived += 1;
       var n2 = Date.now(), r2 = n2 - (typeof t2.sent_ts == `number` ? t2.sent_ts : n2);
-      this.statistics.totals.roomEventEncryptionKeysReceivedTotalAge += r2, this.emit(EF.ReceivedKeys, e2, t2.member.claimed_device_id, t2.keys.key, t2.keys.index, n2);
+      this.statistics.totals.roomEventEncryptionKeysReceivedTotalAge += r2, this.emit(OF.ReceivedKeys, e2, t2.member.claimed_device_id, t2.keys.key, t2.keys.index, n2);
     }
     getValidEventContent(e2) {
       var t2 = e2.getContent(), n2 = t2.room_id;
@@ -25909,15 +26119,15 @@ Date.now: "${Date.now()}`);
       }
       return t2;
     }
-  }, jF = (function(e2) {
+  }, NF = (function(e2) {
     return e2.EnabledTransportsChanged = `enabled_transports_changed`, e2;
-  })({}), MF = class extends O {
+  })({}), PF = class extends O {
     constructor(e2, t2, n2) {
       var r2;
       super(), r2 = this, this.toDeviceTransport = e2, this.roomKeyTransport = t2, o(this, `logger`, void 0), o(this, `_enabled`, {
         toDevice: true,
         room: false
-      }), this.logger = (n2 ?? D).getChild(`[RoomAndToDeviceTransport]`), this.toDeviceTransport.setParentLogger(this.logger), this.roomKeyTransport.setParentLogger(this.logger), this.roomKeyTransport.on(EF.ReceivedKeys, function() {
+      }), this.logger = (n2 ?? D).getChild(`[RoomAndToDeviceTransport]`), this.toDeviceTransport.setParentLogger(this.logger), this.roomKeyTransport.setParentLogger(this.logger), this.roomKeyTransport.on(OF.ReceivedKeys, function() {
         r2._enabled.room || (r2.logger.debug(`Received room key, enabling room key transport, disabling toDevice transport`), r2.setEnabled({
           toDevice: false,
           room: true
@@ -25925,18 +26135,18 @@ Date.now: "${Date.now()}`);
         var e3 = [
           ...arguments
         ];
-        r2.emit(EF.ReceivedKeys, ...e3);
-      }), this.toDeviceTransport.on(EF.ReceivedKeys, function() {
+        r2.emit(OF.ReceivedKeys, ...e3);
+      }), this.toDeviceTransport.on(OF.ReceivedKeys, function() {
         if (r2._enabled.toDevice) {
           var e3 = [
             ...arguments
           ];
-          r2.emit(EF.ReceivedKeys, ...e3);
+          r2.emit(OF.ReceivedKeys, ...e3);
         } else r2.logger.debug(`To Device transport is disabled, ignoring received keys`);
       });
     }
     setEnabled(e2) {
-      (this.enabled.toDevice !== e2.toDevice || this.enabled.room !== e2.room) && (this._enabled = e2, this.emit(jF.EnabledTransportsChanged, e2));
+      (this.enabled.toDevice !== e2.toDevice || this.enabled.room !== e2.room) && (this._enabled = e2, this.emit(NF.EnabledTransportsChanged, e2));
     }
     get enabled() {
       return this._enabled;
@@ -25953,14 +26163,14 @@ Date.now: "${Date.now()}`);
         if (r2.logger.debug(`Sending key with index ${t2} to call members (count=${n2.length}) via:` + (r2._enabled.room ? `room transport` : ``) + (r2._enabled.room && r2._enabled.toDevice ? `and` : ``) + (r2._enabled.toDevice ? `to device transport` : ``)), r2._enabled.room && (yield r2.roomKeyTransport.sendKey(e2, t2, n2)), r2._enabled.toDevice) try {
           yield r2.toDeviceTransport.sendKey(e2, t2, n2);
         } catch (i2) {
-          i2 instanceof kF && !r2._enabled.room && (r2.logger.warn(`To device is not supported enabling room key transport, disabling toDevice transport`), r2.setEnabled({
+          i2 instanceof jF && !r2._enabled.room && (r2.logger.warn(`To device is not supported enabling room key transport, disabling toDevice transport`), r2.setEnabled({
             toDevice: false,
             room: true
           }), yield r2.sendKey(e2, t2, n2));
         }
       })();
     }
-  }, NF = class {
+  }, FF = class {
     get updateEncryptionKeyThrottle() {
       return this.joinConfig?.updateEncryptionKeyThrottle ?? 3e3;
     }
@@ -26031,16 +26241,16 @@ Date.now: "${Date.now()}`);
     }
     join(e2) {
       var t2;
-      this.joinConfig = e2, this.joined = true, this.manageMediaKeys = this.joinConfig?.manageMediaKeys ?? this.manageMediaKeys, this.transport.on(EF.ReceivedKeys, this.onNewKeyReceived), this.transport instanceof MF && this.transport.on(jF.EnabledTransportsChanged, this.onTransportChanged), this.transport.start(), (t2 = this.joinConfig) != null && t2.manageMediaKeys && (this.makeNewSenderKey(), this.requestSendCurrentKey());
+      this.joinConfig = e2, this.joined = true, this.manageMediaKeys = this.joinConfig?.manageMediaKeys ?? this.manageMediaKeys, this.transport.on(OF.ReceivedKeys, this.onNewKeyReceived), this.transport instanceof PF && this.transport.on(NF.EnabledTransportsChanged, this.onTransportChanged), this.transport.start(), (t2 = this.joinConfig) != null && t2.manageMediaKeys && (this.makeNewSenderKey(), this.requestSendCurrentKey());
     }
     leave() {
-      this.encryptionKeys.set(OF(this.userId, this.deviceId), []), this.transport.off(EF.ReceivedKeys, this.onNewKeyReceived), this.transport.stop(), this.makeNewKeyTimeout !== void 0 && (clearTimeout(this.makeNewKeyTimeout), this.makeNewKeyTimeout = void 0);
+      this.encryptionKeys.set(AF(this.userId, this.deviceId), []), this.transport.off(OF.ReceivedKeys, this.onNewKeyReceived), this.transport.stop(), this.makeNewKeyTimeout !== void 0 && (clearTimeout(this.makeNewKeyTimeout), this.makeNewKeyTimeout = void 0);
       for (var e2 of this.setNewKeyTimeouts) clearTimeout(e2);
       this.setNewKeyTimeouts.clear(), this.manageMediaKeys = false, this.joined = false;
     }
     onMembershipsUpdate(e2) {
       if (this.manageMediaKeys && this.joined) {
-        var t2 = new Set(e2.filter((e3) => !yF(e3, this.userId, this.deviceId)).map(FF)), n2 = new Set(this.getMemberships().filter((e3) => !yF(e3, this.userId, this.deviceId)).map(FF)), r2 = Array.from(t2).some((e3) => !n2.has(e3)), i2 = Array.from(n2).some((e3) => !t2.has(e3)), a2 = this.lastMembershipFingerprints;
+        var t2 = new Set(e2.filter((e3) => !xF(e3, this.userId, this.deviceId)).map(LF)), n2 = new Set(this.getMemberships().filter((e3) => !xF(e3, this.userId, this.deviceId)).map(LF)), r2 = Array.from(t2).some((e3) => !n2.has(e3)), i2 = Array.from(n2).some((e3) => !t2.has(e3)), a2 = this.lastMembershipFingerprints;
         if (this.storeLastMembershipFingerprints(), r2) this.makeNewKeyTimeout ||= (this.logger.debug(`Member(s) have left: queueing sender key rotation`), setTimeout(this.onRotateKeyTimeout, this.makeKeyDelay));
         else if (i2) this.logger.debug(`New member(s) have joined: re-sending keys`), this.requestSendCurrentKey();
         else if (a2) {
@@ -26063,10 +26273,10 @@ Date.now: "${Date.now()}`);
       }
     }
     getKeysForParticipant(e2, t2) {
-      return this.encryptionKeys.get(OF(e2, t2))?.map((e3) => e3.key);
+      return this.encryptionKeys.get(AF(e2, t2))?.map((e3) => e3.key);
     }
     storeLastMembershipFingerprints() {
-      this.lastMembershipFingerprints = new Set(this.getMemberships().filter((e2) => !yF(e2, this.userId, this.deviceId)).map((e2) => `${FF(e2)}:${e2.createdTs()}`));
+      this.lastMembershipFingerprints = new Set(this.getMemberships().filter((e2) => !xF(e2, this.userId, this.deviceId)).map((e2) => `${LF(e2)}:${e2.createdTs()}`));
     }
     getNewEncryptionKeyIndex() {
       return this.latestGeneratedKeyIndex === -1 ? 0 : (this.latestGeneratedKeyIndex + 1) % 256;
@@ -26074,7 +26284,7 @@ Date.now: "${Date.now()}`);
     setEncryptionKey(e2, t2, n2, r2, i2) {
       var a2 = arguments.length > 5 && arguments[5] !== void 0 ? arguments[5] : false;
       this.logger.debug(`Setting encryption key for ${e2}:${t2} at index ${n2}`);
-      var o2 = sj(r2), s2 = OF(e2, t2);
+      var o2 = sj(r2), s2 = AF(e2, t2);
       this.encryptionKeys.has(s2) || this.encryptionKeys.set(s2, []);
       var c2 = this.encryptionKeys.get(s2), l2 = c2[n2];
       if (l2) {
@@ -26082,7 +26292,7 @@ Date.now: "${Date.now()}`);
           this.logger.info(`Ignoring new key at index ${n2} for ${s2} as it is older than existing known key`);
           return;
         }
-        if (PF(l2.key, o2)) {
+        if (IF(l2.key, o2)) {
           l2.timestamp = i2;
           return;
         }
@@ -26098,10 +26308,10 @@ Date.now: "${Date.now()}`);
       } else this.onEncryptionKeysChanged(o2, n2, s2);
     }
   };
-  function PF(e2, t2) {
+  function IF(e2, t2) {
     return e2 === t2 ? true : !!e2 && !!t2 && e2.length === t2.length && e2.every((e3, n2) => e3 === t2[n2]);
   }
-  var FF = (e2) => OF(e2.sender, e2.deviceId), IF = class extends O {
+  var LF = (e2) => AF(e2.sender, e2.deviceId), RF = class extends O {
     setParentLogger(e2) {
       this.logger = e2.getChild(`[RoomKeyTransport]`);
     }
@@ -26177,12 +26387,12 @@ Date.now: "${Date.now()}`);
           continue;
         }
         var s2 = o2.key, c2 = o2.index;
-        !s2 || c2 == null || i2 == null || typeof r2 != `string` || typeof i2 != `string` || typeof s2 != `string` || typeof c2 != `number` ? this.logger.warn(`Malformed call encryption_key: userId=${t2}, deviceId=${r2}, encryptionKeyIndex=${c2} callId=${i2}`) : (this.logger.debug(`onCallEncryption userId=${t2}:${r2} encryptionKeyIndex=${c2} age=${a2}ms`), this.emit(EF.ReceivedKeys, t2, r2, s2, c2, e2.getTs()));
+        !s2 || c2 == null || i2 == null || typeof r2 != `string` || typeof i2 != `string` || typeof s2 != `string` || typeof c2 != `number` ? this.logger.warn(`Malformed call encryption_key: userId=${t2}, deviceId=${r2}, encryptionKeyIndex=${c2} callId=${i2}`) : (this.logger.debug(`onCallEncryption userId=${t2}:${r2} encryptionKeyIndex=${c2} age=${a2}ms`), this.emit(OF.ReceivedKeys, t2, r2, s2, c2, e2.getTs()));
       }
     }
-  }, LF = class {
+  }, zF = class {
     constructor(e2, t2, n2, r2, i2, a2, s2) {
-      this.userId = e2, this.deviceId = t2, this.getMemberships = n2, this.transport = r2, this.statistics = i2, this.onEncryptionKeysChanged = a2, o(this, `manageMediaKeys`, false), o(this, `participantKeyRings`, /* @__PURE__ */ new Map()), o(this, `outboundSession`, null), o(this, `currentKeyDistributionPromise`, null), o(this, `useKeyDelay`, 5e3), o(this, `keyRotationGracePeriodMs`, 1e4), o(this, `needToEnsureKeyAgain`, false), o(this, `keyBuffer`, new DF()), o(this, `logger`, void 0), o(this, `onTransportChanged`, () => {
+      this.userId = e2, this.deviceId = t2, this.getMemberships = n2, this.transport = r2, this.statistics = i2, this.onEncryptionKeysChanged = a2, o(this, `manageMediaKeys`, false), o(this, `participantKeyRings`, /* @__PURE__ */ new Map()), o(this, `outboundSession`, null), o(this, `currentKeyDistributionPromise`, null), o(this, `useKeyDelay`, 5e3), o(this, `keyRotationGracePeriodMs`, 1e4), o(this, `needToEnsureKeyAgain`, false), o(this, `keyBuffer`, new kF()), o(this, `logger`, void 0), o(this, `onTransportChanged`, () => {
         var e3;
         (e3 = this.logger) == null || e3.info(`Transport change detected, restarting key distribution`), this.currentKeyDistributionPromise ? this.currentKeyDistributionPromise.then(() => {
           this.outboundSession && (this.outboundSession.sharedWith = [], this.ensureKeyDistribution());
@@ -26198,7 +26408,7 @@ Date.now: "${Date.now()}`);
           return;
         }
         (a3 = this.logger) == null || a3.debug(`Received key over transport ${e3}:${t3} at index ${r3}`);
-        var s3 = OF(e3, t3), c2 = {
+        var s3 = AF(e3, t3), c2 = {
           key: sj(n3),
           participantId: s3,
           keyIndex: r3,
@@ -26222,10 +26432,10 @@ Date.now: "${Date.now()}`);
     }
     join(e2) {
       var t2;
-      this.manageMediaKeys = e2?.manageMediaKeys ?? true, (t2 = this.logger) == null || t2.info(`Joining room`), this.useKeyDelay = e2?.useKeyDelay ?? 1e3, this.keyRotationGracePeriodMs = e2?.keyRotationGracePeriodMs ?? 1e4, this.transport.on(EF.ReceivedKeys, this.onNewKeyReceived), this.transport instanceof MF && this.transport.on(jF.EnabledTransportsChanged, this.onTransportChanged), this.transport.start();
+      this.manageMediaKeys = e2?.manageMediaKeys ?? true, (t2 = this.logger) == null || t2.info(`Joining room`), this.useKeyDelay = e2?.useKeyDelay ?? 1e3, this.keyRotationGracePeriodMs = e2?.keyRotationGracePeriodMs ?? 1e4, this.transport.on(OF.ReceivedKeys, this.onNewKeyReceived), this.transport instanceof PF && this.transport.on(NF.EnabledTransportsChanged, this.onTransportChanged), this.transport.start();
     }
     leave() {
-      this.transport.off(EF.ReceivedKeys, this.onNewKeyReceived), this.transport.stop(), this.participantKeyRings.clear();
+      this.transport.off(OF.ReceivedKeys, this.onNewKeyReceived), this.transport.stop(), this.participantKeyRings.clear();
     }
     ensureKeyDistribution() {
       if (this.manageMediaKeys) if (this.currentKeyDistributionPromise == null) {
@@ -26254,7 +26464,7 @@ Date.now: "${Date.now()}`);
           creationTS: Date.now(),
           sharedWith: [],
           keyId: 0
-        }, e2.addKeyToParticipant(e2.outboundSession.key, e2.outboundSession.keyId, OF(e2.userId, e2.deviceId)));
+        }, e2.addKeyToParticipant(e2.outboundSession.key, e2.outboundSession.keyId, AF(e2.userId, e2.deviceId)));
         var t2 = e2.getMemberships().filter((e3) => e3.sender != null).map((e3) => ({
           userId: e3.sender,
           deviceId: e3.deviceId,
@@ -26281,7 +26491,7 @@ Date.now: "${Date.now()}`);
           var p2, m2;
           if ((p2 = e2.logger) == null || p2.trace(`Sending key...`), yield e2.transport.sendKey(rj(o2.key), o2.keyId, a2), e2.statistics.counters.roomEventEncryptionKeysSent += 1, o2.sharedWith.push(...a2), (m2 = e2.logger) == null || m2.trace(`key index:${o2.keyId} sent to ${o2.sharedWith.map((e3) => `${e3.userId}:${e3.deviceId}`).join(`,`)}`), s2) {
             var h2, g2;
-            (h2 = e2.logger) == null || h2.trace(`Delay Rollout for key:${o2.keyId}...`), yield _E(e2.useKeyDelay), (g2 = e2.logger) == null || g2.trace(`...Delayed rollout of index:${o2.keyId} `), e2.addKeyToParticipant(o2.key, o2.keyId, OF(e2.userId, e2.deviceId));
+            (h2 = e2.logger) == null || h2.trace(`Delay Rollout for key:${o2.keyId}...`), yield _E(e2.useKeyDelay), (g2 = e2.logger) == null || g2.trace(`...Delayed rollout of index:${o2.keyId} `), e2.addKeyToParticipant(o2.key, o2.keyId, AF(e2.userId, e2.deviceId));
           }
         } catch (t3) {
           var _2;
@@ -26306,7 +26516,7 @@ Date.now: "${Date.now()}`);
       return globalThis.crypto.getRandomValues(e2), e2;
     }
   };
-  function RF(e2, t2) {
+  function BF(e2, t2) {
     var n2 = Object.keys(e2);
     if (Object.getOwnPropertySymbols) {
       var r2 = Object.getOwnPropertySymbols(e2);
@@ -26316,22 +26526,22 @@ Date.now: "${Date.now()}`);
     }
     return n2;
   }
-  function zF(e2) {
+  function VF(e2) {
     for (var t2 = 1; t2 < arguments.length; t2++) {
       var n2 = arguments[t2] == null ? {} : arguments[t2];
-      t2 % 2 ? RF(Object(n2), true).forEach(function(t3) {
+      t2 % 2 ? BF(Object(n2), true).forEach(function(t3) {
         o(e2, t3, n2[t3]);
-      }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e2, Object.getOwnPropertyDescriptors(n2)) : RF(Object(n2)).forEach(function(t3) {
+      }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e2, Object.getOwnPropertyDescriptors(n2)) : BF(Object(n2)).forEach(function(t3) {
         Object.defineProperty(e2, t3, Object.getOwnPropertyDescriptor(n2, t3));
       });
     }
     return e2;
   }
-  let UF;
-  BF = (function(e2) {
+  let GF;
+  HF = (function(e2) {
     return e2.MembershipsChanged = `memberships_changed`, e2.JoinStateChanged = `join_state_changed`, e2.EncryptionKeyChanged = `encryption_key_changed`, e2.MembershipManagerError = `membership_manager_error`, e2.DidSendCallNotification = `did_send_call_notification`, e2;
   })({});
-  VF = class e2 extends O {
+  UF = class e2 extends O {
     get membershipStatus() {
       return this.membershipManager?.status;
     }
@@ -26350,35 +26560,38 @@ Date.now: "${Date.now()}`);
     static sessionMembershipsForRoom(e3, t2) {
       var n2 = D.getChild(`[MatrixRTCSession ${e3.roomId}]`), r2 = e3.getLiveTimeline().getState(N.FORWARDS);
       if (!r2) throw n2.warn(`Couldn't get state for room ` + e3.roomId), Error(`Could't get state for room ` + e3.roomId);
-      var i2 = r2.getStateEvents(k.GroupCallMemberPrefix), a2 = [];
-      for (var o2 of i2) {
-        var s2 = o2.getContent(), c2 = Object.keys(s2).length;
-        if (c2 !== 0) {
-          var l2 = [];
-          if (c2 > 1 && `focus_active` in s2 ? l2.push(s2) : c2 === 1 && `memberships` in s2 && n2.warn(`Legacy event found. Those are ignored, they do not contribute to the MatrixRTC session`), l2.length !== 0) for (var u2 of l2) try {
-            var d2 = new dF(o2, u2);
-            if (!sE(d2.sessionDescription, t2)) {
-              n2.debug(`Ignoring membership of user ${d2.sender} for a different session:  ${JSON.stringify(d2.sessionDescription)}`);
+      var i2 = r2.getStateEvents(k.GroupCallMemberPrefix), a2 = r2.getStateEvents(`m.rtc.member`).filter((e4) => e4.getType() === `m.rtc.member`), o2 = a2.length > 0 ? [
+        ...i2,
+        ...a2
+      ] : i2, s2 = [];
+      for (var c2 of o2) {
+        var l2 = c2.getContent(), u2 = Object.keys(l2).length;
+        if (u2 !== 0) {
+          var d2 = [];
+          if (u2 > 1 && `focus_active` in l2 ? d2.push(l2) : u2 === 1 && `memberships` in l2 && n2.warn(`Legacy event found. Those are ignored, they do not contribute to the MatrixRTC session`), d2.length !== 0) for (var f2 of d2) try {
+            var p2 = new pF(c2, f2);
+            if (!sE(p2.sessionDescription, t2)) {
+              n2.debug(`Ignoring membership of user ${p2.sender} for a different session:  ${JSON.stringify(p2.sessionDescription)}`);
               continue;
             }
-            if (d2.isExpired()) {
-              n2.debug(`Ignoring expired device membership ${d2.sender}/${d2.deviceId}`);
+            if (p2.isExpired()) {
+              n2.debug(`Ignoring expired device membership ${p2.sender}/${p2.deviceId}`);
               continue;
             }
-            if (!e3.hasMembershipState(d2.sender ?? ``, j.Join)) {
-              n2.debug(`Ignoring membership of user ${d2.sender} who is not in the room.`);
+            if (!e3.hasMembershipState(p2.sender ?? ``, j.Join)) {
+              n2.debug(`Ignoring membership of user ${p2.sender} who is not in the room.`);
               continue;
             }
-            a2.push(d2);
+            s2.push(p2);
           } catch (e4) {
             n2.warn(`Couldn't construct call membership: `, e4);
           }
         }
       }
-      return a2.sort((e4, t3) => e4.createdTs() - t3.createdTs()), a2.length > 1 && n2.debug(`Call memberships in room ${e3.roomId}, in order: `, a2.map((e4) => [
+      return s2.sort((e4, t3) => e4.createdTs() - t3.createdTs()), s2.length > 1 && n2.debug(`Call memberships in room ${e3.roomId}, in order: `, s2.map((e4) => [
         e4.createdTs(),
         e4.sender
-      ])), a2;
+      ])), s2;
     }
     static roomSessionForRoom(t2, n2) {
       return new e2(t2, n2, e2.sessionMembershipsForRoom(n2, {
@@ -26410,10 +26623,10 @@ Date.now: "${Date.now()}`);
         this.recalculateSessionMembers();
       }), o(this, `recalculateSessionMembers`, () => {
         var t3, n3 = this.memberships;
-        if (this.memberships = e2.sessionMembershipsForRoom(this.room, this.sessionDescription), this._callId = this._callId ?? this.memberships[0]?.sessionDescription.id, n3.length != this.memberships.length || n3.some((e3, t4) => !dF.equal(e3, this.memberships[t4]))) {
+        if (this.memberships = e2.sessionMembershipsForRoom(this.room, this.sessionDescription), this._callId = this._callId ?? this.memberships[0]?.sessionDescription.id, n3.length != this.memberships.length || n3.some((e3, t4) => !pF.equal(e3, this.memberships[t4]))) {
           var r3;
           this.logger.info(`Memberships for call in room ${this.roomSubset.roomId} have changed: emitting (${this.memberships.length} members)`), bE(this.logger, `emit MatrixRTCSessionEvent.MembershipsChanged`, () => {
-            this.emit(BF.MembershipsChanged, n3, this.memberships);
+            this.emit(HF.MembershipsChanged, n3, this.memberships);
           }), (r3 = this.membershipManager) == null || r3.onRTCSessionMemberUpdate(this.memberships);
           var i3 = this.membershipManager?.ownMembership;
           if (this.pendingNotificationToSend && i3 && n3.length === 0) {
@@ -26439,9 +26652,9 @@ Date.now: "${Date.now()}`);
         this.logger.info(`Already joined to session in room ${this.roomSubset.roomId}: ignoring join call`);
         return;
       } else {
-        this.membershipManager = new CF(n2, this.roomSubset, this.client, () => this.getOldestMembership(), this.sessionDescription, this.logger), this.reEmitter.reEmit(this.membershipManager, [
-          xF.ProbablyLeft,
-          xF.StatusChanged
+        this.membershipManager = new TF(n2, this.roomSubset, this.client, () => this.getOldestMembership(), this.sessionDescription, this.logger), this.reEmitter.reEmit(this.membershipManager, [
+          CF.ProbablyLeft,
+          CF.StatusChanged
         ]);
         var r2;
         if (n2 != null && n2.useExperimentalToDeviceTransport) {
@@ -26453,19 +26666,19 @@ Date.now: "${Date.now()}`);
             this.roomSubset,
             this.client,
             this.statistics
-          ], l2 = new IF(o2, s2, c2);
-          r2 = new MF(new AF(i2, a2, o2.roomId, s2, c2), l2, this.logger), this.reEmitter.reEmit(r2, [
-            jF.EnabledTransportsChanged
-          ]), this.encryptionManager = new LF(this.client.getUserId(), this.client.getDeviceId(), () => this.memberships, r2, this.statistics, (e4, t3, n3) => {
-            this.emit(BF.EncryptionKeyChanged, e4, t3, n3);
+          ], l2 = new RF(o2, s2, c2);
+          r2 = new PF(new MF(i2, a2, o2.roomId, s2, c2), l2, this.logger), this.reEmitter.reEmit(r2, [
+            NF.EnabledTransportsChanged
+          ]), this.encryptionManager = new zF(this.client.getUserId(), this.client.getDeviceId(), () => this.memberships, r2, this.statistics, (e4, t3, n3) => {
+            this.emit(HF.EncryptionKeyChanged, e4, t3, n3);
           }, this.logger);
-        } else r2 = new IF(this.roomSubset, this.client, this.statistics), this.encryptionManager = new NF(this.client.getUserId(), this.client.getDeviceId(), () => this.memberships, r2, this.statistics, (e4, t3, n3) => {
-          this.emit(BF.EncryptionKeyChanged, e4, t3, n3);
+        } else r2 = new RF(this.roomSubset, this.client, this.statistics), this.encryptionManager = new FF(this.client.getUserId(), this.client.getDeviceId(), () => this.memberships, r2, this.statistics, (e4, t3, n3) => {
+          this.emit(HF.EncryptionKeyChanged, e4, t3, n3);
         });
       }
       this.joinConfig = n2, this.pendingNotificationToSend = this.joinConfig?.notificationType, this.membershipManager.join(e3, t2, (e4) => {
-        this.logger.error(`MembershipManager encountered an unrecoverable error: `, e4), this.emit(BF.MembershipManagerError, e4), this.emit(BF.JoinStateChanged, this.isJoined());
-      }), this.encryptionManager.join(n2), this.emit(BF.JoinStateChanged, true);
+        this.logger.error(`MembershipManager encountered an unrecoverable error: `, e4), this.emit(HF.MembershipManagerError, e4), this.emit(HF.JoinStateChanged, this.isJoined());
+      }), this.encryptionManager.join(n2), this.emit(HF.JoinStateChanged, true);
     }
     leaveRoomSession() {
       var e3 = arguments, t2 = this;
@@ -26474,7 +26687,7 @@ Date.now: "${Date.now()}`);
         if (!t2.isJoined()) return t2.logger.info(`Not joined to session in room ${t2.roomSubset.roomId}: ignoring leave call`), false;
         t2.logger.info(`Leaving call session in room ${t2.roomSubset.roomId}`), t2.encryptionManager.leave();
         var r2 = t2.membershipManager.leave(n2);
-        return t2.emit(BF.JoinStateChanged, false), yield r2;
+        return t2.emit(HF.JoinStateChanged, false), yield r2;
       })();
     }
     getActiveFocus() {
@@ -26484,14 +26697,14 @@ Date.now: "${Date.now()}`);
       return this.memberships[0];
     }
     getFocusInUse() {
-      var e3 = this.getOldestMembership();
-      if (e3?.getFocusSelection() === `oldest_membership`) return e3.getPreferredFoci()[0];
+      var e3 = this.getOldestMembership(), t2 = e3?.getFocusSelection();
+      if (t2 === `oldest_membership` || t2 === `multi_sfu`) return e3?.getPreferredFoci()[0];
     }
     reemitEncryptionKeys() {
       var e3;
       (e3 = this.encryptionManager) == null || e3.getEncryptionKeys().forEach((e4, t2) => {
         e4.forEach((e5) => {
-          this.emit(BF.EncryptionKeyChanged, e5.key, e5.keyIndex, t2);
+          this.emit(HF.EncryptionKeyChanged, e5.key, e5.keyIndex, t2);
         });
       });
     }
@@ -26552,18 +26765,18 @@ Date.now: "${Date.now()}`);
         r2(),
         i2()
       ]).then((e4) => {
-        var [t3, n3] = e4, r3 = zF(zF({}, t3.response), t3.content), i3 = zF(zF({}, n3.response), n3.content);
-        this.emit(BF.DidSendCallNotification, i3, r3);
+        var [t3, n3] = e4, r3 = VF(VF({}, t3.response), t3.content), i3 = VF(VF({}, n3.response), n3.content);
+        this.emit(HF.DidSendCallNotification, i3, r3);
       }).catch((e4) => {
         var [t3, n3] = e4;
         return this.logger.error(`Failed to send call notification`, t3, n3);
       });
     }
   };
-  HF = (function(e2) {
+  WF = (function(e2) {
     return e2.SessionStarted = `session_started`, e2.SessionEnded = `session_ended`, e2;
   })({});
-  UF = class extends O {
+  GF = class extends O {
     constructor(e2, t2) {
       var n2 = arguments.length > 2 && arguments[2] !== void 0 ? arguments[2] : {
         id: ``,
@@ -26577,59 +26790,65 @@ Date.now: "${Date.now()}`);
           this.logger.debug(`Got room state event for not-yet-stored room ${e3.getRoomId()}; will refresh on ClientEvent.Room`);
           return;
         }
-        e3.getType() == k.GroupCallMemberPrefix && this.refreshRoom(n3);
+        var r2 = e3.getType();
+        (r2 == k.GroupCallMemberPrefix || r2 === `m.rtc.member`) && this.refreshRoom(n3);
+      }), o(this, `onRoomMember`, (e3, t3) => {
+        if (!(t3.getStateEvents(k.GroupCallMemberPrefix).length === 0 && t3.getStateEvents(`m.rtc.member`).length === 0)) {
+          var n3 = this.client.getRoom(t3.roomId);
+          n3 && this.refreshRoom(n3);
+        }
       }), this.logger = e2.getChild(`[MatrixRTCSessionManager]`);
     }
     start() {
       for (var e2 of (t2 = this.client.getRooms()) ?? []) {
-        var t2, n2 = VF.sessionForRoom(this.client, e2, this.sessionDescription);
+        var t2, n2 = UF.sessionForRoom(this.client, e2, this.sessionDescription);
         n2.memberships.length > 0 && this.roomSessions.set(e2.roomId, n2);
       }
-      this.client.on(X.Room, this.onRoom), this.client.on(Q.Events, this.onRoomState);
+      this.client.on(X.Room, this.onRoom), this.client.on(Q.Events, this.onRoomState), this.client.on(Q.Members, this.onRoomMember);
     }
     stop() {
       for (var e2 of this.roomSessions.values()) e2.stop();
-      this.roomSessions.clear(), this.client.off(X.Room, this.onRoom), this.client.off(Q.Events, this.onRoomState);
+      this.roomSessions.clear(), this.client.off(X.Room, this.onRoom), this.client.off(Q.Events, this.onRoomState), this.client.off(Q.Members, this.onRoomMember);
     }
     getActiveRoomSession(e2) {
       return this.roomSessions.get(e2.roomId);
     }
     getRoomSession(e2) {
-      return this.roomSessions.has(e2.roomId) || this.roomSessions.set(e2.roomId, VF.sessionForRoom(this.client, e2, this.sessionDescription)), this.roomSessions.get(e2.roomId);
+      return this.roomSessions.has(e2.roomId) || this.roomSessions.set(e2.roomId, UF.sessionForRoom(this.client, e2, this.sessionDescription)), this.roomSessions.get(e2.roomId);
     }
     refreshRoom(e2) {
       var t2 = !this.roomSessions.has(e2.roomId), n2 = this.getRoomSession(e2), r2 = n2.memberships.length > 0 && !t2;
       n2.onRTCSessionMemberUpdate();
       var i2 = n2.memberships.length > 0;
-      r2 && !i2 ? (this.logger.trace(`Session ended for ${e2.roomId} (${n2.memberships.length} members)`), this.emit(HF.SessionEnded, e2.roomId, this.roomSessions.get(e2.roomId))) : !r2 && i2 && (this.logger.trace(`Session started for ${e2.roomId} (${n2.memberships.length} members)`), this.emit(HF.SessionStarted, e2.roomId, this.roomSessions.get(e2.roomId)));
+      r2 && !i2 ? (this.logger.trace(`Session ended for ${e2.roomId} (${n2.memberships.length} members)`), this.emit(WF.SessionEnded, e2.roomId, this.roomSessions.get(e2.roomId))) : !r2 && i2 && (this.logger.trace(`Session started for ${e2.roomId} (${n2.memberships.length} members)`), this.emit(WF.SessionStarted, e2.roomId, this.roomSessions.get(e2.roomId)));
     }
   };
-  function WF(e2) {
+  function KF(e2) {
     return (t2) => {
       var n2, r2;
-      return ((n2 = t2.content) == null || (n2 = n2[`m.relates_to`]) == null ? void 0 : n2.event_id) !== e2 || ((r2 = t2.content) == null || (r2 = r2[`m.relates_to`]) == null ? void 0 : r2.rel_type) === UL.name;
+      return ((n2 = t2.content) == null || (n2 = n2[`m.relates_to`]) == null ? void 0 : n2.event_id) !== e2 || ((r2 = t2.content) == null || (r2 = r2[`m.relates_to`]) == null ? void 0 : r2.rel_type) === GL.name;
     };
   }
-  function GF(e2) {
-    return KF.apply(this, arguments);
+  function qF(e2) {
+    return JF.apply(this, arguments);
   }
-  function KF() {
-    return KF = l(function* (e2) {
+  function JF() {
+    return JF = l(function* (e2) {
       if (!globalThis.crypto.subtle) throw Error(`Crypto.subtle is not available: insecure context?`);
       var t2 = new TextEncoder().encode(e2), n2 = yield globalThis.crypto.subtle.digest(`SHA-256`, t2);
       return new Uint8Array(n2);
-    }), KF.apply(this, arguments);
+    }), JF.apply(this, arguments);
   }
-  var qF = class extends Error {
+  var YF = class extends Error {
   };
-  qF.prototype.name = `InvalidTokenError`;
-  function JF(e2) {
+  YF.prototype.name = `InvalidTokenError`;
+  function XF(e2) {
     return decodeURIComponent(atob(e2).replace(/(.)/g, (e3, t2) => {
       let n2 = t2.charCodeAt(0).toString(16).toUpperCase();
       return n2.length < 2 && (n2 = `0` + n2), `%` + n2;
     }));
   }
-  function YF(e2) {
+  function ZF(e2) {
     let t2 = e2.replace(/-/g, `+`).replace(/_/g, `/`);
     switch (t2.length % 4) {
       case 0:
@@ -26644,64 +26863,64 @@ Date.now: "${Date.now()}`);
         throw Error(`base64 string is not of the correct length`);
     }
     try {
-      return JF(t2);
+      return XF(t2);
     } catch {
       return atob(t2);
     }
   }
-  function XF(e2, t2) {
-    if (typeof e2 != `string`) throw new qF(`Invalid token specified: must be a string`);
+  function QF(e2, t2) {
+    if (typeof e2 != `string`) throw new YF(`Invalid token specified: must be a string`);
     t2 ||= {};
     let n2 = t2.header === true ? 0 : 1, r2 = e2.split(`.`)[n2];
-    if (typeof r2 != `string`) throw new qF(`Invalid token specified: missing part #${n2 + 1}`);
+    if (typeof r2 != `string`) throw new YF(`Invalid token specified: missing part #${n2 + 1}`);
     let i2;
     try {
-      i2 = YF(r2);
+      i2 = ZF(r2);
     } catch (e3) {
-      throw new qF(`Invalid token specified: invalid base64 for part #${n2 + 1} (${e3.message})`);
+      throw new YF(`Invalid token specified: invalid base64 for part #${n2 + 1} (${e3.message})`);
     }
     try {
       return JSON.parse(i2);
     } catch (e3) {
-      throw new qF(`Invalid token specified: invalid json for part #${n2 + 1} (${e3.message})`);
+      throw new YF(`Invalid token specified: invalid json for part #${n2 + 1} (${e3.message})`);
     }
   }
-  var ZF = {
+  var $F = {
     debug: () => void 0,
     info: () => void 0,
     warn: () => void 0,
     error: () => void 0
-  }, QF, $F, eI = ((e2) => (e2[e2.NONE = 0] = `NONE`, e2[e2.ERROR = 1] = `ERROR`, e2[e2.WARN = 2] = `WARN`, e2[e2.INFO = 3] = `INFO`, e2[e2.DEBUG = 4] = `DEBUG`, e2))(eI || {});
+  }, eI, tI, nI = ((e2) => (e2[e2.NONE = 0] = `NONE`, e2[e2.ERROR = 1] = `ERROR`, e2[e2.WARN = 2] = `WARN`, e2[e2.INFO = 3] = `INFO`, e2[e2.DEBUG = 4] = `DEBUG`, e2))(nI || {});
   ((e2) => {
     function t2() {
-      QF = 3, $F = ZF;
+      eI = 3, tI = $F;
     }
     e2.reset = t2;
     function n2(e3) {
       if (!(0 <= e3 && e3 <= 4)) throw Error(`Invalid log level`);
-      QF = e3;
+      eI = e3;
     }
     e2.setLevel = n2;
     function r2(e3) {
-      $F = e3;
+      tI = e3;
     }
     e2.setLogger = r2;
-  })(eI ||= {});
+  })(nI ||= {});
   var Y = class e2 {
     constructor(e3) {
       this._name = e3;
     }
     debug(...t2) {
-      QF >= 4 && $F.debug(e2._format(this._name, this._method), ...t2);
+      eI >= 4 && tI.debug(e2._format(this._name, this._method), ...t2);
     }
     info(...t2) {
-      QF >= 3 && $F.info(e2._format(this._name, this._method), ...t2);
+      eI >= 3 && tI.info(e2._format(this._name, this._method), ...t2);
     }
     warn(...t2) {
-      QF >= 2 && $F.warn(e2._format(this._name, this._method), ...t2);
+      eI >= 2 && tI.warn(e2._format(this._name, this._method), ...t2);
     }
     error(...t2) {
-      QF >= 1 && $F.error(e2._format(this._name, this._method), ...t2);
+      eI >= 1 && tI.error(e2._format(this._name, this._method), ...t2);
     }
     throw(e3) {
       throw this.error(e3), e3;
@@ -26719,45 +26938,45 @@ Date.now: "${Date.now()}`);
       return t2 ? `${n2} ${t2}:` : n2;
     }
     static debug(t2, ...n2) {
-      QF >= 4 && $F.debug(e2._format(t2), ...n2);
+      eI >= 4 && tI.debug(e2._format(t2), ...n2);
     }
     static info(t2, ...n2) {
-      QF >= 3 && $F.info(e2._format(t2), ...n2);
+      eI >= 3 && tI.info(e2._format(t2), ...n2);
     }
     static warn(t2, ...n2) {
-      QF >= 2 && $F.warn(e2._format(t2), ...n2);
+      eI >= 2 && tI.warn(e2._format(t2), ...n2);
     }
     static error(t2, ...n2) {
-      QF >= 1 && $F.error(e2._format(t2), ...n2);
+      eI >= 1 && tI.error(e2._format(t2), ...n2);
     }
   };
-  eI.reset();
-  var tI = class {
+  nI.reset();
+  var rI = class {
     static decode(e2) {
       try {
-        return XF(e2);
+        return QF(e2);
       } catch (e3) {
         throw Y.error(`JwtUtils.decode`, e3), e3;
       }
     }
     static async generateSignedJwt(e2, t2, n2) {
-      let r2 = `${aI.encodeBase64Url(new TextEncoder().encode(JSON.stringify(e2)))}.${aI.encodeBase64Url(new TextEncoder().encode(JSON.stringify(t2)))}`, i2 = await window.crypto.subtle.sign({
+      let r2 = `${sI.encodeBase64Url(new TextEncoder().encode(JSON.stringify(e2)))}.${sI.encodeBase64Url(new TextEncoder().encode(JSON.stringify(t2)))}`, i2 = await window.crypto.subtle.sign({
         name: `ECDSA`,
         hash: {
           name: `SHA-256`
         }
       }, n2, new TextEncoder().encode(r2));
-      return `${r2}.${aI.encodeBase64Url(new Uint8Array(i2))}`;
+      return `${r2}.${sI.encodeBase64Url(new Uint8Array(i2))}`;
     }
-  }, nI = `10000000-1000-4000-8000-100000000000`, rI = (e2) => btoa([
+  }, iI = `10000000-1000-4000-8000-100000000000`, aI = (e2) => btoa([
     ...new Uint8Array(e2)
-  ].map((e3) => String.fromCharCode(e3)).join(``)), iI = class e2 {
+  ].map((e3) => String.fromCharCode(e3)).join(``)), oI = class e2 {
     static _randomWord() {
       let e3 = new Uint32Array(1);
       return crypto.getRandomValues(e3), e3[0];
     }
     static generateUUIDv4() {
-      return nI.replace(/[018]/g, (t2) => (t2 ^ e2._randomWord() & 15 >> t2 / 4).toString(16)).replace(/-/g, ``);
+      return iI.replace(/[018]/g, (t2) => (t2 ^ e2._randomWord() & 15 >> t2 / 4).toString(16)).replace(/-/g, ``);
     }
     static generateCodeVerifier() {
       return e2.generateUUIDv4() + e2.generateUUIDv4() + e2.generateUUIDv4();
@@ -26766,13 +26985,13 @@ Date.now: "${Date.now()}`);
       if (!crypto.subtle) throw Error(`Crypto.subtle is available only in secure contexts (HTTPS).`);
       try {
         let t2 = new TextEncoder().encode(e3);
-        return rI(await crypto.subtle.digest(`SHA-256`, t2)).replace(/\+/g, `-`).replace(/\//g, `_`).replace(/=+$/, ``);
+        return aI(await crypto.subtle.digest(`SHA-256`, t2)).replace(/\+/g, `-`).replace(/\//g, `_`).replace(/=+$/, ``);
       } catch (e4) {
         throw Y.error(`CryptoUtils.generateCodeChallenge`, e4), e4;
       }
     }
     static generateBasicAuth(e3, t2) {
-      return rI(new TextEncoder().encode([
+      return aI(new TextEncoder().encode([
         e3,
         t2
       ].join(`:`)));
@@ -26837,7 +27056,7 @@ Date.now: "${Date.now()}`);
             y: e3.y
           }
         };
-        return await tI.generateSignedJwt(t3, c2, i2.privateKey);
+        return await rI.generateSignedJwt(t3, c2, i2.privateKey);
       } catch (e3) {
         throw e3 instanceof TypeError ? Error(`Error exporting dpop public key: ${e3.message}`) : e3;
       }
@@ -26860,8 +27079,8 @@ Date.now: "${Date.now()}`);
       ]);
     }
   };
-  iI.encodeBase64Url = (e2) => rI(e2).replace(/=/g, ``).replace(/\+/g, `-`).replace(/\//g, `_`);
-  var aI = iI, oI = class {
+  oI.encodeBase64Url = (e2) => aI(e2).replace(/=/g, ``).replace(/\+/g, `-`).replace(/\//g, `_`);
+  var sI = oI, cI = class {
     constructor(e2) {
       this._name = e2, this._callbacks = [], this._logger = new Y(`Event('${this._name}')`);
     }
@@ -26876,7 +27095,7 @@ Date.now: "${Date.now()}`);
       this._logger.debug(`raise:`, ...e2);
       for (let t2 of this._callbacks) await t2(...e2);
     }
-  }, sI = class e2 extends oI {
+  }, lI = class e2 extends cI {
     constructor() {
       super(...arguments), this._logger = new Y(`Timer('${this._name}')`), this._timerHandle = null, this._expiration = 0, this._callback = () => {
         let t2 = this._expiration - e2.getEpochTime();
@@ -26904,22 +27123,22 @@ Date.now: "${Date.now()}`);
     cancel() {
       this._logger.create(`cancel`), this._timerHandle &&= (clearInterval(this._timerHandle), null);
     }
-  }, cI = class {
+  }, uI = class {
     static readParams(e2, t2 = `query`) {
       if (!e2) throw TypeError(`Invalid URL`);
       let n2 = new URL(e2, `http://127.0.0.1`)[t2 === `fragment` ? `hash` : `search`];
       return new URLSearchParams(n2.slice(1));
     }
-  }, lI = `;`, uI = class extends Error {
+  }, dI = `;`, fI = class extends Error {
     constructor(e2, t2) {
       if (super(e2.error_description || e2.error || ``), this.form = t2, this.name = `ErrorResponse`, !e2.error) throw Y.error(`ErrorResponse`, `No error passed`), Error(`No error passed`);
       this.error = e2.error, this.error_description = e2.error_description ?? null, this.error_uri = e2.error_uri ?? null, this.state = e2.userState, this.session_state = e2.session_state ?? null, this.url_state = e2.url_state;
     }
-  }, dI = class extends Error {
+  }, pI = class extends Error {
     constructor(e2) {
       super(e2), this.name = `ErrorTimeout`;
     }
-  }, fI = class {
+  }, mI = class {
     constructor() {
       this._logger = new Y(`InMemoryWebStorage`), this._data = {};
     }
@@ -26941,11 +27160,11 @@ Date.now: "${Date.now()}`);
     key(e2) {
       return Object.getOwnPropertyNames(this._data)[e2];
     }
-  }, pI = class extends Error {
+  }, hI = class extends Error {
     constructor(e2, t2) {
       super(t2), this.name = `ErrorDPoPNonce`, this.nonce = e2;
     }
-  }, mI = class {
+  }, gI = class {
     constructor(e2 = [], t2 = null, n2 = {}) {
       this._jwtHandler = t2, this._extraHeaders = n2, this._logger = new Y(`JsonService`), this._contentTypes = [], this._contentTypes.push(...e2, `application/json`), t2 && this._contentTypes.push(`application/jwt`);
     }
@@ -26959,7 +27178,7 @@ Date.now: "${Date.now()}`);
           signal: i2.signal
         });
       } catch (e3) {
-        throw e3 instanceof DOMException && e3.name === `AbortError` ? new dI(`Network timed out`) : e3;
+        throw e3 instanceof DOMException && e3.name === `AbortError` ? new pI(`Network timed out`) : e3;
       } finally {
         clearTimeout(a2);
       }
@@ -26989,7 +27208,7 @@ Date.now: "${Date.now()}`);
       } catch (e3) {
         throw i2.error(`Error parsing JSON response`, e3), o2.ok ? e3 : Error(`${o2.statusText} (${o2.status})`);
       }
-      if (!o2.ok) throw i2.error(`Error from server:`, c2), c2.error ? new uI(c2) : Error(`${o2.statusText} (${o2.status}): ${JSON.stringify(c2)}`);
+      if (!o2.ok) throw i2.error(`Error from server:`, c2), c2.error ? new fI(c2) : Error(`${o2.statusText} (${o2.status}): ${JSON.stringify(c2)}`);
       return c2;
     }
     async postForm(e2, { body: t2, basicAuth: n2, timeoutInSeconds: r2, initCredentials: i2, extraHeaders: a2 }) {
@@ -27020,7 +27239,7 @@ Date.now: "${Date.now()}`);
       } catch (e3) {
         throw o2.error(`Error parsing JSON response`, e3), c2.ok ? e3 : Error(`${c2.statusText} (${c2.status})`);
       }
-      if (!c2.ok) throw o2.error(`Error from server:`, d2), c2.headers.has(`dpop-nonce`) ? new pI(c2.headers.get(`dpop-nonce`), `${JSON.stringify(d2)}`) : d2.error ? new uI(d2, t2) : Error(`${c2.statusText} (${c2.status}): ${JSON.stringify(d2)}`);
+      if (!c2.ok) throw o2.error(`Error from server:`, d2), c2.headers.has(`dpop-nonce`) ? new hI(c2.headers.get(`dpop-nonce`), `${JSON.stringify(d2)}`) : d2.error ? new fI(d2, t2) : Error(`${c2.statusText} (${c2.status}): ${JSON.stringify(d2)}`);
       return d2;
     }
     _appendExtraHeaders(e2) {
@@ -27043,9 +27262,9 @@ Date.now: "${Date.now()}`);
         a2 && a2 !== `` && (e2[n3] = a2);
       });
     }
-  }, hI = class {
+  }, _I = class {
     constructor(e2) {
-      this._settings = e2, this._logger = new Y(`MetadataService`), this._signingKeys = null, this._metadata = null, this._metadataUrl = this._settings.metadataUrl, this._jsonService = new mI([
+      this._settings = e2, this._logger = new Y(`MetadataService`), this._signingKeys = null, this._metadata = null, this._metadataUrl = this._settings.metadataUrl, this._jsonService = new gI([
         `application/jwk-set+json`
       ], null, this._settings.extraHeaders), this._settings.signingKeys && (this._logger.debug(`using signingKeys from settings`), this._signingKeys = this._settings.signingKeys), this._settings.metadata && (this._logger.debug(`using metadata from settings`), this._metadata = this._settings.metadata), this._settings.fetchRequestCredentials && (this._logger.debug(`using fetchRequestCredentials from settings`), this._fetchRequestCredentials = this._settings.fetchRequestCredentials);
     }
@@ -27109,7 +27328,7 @@ Date.now: "${Date.now()}`);
       if (e2.debug(`got key set`, n2), !Array.isArray(n2.keys)) throw e2.throw(Error(`Missing keys on keyset`)), null;
       return this._signingKeys = n2.keys, this._signingKeys;
     }
-  }, gI = class {
+  }, vI = class {
     constructor({ prefix: e2 = `oidc.`, store: t2 = localStorage } = {}) {
       this._logger = new Y(`WebStorageStateStore`), this._store = t2, this._prefix = e2;
     }
@@ -27133,25 +27352,25 @@ Date.now: "${Date.now()}`);
       }
       return t2;
     }
-  }, _I = `code`, vI = `openid`, yI = `client_secret_post`, bI = 900, xI = class {
-    constructor({ authority: e2, metadataUrl: t2, metadata: n2, signingKeys: r2, metadataSeed: i2, client_id: a2, client_secret: o2, response_type: s2 = _I, scope: c2 = vI, redirect_uri: l2, post_logout_redirect_uri: u2, client_authentication: d2 = yI, prompt: f2, display: p2, max_age: m2, ui_locales: h2, acr_values: g2, resource: _2, response_mode: v2, filterProtocolClaims: y2 = true, loadUserInfo: b2 = false, requestTimeoutInSeconds: x2, staleStateAgeInSeconds: S2 = bI, mergeClaimsStrategy: ee2 = {
+  }, yI = `code`, bI = `openid`, xI = `client_secret_post`, SI = 900, CI = class {
+    constructor({ authority: e2, metadataUrl: t2, metadata: n2, signingKeys: r2, metadataSeed: i2, client_id: a2, client_secret: o2, response_type: s2 = yI, scope: c2 = bI, redirect_uri: l2, post_logout_redirect_uri: u2, client_authentication: d2 = xI, prompt: f2, display: p2, max_age: m2, ui_locales: h2, acr_values: g2, resource: _2, response_mode: v2, filterProtocolClaims: y2 = true, loadUserInfo: b2 = false, requestTimeoutInSeconds: x2, staleStateAgeInSeconds: S2 = SI, mergeClaimsStrategy: ee2 = {
       array: `replace`
     }, disablePKCE: C2 = false, stateStore: te2, revokeTokenAdditionalContentTypes: ne2, fetchRequestCredentials: w2, refreshTokenAllowedScope: re2, extraQueryParams: ie2 = {}, extraTokenParams: ae2 = {}, extraHeaders: oe2 = {}, dpop: se2, omitScopeWhenRequesting: ce2 = false }) {
-      if (this.authority = e2, t2 ? this.metadataUrl = t2 : (this.metadataUrl = e2, e2 && (this.metadataUrl.endsWith(`/`) || (this.metadataUrl += `/`), this.metadataUrl += `.well-known/openid-configuration`)), this.metadata = n2, this.metadataSeed = i2, this.signingKeys = r2, this.client_id = a2, this.client_secret = o2, this.response_type = s2, this.scope = c2, this.redirect_uri = l2, this.post_logout_redirect_uri = u2, this.client_authentication = d2, this.prompt = f2, this.display = p2, this.max_age = m2, this.ui_locales = h2, this.acr_values = g2, this.resource = _2, this.response_mode = v2, this.filterProtocolClaims = y2 ?? true, this.loadUserInfo = !!b2, this.staleStateAgeInSeconds = S2, this.mergeClaimsStrategy = ee2, this.omitScopeWhenRequesting = ce2, this.disablePKCE = !!C2, this.revokeTokenAdditionalContentTypes = ne2, this.fetchRequestCredentials = w2 || `same-origin`, this.requestTimeoutInSeconds = x2, te2 ? this.stateStore = te2 : this.stateStore = new gI({
-        store: typeof window < `u` ? window.localStorage : new fI()
+      if (this.authority = e2, t2 ? this.metadataUrl = t2 : (this.metadataUrl = e2, e2 && (this.metadataUrl.endsWith(`/`) || (this.metadataUrl += `/`), this.metadataUrl += `.well-known/openid-configuration`)), this.metadata = n2, this.metadataSeed = i2, this.signingKeys = r2, this.client_id = a2, this.client_secret = o2, this.response_type = s2, this.scope = c2, this.redirect_uri = l2, this.post_logout_redirect_uri = u2, this.client_authentication = d2, this.prompt = f2, this.display = p2, this.max_age = m2, this.ui_locales = h2, this.acr_values = g2, this.resource = _2, this.response_mode = v2, this.filterProtocolClaims = y2 ?? true, this.loadUserInfo = !!b2, this.staleStateAgeInSeconds = S2, this.mergeClaimsStrategy = ee2, this.omitScopeWhenRequesting = ce2, this.disablePKCE = !!C2, this.revokeTokenAdditionalContentTypes = ne2, this.fetchRequestCredentials = w2 || `same-origin`, this.requestTimeoutInSeconds = x2, te2 ? this.stateStore = te2 : this.stateStore = new vI({
+        store: typeof window < `u` ? window.localStorage : new mI()
       }), this.refreshTokenAllowedScope = re2, this.extraQueryParams = ie2, this.extraTokenParams = ae2, this.extraHeaders = oe2, this.dpop = se2, this.dpop && !this.dpop?.store) throw Error(`A DPoPStore is required when dpop is enabled`);
     }
-  }, SI = class {
+  }, wI = class {
     constructor(e2, t2) {
       this._settings = e2, this._metadataService = t2, this._logger = new Y(`UserInfoService`), this._getClaimsFromJwt = async (e3) => {
         let t3 = this._logger.create(`_getClaimsFromJwt`);
         try {
-          let n2 = tI.decode(e3);
+          let n2 = rI.decode(e3);
           return t3.debug(`JWT decoding successful`), n2;
         } catch (e4) {
           throw t3.error(`Error parsing JWT response`), e4;
         }
-      }, this._jsonService = new mI(void 0, this._getClaimsFromJwt, this._settings.extraHeaders);
+      }, this._jsonService = new gI(void 0, this._getClaimsFromJwt, this._settings.extraHeaders);
     }
     async getClaims(e2) {
       let t2 = this._logger.create(`getClaims`);
@@ -27165,9 +27384,9 @@ Date.now: "${Date.now()}`);
       });
       return t2.debug(`got claims`, r2), r2;
     }
-  }, CI = class {
+  }, TI = class {
     constructor(e2, t2) {
-      this._settings = e2, this._metadataService = t2, this._logger = new Y(`TokenClient`), this._jsonService = new mI(this._settings.revokeTokenAdditionalContentTypes, null, this._settings.extraHeaders);
+      this._settings = e2, this._metadataService = t2, this._logger = new Y(`TokenClient`), this._jsonService = new gI(this._settings.revokeTokenAdditionalContentTypes, null, this._settings.extraHeaders);
     }
     async exchangeCode({ grant_type: e2 = `authorization_code`, redirect_uri: t2 = this._settings.redirect_uri, client_id: n2 = this._settings.client_id, client_secret: r2 = this._settings.client_secret, extraHeaders: i2, ...a2 }) {
       let o2 = this._logger.create(`exchangeCode`);
@@ -27181,7 +27400,7 @@ Date.now: "${Date.now()}`);
       switch (this._settings.client_authentication) {
         case `client_secret_basic`:
           if (r2 == null) throw o2.throw(Error(`A client_secret is required`)), null;
-          c2 = aI.generateBasicAuth(n2, r2);
+          c2 = sI.generateBasicAuth(n2, r2);
           break;
         case `client_secret_post`:
           s2.append(`client_id`, n2), r2 && s2.append(`client_secret`, r2);
@@ -27210,7 +27429,7 @@ Date.now: "${Date.now()}`);
       switch (this._settings.client_authentication) {
         case `client_secret_basic`:
           if (n2 == null) throw a2.throw(Error(`A client_secret is required`)), null;
-          s2 = aI.generateBasicAuth(t2, n2);
+          s2 = sI.generateBasicAuth(t2, n2);
           break;
         case `client_secret_post`:
           o2.append(`client_id`, t2), n2 && o2.append(`client_secret`, n2);
@@ -27237,7 +27456,7 @@ Date.now: "${Date.now()}`);
       switch (this._settings.client_authentication) {
         case `client_secret_basic`:
           if (n2 == null) throw o2.throw(Error(`A client_secret is required`)), null;
-          c2 = aI.generateBasicAuth(t2, n2);
+          c2 = sI.generateBasicAuth(t2, n2);
           break;
         case `client_secret_post`:
           s2.append(`client_id`, t2), n2 && s2.append(`client_secret`, n2);
@@ -27266,9 +27485,9 @@ Date.now: "${Date.now()}`);
         timeoutInSeconds: this._settings.requestTimeoutInSeconds
       }), t2.debug(`got response`);
     }
-  }, wI = class {
+  }, EI = class {
     constructor(e2, t2, n2) {
-      this._settings = e2, this._metadataService = t2, this._claimsService = n2, this._logger = new Y(`ResponseValidator`), this._userInfoService = new SI(this._settings, this._metadataService), this._tokenClient = new CI(this._settings, this._metadataService);
+      this._settings = e2, this._metadataService = t2, this._claimsService = n2, this._logger = new Y(`ResponseValidator`), this._userInfoService = new wI(this._settings, this._metadataService), this._tokenClient = new TI(this._settings, this._metadataService);
     }
     async validateSigninResponse(e2, t2, n2) {
       let r2 = this._logger.create(`validateSigninResponse`);
@@ -27286,11 +27505,11 @@ Date.now: "${Date.now()}`);
     }
     validateSignoutResponse(e2, t2) {
       let n2 = this._logger.create(`validateSignoutResponse`);
-      if (t2.id !== e2.state && n2.throw(Error(`State does not match`)), n2.debug(`state validated`), e2.userState = t2.data, e2.error) throw n2.warn(`Response was error`, e2.error), new uI(e2);
+      if (t2.id !== e2.state && n2.throw(Error(`State does not match`)), n2.debug(`state validated`), e2.userState = t2.data, e2.error) throw n2.warn(`Response was error`, e2.error), new fI(e2);
     }
     _processSigninState(e2, t2) {
       let n2 = this._logger.create(`_processSigninState`);
-      if (t2.id !== e2.state && n2.throw(Error(`State does not match`)), t2.client_id || n2.throw(Error(`No client_id on state`)), t2.authority || n2.throw(Error(`No authority on state`)), this._settings.authority !== t2.authority && n2.throw(Error(`authority mismatch on settings vs. signin state`)), this._settings.client_id && this._settings.client_id !== t2.client_id && n2.throw(Error(`client_id mismatch on settings vs. signin state`)), n2.debug(`state validated`), e2.userState = t2.data, e2.url_state = t2.url_state, e2.scope ??= t2.scope, e2.error) throw n2.warn(`Response was error`, e2.error), new uI(e2);
+      if (t2.id !== e2.state && n2.throw(Error(`State does not match`)), t2.client_id || n2.throw(Error(`No client_id on state`)), t2.authority || n2.throw(Error(`No authority on state`)), this._settings.authority !== t2.authority && n2.throw(Error(`authority mismatch on settings vs. signin state`)), this._settings.client_id && this._settings.client_id !== t2.client_id && n2.throw(Error(`client_id mismatch on settings vs. signin state`)), n2.debug(`state validated`), e2.userState = t2.data, e2.url_state = t2.url_state, e2.scope ??= t2.scope, e2.error) throw n2.warn(`Response was error`, e2.error), new fI(e2);
       t2.code_verifier && !e2.code && n2.throw(Error(`Expected code in response`));
     }
     async _processClaims(e2, t2 = false, n2 = true) {
@@ -27322,16 +27541,16 @@ Date.now: "${Date.now()}`);
     _validateIdTokenAttributes(e2, t2) {
       let n2 = this._logger.create(`_validateIdTokenAttributes`);
       n2.debug(`decoding ID Token JWT`);
-      let r2 = tI.decode(e2.id_token ?? ``);
+      let r2 = rI.decode(e2.id_token ?? ``);
       if (r2.sub || n2.throw(Error(`ID Token is missing a subject claim`)), t2) {
-        let e3 = tI.decode(t2);
+        let e3 = rI.decode(t2);
         r2.sub !== e3.sub && n2.throw(Error(`sub in id_token does not match current sub`)), r2.auth_time && r2.auth_time !== e3.auth_time && n2.throw(Error(`auth_time in id_token does not match original auth_time`)), r2.azp && r2.azp !== e3.azp && n2.throw(Error(`azp in id_token does not match original azp`)), !r2.azp && e3.azp && n2.throw(Error(`azp not in id_token, but present in original id_token`));
       }
       e2.profile = r2;
     }
-  }, TI = class e2 {
+  }, DI = class e2 {
     constructor(e3) {
-      this.id = e3.id || aI.generateUUIDv4(), this.data = e3.data, e3.created && e3.created > 0 ? this.created = e3.created : this.created = sI.getEpochTime(), this.request_type = e3.request_type, this.url_state = e3.url_state;
+      this.id = e3.id || sI.generateUUIDv4(), this.data = e3.data, e3.created && e3.created > 0 ? this.created = e3.created : this.created = lI.getEpochTime(), this.request_type = e3.request_type, this.url_state = e3.url_state;
     }
     toStorageString() {
       return new Y(`State`).create(`toStorageString`), JSON.stringify({
@@ -27346,7 +27565,7 @@ Date.now: "${Date.now()}`);
       return Y.createStatic(`State`, `fromStorageString`), Promise.resolve(new e2(JSON.parse(t2)));
     }
     static async clearStaleState(t2, n2) {
-      let r2 = Y.createStatic(`State`, `clearStaleState`), i2 = sI.getEpochTime() - n2, a2 = await t2.getAllKeys();
+      let r2 = Y.createStatic(`State`, `clearStaleState`), i2 = lI.getEpochTime() - n2, a2 = await t2.getAllKeys();
       r2.debug(`got keys`, a2);
       for (let n3 = 0; n3 < a2.length; n3++) {
         let o2 = a2[n3], s2 = await t2.get(o2), c2 = false;
@@ -27360,12 +27579,12 @@ Date.now: "${Date.now()}`);
         c2 && (r2.debug(`removed item for key:`, o2), t2.remove(o2));
       }
     }
-  }, EI = class e2 extends TI {
+  }, OI = class e2 extends DI {
     constructor(e3) {
       super(e3), this.code_verifier = e3.code_verifier, this.code_challenge = e3.code_challenge, this.authority = e3.authority, this.client_id = e3.client_id, this.redirect_uri = e3.redirect_uri, this.scope = e3.scope, this.client_secret = e3.client_secret, this.extraTokenParams = e3.extraTokenParams, this.response_mode = e3.response_mode, this.skipUserInfo = e3.skipUserInfo;
     }
     static async create(t2) {
-      let n2 = t2.code_verifier === true ? aI.generateCodeVerifier() : t2.code_verifier || void 0, r2 = n2 ? await aI.generateCodeChallenge(n2) : void 0;
+      let n2 = t2.code_verifier === true ? sI.generateCodeVerifier() : t2.code_verifier || void 0, r2 = n2 ? await sI.generateCodeChallenge(n2) : void 0;
       return new e2({
         ...t2,
         code_verifier: n2,
@@ -27395,7 +27614,7 @@ Date.now: "${Date.now()}`);
       let n2 = JSON.parse(t2);
       return e2.create(n2);
     }
-  }, DI = class e2 {
+  }, kI = class e2 {
     constructor(e3) {
       this.url = e3.url, this.state = e3.state;
     }
@@ -27406,7 +27625,7 @@ Date.now: "${Date.now()}`);
       if (!a2) throw this._logger.error(`create: No response_type passed`), Error(`response_type`);
       if (!o2) throw this._logger.error(`create: No scope passed`), Error(`scope`);
       if (!n2) throw this._logger.error(`create: No authority passed`), Error(`authority`);
-      let x2 = await EI.create({
+      let x2 = await OI.create({
         data: s2,
         request_type: l2,
         url_state: f2,
@@ -27422,7 +27641,7 @@ Date.now: "${Date.now()}`);
       }), S2 = new URL(t2);
       S2.searchParams.append(`client_id`, r2), S2.searchParams.append(`redirect_uri`, i2), S2.searchParams.append(`response_type`, a2), y2 || S2.searchParams.append(`scope`, o2), d2 && S2.searchParams.append(`nonce`, d2), v2 && S2.searchParams.append(`dpop_jkt`, v2);
       let ee2 = x2.id;
-      f2 && (ee2 = `${ee2}${lI}${f2}`), S2.searchParams.append(`state`, ee2), x2.code_challenge && (S2.searchParams.append(`code_challenge`, x2.code_challenge), S2.searchParams.append(`code_challenge_method`, `S256`)), p2 && (Array.isArray(p2) ? p2 : [
+      f2 && (ee2 = `${ee2}${dI}${f2}`), S2.searchParams.append(`state`, ee2), x2.code_challenge && (S2.searchParams.append(`code_challenge`, x2.code_challenge), S2.searchParams.append(`code_challenge_method`, `S256`)), p2 && (Array.isArray(p2) ? p2 : [
         p2
       ]).forEach((e3) => S2.searchParams.append(`resource`, e3));
       for (let [e3, t3] of Object.entries({
@@ -27436,40 +27655,40 @@ Date.now: "${Date.now()}`);
       });
     }
   };
-  DI._logger = new Y(`SigninRequest`);
-  let OI, kI, AI, jI, MI, NI, PI, FI, II, LI, zI, BI, VI, HI, UI;
-  OI = DI;
-  kI = `openid`;
-  AI = class {
+  kI._logger = new Y(`SigninRequest`);
+  let AI, jI, MI, NI, PI, FI, II, LI, RI, zI, VI, HI, UI, WI, GI;
+  AI = kI;
+  jI = `openid`;
+  MI = class {
     constructor(e2) {
       if (this.access_token = ``, this.token_type = ``, this.profile = {}, this.state = e2.get(`state`), this.session_state = e2.get(`session_state`), this.state) {
-        let e3 = decodeURIComponent(this.state).split(lI);
-        this.state = e3[0], e3.length > 1 && (this.url_state = e3.slice(1).join(lI));
+        let e3 = decodeURIComponent(this.state).split(dI);
+        this.state = e3[0], e3.length > 1 && (this.url_state = e3.slice(1).join(dI));
       }
       this.error = e2.get(`error`), this.error_description = e2.get(`error_description`), this.error_uri = e2.get(`error_uri`), this.code = e2.get(`code`);
     }
     get expires_in() {
-      if (this.expires_at !== void 0) return this.expires_at - sI.getEpochTime();
+      if (this.expires_at !== void 0) return this.expires_at - lI.getEpochTime();
     }
     set expires_in(e2) {
-      typeof e2 == `string` && (e2 = Number(e2)), e2 !== void 0 && e2 >= 0 && (this.expires_at = Math.floor(e2) + sI.getEpochTime());
+      typeof e2 == `string` && (e2 = Number(e2)), e2 !== void 0 && e2 >= 0 && (this.expires_at = Math.floor(e2) + lI.getEpochTime());
     }
     get isOpenId() {
-      return this.scope?.split(` `).includes(kI) || !!this.id_token;
+      return this.scope?.split(` `).includes(jI) || !!this.id_token;
     }
   };
-  jI = class {
+  NI = class {
     constructor({ url: e2, state_data: t2, id_token_hint: n2, post_logout_redirect_uri: r2, extraQueryParams: i2, request_type: a2, client_id: o2, url_state: s2 }) {
       if (this._logger = new Y(`SignoutRequest`), !e2) throw this._logger.error(`ctor: No url passed`), Error(`url`);
       let c2 = new URL(e2);
       if (n2 && c2.searchParams.append(`id_token_hint`, n2), o2 && c2.searchParams.append(`client_id`, o2), r2 && (c2.searchParams.append(`post_logout_redirect_uri`, r2), t2 || s2)) {
-        this.state = new TI({
+        this.state = new DI({
           data: t2,
           request_type: a2,
           url_state: s2
         });
         let e3 = this.state.id;
-        s2 && (e3 = `${e3}${lI}${s2}`), c2.searchParams.append(`state`, e3);
+        s2 && (e3 = `${e3}${dI}${s2}`), c2.searchParams.append(`state`, e3);
       }
       for (let [e3, t3] of Object.entries({
         ...i2
@@ -27477,16 +27696,16 @@ Date.now: "${Date.now()}`);
       this.url = c2.href;
     }
   };
-  MI = class {
+  PI = class {
     constructor(e2) {
       if (this.state = e2.get(`state`), this.state) {
-        let e3 = decodeURIComponent(this.state).split(lI);
-        this.state = e3[0], e3.length > 1 && (this.url_state = e3.slice(1).join(lI));
+        let e3 = decodeURIComponent(this.state).split(dI);
+        this.state = e3[0], e3.length > 1 && (this.url_state = e3.slice(1).join(dI));
       }
       this.error = e2.get(`error`), this.error_description = e2.get(`error_description`), this.error_uri = e2.get(`error_uri`);
     }
   };
-  NI = [
+  FI = [
     `nbf`,
     `jti`,
     `auth_time`,
@@ -27496,14 +27715,14 @@ Date.now: "${Date.now()}`);
     `azp`,
     `at_hash`
   ];
-  PI = [
+  II = [
     `sub`,
     `iss`,
     `aud`,
     `exp`,
     `iat`
   ];
-  FI = class {
+  LI = class {
     constructor(e2) {
       this._settings = e2, this._logger = new Y(`ClaimsService`);
     }
@@ -27513,8 +27732,8 @@ Date.now: "${Date.now()}`);
       };
       if (this._settings.filterProtocolClaims) {
         let e3;
-        e3 = Array.isArray(this._settings.filterProtocolClaims) ? this._settings.filterProtocolClaims : NI;
-        for (let n2 of e3) PI.includes(n2) || delete t2[n2];
+        e3 = Array.isArray(this._settings.filterProtocolClaims) ? this._settings.filterProtocolClaims : FI;
+        for (let n2 of e3) II.includes(n2) || delete t2[n2];
       }
       return t2;
     }
@@ -27536,21 +27755,21 @@ Date.now: "${Date.now()}`);
       return n2;
     }
   };
-  II = class {
+  RI = class {
     constructor(e2, t2) {
       this.keys = e2, this.nonce = t2;
     }
   };
-  LI = class {
+  zI = class {
     constructor(e2, t2) {
-      this._logger = new Y(`OidcClient`), this.settings = e2 instanceof xI ? e2 : new xI(e2), this.metadataService = t2 ?? new hI(this.settings), this._claimsService = new FI(this.settings), this._validator = new wI(this.settings, this.metadataService, this._claimsService), this._tokenClient = new CI(this.settings, this.metadataService);
+      this._logger = new Y(`OidcClient`), this.settings = e2 instanceof CI ? e2 : new CI(e2), this.metadataService = t2 ?? new _I(this.settings), this._claimsService = new LI(this.settings), this._validator = new EI(this.settings, this.metadataService, this._claimsService), this._tokenClient = new TI(this.settings, this.metadataService);
     }
     async createSigninRequest({ state: e2, request: t2, request_uri: n2, request_type: r2, id_token_hint: i2, login_hint: a2, skipUserInfo: o2, nonce: s2, url_state: c2, response_type: l2 = this.settings.response_type, scope: u2 = this.settings.scope, redirect_uri: d2 = this.settings.redirect_uri, prompt: f2 = this.settings.prompt, display: p2 = this.settings.display, max_age: m2 = this.settings.max_age, ui_locales: h2 = this.settings.ui_locales, acr_values: g2 = this.settings.acr_values, resource: _2 = this.settings.resource, response_mode: v2 = this.settings.response_mode, extraQueryParams: y2 = this.settings.extraQueryParams, extraTokenParams: b2 = this.settings.extraTokenParams, dpopJkt: x2, omitScopeWhenRequesting: S2 = this.settings.omitScopeWhenRequesting }) {
       let ee2 = this._logger.create(`createSigninRequest`);
       if (l2 !== `code`) throw Error(`Only the Authorization Code flow (with PKCE) is supported`);
       let C2 = await this.metadataService.getAuthorizationEndpoint();
       ee2.debug(`Received authorization endpoint`, C2);
-      let te2 = await OI.create({
+      let te2 = await AI.create({
         url: C2,
         authority: this.settings.authority,
         client_id: this.settings.client_id,
@@ -27585,12 +27804,12 @@ Date.now: "${Date.now()}`);
       return await this.settings.stateStore.set(ne2.id, ne2.toStorageString()), te2;
     }
     async readSigninResponseState(e2, t2 = false) {
-      let n2 = this._logger.create(`readSigninResponseState`), r2 = new AI(cI.readParams(e2, this.settings.response_mode));
+      let n2 = this._logger.create(`readSigninResponseState`), r2 = new MI(uI.readParams(e2, this.settings.response_mode));
       if (!r2.state) throw n2.throw(Error(`No state in response`)), null;
       let i2 = await this.settings.stateStore[t2 ? `remove` : `get`](r2.state);
       if (!i2) throw n2.throw(Error(`No matching state found in storage`)), null;
       return {
-        state: await EI.fromStorageString(i2),
+        state: await OI.fromStorageString(i2),
         response: r2
       };
     }
@@ -27606,7 +27825,7 @@ Date.now: "${Date.now()}`);
       try {
         await this._validator.validateSigninResponse(a2, i2, t2);
       } catch (e3) {
-        if (e3 instanceof pI && this.settings.dpop) {
+        if (e3 instanceof hI && this.settings.dpop) {
           let n3 = await this.getDpopProof(this.settings.dpop.store, e3.nonce);
           t2.DPoP = n3, await this._validator.validateSigninResponse(a2, i2, t2);
         } else throw e3;
@@ -27615,7 +27834,7 @@ Date.now: "${Date.now()}`);
     }
     async getDpopProof(e2, t2) {
       let n2, r2;
-      return (await e2.getAllKeys()).includes(this.settings.client_id) ? (r2 = await e2.get(this.settings.client_id), r2.nonce !== t2 && t2 && (r2.nonce = t2, await e2.set(this.settings.client_id, r2))) : (n2 = await aI.generateDPoPKeys(), r2 = new II(n2, t2), await e2.set(this.settings.client_id, r2)), await aI.generateDPoPProof({
+      return (await e2.getAllKeys()).includes(this.settings.client_id) ? (r2 = await e2.get(this.settings.client_id), r2.nonce !== t2 && t2 && (r2.nonce = t2, await e2.set(this.settings.client_id, r2))) : (n2 = await sI.generateDPoPKeys(), r2 = new RI(n2, t2), await e2.set(this.settings.client_id, r2)), await sI.generateDPoPProof({
         url: await this.metadataService.getTokenEndpoint(false),
         httpMethod: `POST`,
         keyPair: r2.keys,
@@ -27627,7 +27846,7 @@ Date.now: "${Date.now()}`);
         username: e2,
         password: t2,
         ...r2
-      }), a2 = new AI(new URLSearchParams());
+      }), a2 = new MI(new URLSearchParams());
       return Object.assign(a2, i2), await this._validator.validateCredentialsResponse(a2, n2), a2;
     }
     async useRefreshToken({ state: e2, redirect_uri: t2, resource: n2, timeoutInSeconds: r2, extraHeaders: i2, extraTokenParams: a2 }) {
@@ -27656,7 +27875,7 @@ Date.now: "${Date.now()}`);
           ...a2
         });
       } catch (o3) {
-        if (o3 instanceof pI && this.settings.dpop) i2.DPoP = await this.getDpopProof(this.settings.dpop.store, o3.nonce), c2 = await this._tokenClient.exchangeRefreshToken({
+        if (o3 instanceof hI && this.settings.dpop) i2.DPoP = await this.getDpopProof(this.settings.dpop.store, o3.nonce), c2 = await this._tokenClient.exchangeRefreshToken({
           refresh_token: e2.refresh_token,
           scope: s2,
           redirect_uri: t2,
@@ -27667,7 +27886,7 @@ Date.now: "${Date.now()}`);
         });
         else throw o3;
       }
-      let l2 = new AI(new URLSearchParams());
+      let l2 = new MI(new URLSearchParams());
       return Object.assign(l2, c2), o2.debug(`validating response`, l2), await this._validator.validateRefreshResponse(l2, {
         ...e2,
         scope: s2
@@ -27677,7 +27896,7 @@ Date.now: "${Date.now()}`);
       let s2 = this._logger.create(`createSignoutRequest`), c2 = await this.metadataService.getEndSessionEndpoint();
       if (!c2) throw s2.throw(Error(`No end session endpoint`)), null;
       s2.debug(`Received end session endpoint`, c2), !n2 && a2 && !t2 && (n2 = this.settings.client_id);
-      let l2 = new jI({
+      let l2 = new NI({
         url: c2,
         id_token_hint: t2,
         client_id: n2,
@@ -27692,9 +27911,9 @@ Date.now: "${Date.now()}`);
       return u2 && (s2.debug(`Signout request has state to persist`), await this.settings.stateStore.set(u2.id, u2.toStorageString())), l2;
     }
     async readSignoutResponseState(e2, t2 = false) {
-      let n2 = this._logger.create(`readSignoutResponseState`), r2 = new MI(cI.readParams(e2, this.settings.response_mode));
+      let n2 = this._logger.create(`readSignoutResponseState`), r2 = new PI(uI.readParams(e2, this.settings.response_mode));
       if (!r2.state) {
-        if (n2.debug(`No state in response`), r2.error) throw n2.warn(`Response was error:`, r2.error), new uI(r2);
+        if (n2.debug(`No state in response`), r2.error) throw n2.warn(`Response was error:`, r2.error), new fI(r2);
         return {
           state: void 0,
           response: r2
@@ -27703,7 +27922,7 @@ Date.now: "${Date.now()}`);
       let i2 = await this.settings.stateStore[t2 ? `remove` : `get`](r2.state);
       if (!i2) throw n2.throw(Error(`No matching state found in storage`)), null;
       return {
-        state: await TI.fromStorageString(i2),
+        state: await DI.fromStorageString(i2),
         response: r2
       };
     }
@@ -27712,7 +27931,7 @@ Date.now: "${Date.now()}`);
       return n2 ? (t2.debug(`Received state from storage; validating response`), this._validator.validateSignoutResponse(r2, n2)) : t2.debug(`No state from storage; skipping response validation`), r2;
     }
     clearStaleState() {
-      return this._logger.create(`clearStaleState`), TI.clearStaleState(this.settings.stateStore, this.settings.staleStateAgeInSeconds);
+      return this._logger.create(`clearStaleState`), DI.clearStaleState(this.settings.stateStore, this.settings.staleStateAgeInSeconds);
     }
     async revokeToken(e2, t2) {
       return this._logger.create(`revokeToken`), await this._tokenClient.revoke({
@@ -27721,46 +27940,46 @@ Date.now: "${Date.now()}`);
       });
     }
   };
-  RI = (function(e2) {
+  BI = (function(e2) {
     return e2.NotSupported = `OIDC authentication not supported`, e2.Misconfigured = `OIDC is misconfigured`, e2.General = `Something went wrong with OIDC discovery`, e2.OpSupport = `Configured OIDC OP does not support required functions`, e2.DynamicRegistrationNotSupported = `Dynamic registration not supported`, e2.DynamicRegistrationFailed = `Dynamic registration failed`, e2.DynamicRegistrationInvalid = `Dynamic registration invalid response`, e2.CodeExchangeFailed = `Failed to exchange code for token`, e2.InvalidBearerTokenResponse = `Invalid bearer token response`, e2.InvalidIdToken = `Invalid ID token`, e2.MissingOrInvalidStoredState = `State required to finish logging in is not found in storage.`, e2;
   })({});
-  zI = (e2) => !!e2 && typeof e2 == `object` && !Array.isArray(e2);
-  BI = (e2, t2) => !e2[t2] || !VI(e2, t2) ? (D.error(`Missing or invalid property: ${t2}`), false) : true;
-  VI = (e2, t2) => e2[t2] && typeof e2[t2] != `string` ? (D.error(`Invalid property: ${t2}`), false) : true;
-  HI = (e2, t2) => e2[t2] && (!Array.isArray(e2[t2]) || !e2[t2].every((e3) => typeof e3 == `string`)) ? (D.error(`Invalid property: ${t2}`), false) : true;
-  UI = (e2, t2, n2) => {
+  VI = (e2) => !!e2 && typeof e2 == `object` && !Array.isArray(e2);
+  HI = (e2, t2) => !e2[t2] || !UI(e2, t2) ? (D.error(`Missing or invalid property: ${t2}`), false) : true;
+  UI = (e2, t2) => e2[t2] && typeof e2[t2] != `string` ? (D.error(`Invalid property: ${t2}`), false) : true;
+  WI = (e2, t2) => e2[t2] && (!Array.isArray(e2[t2]) || !e2[t2].every((e3) => typeof e3 == `string`)) ? (D.error(`Invalid property: ${t2}`), false) : true;
+  GI = (e2, t2, n2) => {
     var r2 = e2[t2];
     return !r2 || !Array.isArray(r2) || !r2.includes(n2) ? (D.error(`Invalid property: ${t2}. ${n2} is required.`), false) : true;
   };
-  WI = (e2) => {
-    if (!zI(e2)) throw D.error(`Issuer configuration not found or malformed`), Error(RI.OpSupport);
+  KI = (e2) => {
+    if (!VI(e2)) throw D.error(`Issuer configuration not found or malformed`), Error(BI.OpSupport);
     if (![
-      BI(e2, `issuer`),
-      BI(e2, `authorization_endpoint`),
-      BI(e2, `token_endpoint`),
-      BI(e2, `revocation_endpoint`),
-      VI(e2, `registration_endpoint`),
-      VI(e2, `account_management_uri`),
-      VI(e2, `device_authorization_endpoint`),
-      HI(e2, `account_management_actions_supported`),
-      UI(e2, `response_types_supported`, `code`),
-      UI(e2, `grant_types_supported`, `authorization_code`),
-      UI(e2, `code_challenge_methods_supported`, `S256`),
-      HI(e2, `prompt_values_supported`)
+      HI(e2, `issuer`),
+      HI(e2, `authorization_endpoint`),
+      HI(e2, `token_endpoint`),
+      HI(e2, `revocation_endpoint`),
+      UI(e2, `registration_endpoint`),
+      UI(e2, `account_management_uri`),
+      UI(e2, `device_authorization_endpoint`),
+      WI(e2, `account_management_actions_supported`),
+      GI(e2, `response_types_supported`, `code`),
+      GI(e2, `grant_types_supported`, `authorization_code`),
+      GI(e2, `code_challenge_methods_supported`, `S256`),
+      WI(e2, `prompt_values_supported`)
     ].some((e3) => !e3)) return e2;
-    throw D.error(`Issuer configuration not valid`), Error(RI.OpSupport);
+    throw D.error(`Issuer configuration not valid`), Error(BI.OpSupport);
   };
-  GI = (e2) => {
+  qI = (e2) => {
     try {
-      return XF(e2);
+      return QF(e2);
     } catch (e3) {
       throw D.error(`Could not decode id_token`, e3), e3;
     }
   };
-  KI = (e2, t2, n2, r2) => {
+  JI = (e2, t2, n2, r2) => {
     try {
       if (!e2) throw Error(`No ID token`);
-      var i2 = GI(e2);
+      var i2 = qI(e2);
       if (i2.iss !== t2) throw Error(`Invalid issuer`);
       if (!(typeof i2.aud == `string` ? [
         i2.aud
@@ -27768,22 +27987,22 @@ Date.now: "${Date.now()}`);
       if (r2 !== void 0 && i2.nonce !== r2) throw Error(`Invalid nonce`);
       if (!i2.exp || Date.now() > i2.exp * 1e3) throw Error(`Invalid expiry`);
     } catch (e3) {
-      throw D.error(`Invalid ID token`, e3), Error(RI.InvalidIdToken);
+      throw D.error(`Invalid ID token`, e3), Error(BI.InvalidIdToken);
     }
   };
-  qI = function(e2) {
-    if (!zI(e2)) throw D.error(`Stored user state not found`), Error(RI.MissingOrInvalidStoredState);
-    if ([
-      BI(e2, `homeserverUrl`),
-      BI(e2, `nonce`),
-      VI(e2, `identityServerUrl`)
-    ].some((e3) => !e3)) throw Error(RI.MissingOrInvalidStoredState);
-  };
-  var JI = (e2) => zI(e2) && BI(e2, `token_type`) && e2.token_type.toLowerCase() === `bearer` && BI(e2, `access_token`) && BI(e2, `refresh_token`) && (!(`expires_in` in e2) || typeof e2.expires_in == `number`);
   YI = function(e2) {
-    if (!JI(e2)) throw Error(RI.InvalidBearerTokenResponse);
+    if (!VI(e2)) throw D.error(`Stored user state not found`), Error(BI.MissingOrInvalidStoredState);
+    if ([
+      HI(e2, `homeserverUrl`),
+      HI(e2, `nonce`),
+      UI(e2, `identityServerUrl`)
+    ].some((e3) => !e3)) throw Error(BI.MissingOrInvalidStoredState);
   };
-  function XI(e2, t2) {
+  var XI = (e2) => VI(e2) && HI(e2, `token_type`) && e2.token_type.toLowerCase() === `bearer` && HI(e2, `access_token`) && HI(e2, `refresh_token`) && (!(`expires_in` in e2) || typeof e2.expires_in == `number`);
+  ZI = function(e2) {
+    if (!XI(e2)) throw Error(BI.InvalidBearerTokenResponse);
+  };
+  function QI(e2, t2) {
     var n2 = Object.keys(e2);
     if (Object.getOwnPropertySymbols) {
       var r2 = Object.getOwnPropertySymbols(e2);
@@ -27793,56 +28012,56 @@ Date.now: "${Date.now()}`);
     }
     return n2;
   }
-  function ZI(e2) {
+  function $I(e2) {
     for (var t2 = 1; t2 < arguments.length; t2++) {
       var n2 = arguments[t2] == null ? {} : arguments[t2];
-      t2 % 2 ? XI(Object(n2), true).forEach(function(t3) {
+      t2 % 2 ? QI(Object(n2), true).forEach(function(t3) {
         o(e2, t3, n2[t3]);
-      }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e2, Object.getOwnPropertyDescriptors(n2)) : XI(Object(n2)).forEach(function(t3) {
+      }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e2, Object.getOwnPropertyDescriptors(n2)) : QI(Object(n2)).forEach(function(t3) {
         Object.defineProperty(e2, t3, Object.getOwnPropertyDescriptor(n2, t3));
       });
     }
     return e2;
   }
-  let $I, rL;
-  QI = (e2) => `openid urn:matrix:org.matrix.msc2967.client:api:* urn:matrix:org.matrix.msc2967.client:device:${e2 ?? fj(10)}`;
-  $I = (function() {
+  let tL, aL;
+  eL = (e2) => `openid urn:matrix:org.matrix.msc2967.client:api:* urn:matrix:org.matrix.msc2967.client:device:${e2 ?? fj(10)}`;
+  tL = (function() {
     var e2 = l(function* (e3) {
-      return globalThis.crypto.subtle ? aj(yield GF(e3)) : (D.warn(`A secure context is required to generate code challenge. Using plain text code challenge`), e3);
+      return globalThis.crypto.subtle ? aj(yield qF(e3)) : (D.warn(`A secure context is required to generate code challenge. Using plain text code challenge`), e3);
     });
     return function(t2) {
       return e2.apply(this, arguments);
     };
   })();
-  eL = (e2) => {
+  nL = (e2) => {
     var { redirectUri: t2 } = e2;
     return {
-      scope: QI(),
+      scope: eL(),
       redirectUri: t2,
       state: fj(8),
       nonce: fj(8),
       codeVerifier: fj(64)
     };
   };
-  tL = (function() {
+  rL = (function() {
     var e2 = l(function* (e3, t2, n2) {
       var { scope: r2, redirectUri: i2, state: a2, nonce: o2, codeVerifier: s2 } = n2, c2 = new URL(e3);
-      return c2.searchParams.append(`response_mode`, `query`), c2.searchParams.append(`response_type`, `code`), c2.searchParams.append(`redirect_uri`, i2), c2.searchParams.append(`client_id`, t2), c2.searchParams.append(`state`, a2), c2.searchParams.append(`scope`, r2), c2.searchParams.append(`nonce`, o2), c2.searchParams.append(`code_challenge_method`, `S256`), c2.searchParams.append(`code_challenge`, yield $I(s2)), c2.toString();
+      return c2.searchParams.append(`response_mode`, `query`), c2.searchParams.append(`response_type`, `code`), c2.searchParams.append(`redirect_uri`, i2), c2.searchParams.append(`client_id`, t2), c2.searchParams.append(`state`, a2), c2.searchParams.append(`scope`, r2), c2.searchParams.append(`nonce`, o2), c2.searchParams.append(`code_challenge_method`, `S256`), c2.searchParams.append(`code_challenge`, yield tL(s2)), c2.toString();
     });
     return function(t2, n2, r2) {
       return e2.apply(this, arguments);
     };
   })();
-  nL = (function() {
+  iL = (function() {
     var e2 = l(function* (e3) {
-      var { metadata: t2, redirectUri: n2, clientId: r2, homeserverUrl: i2, identityServerUrl: a2, nonce: o2, prompt: s2, urlState: c2, loginHint: l2 } = e3, u2 = QI(), d2 = new LI(ZI(ZI({}, t2), {}, {
+      var { metadata: t2, redirectUri: n2, clientId: r2, homeserverUrl: i2, identityServerUrl: a2, nonce: o2, prompt: s2, urlState: c2, loginHint: l2 } = e3, u2 = eL(), d2 = new zI($I($I({}, t2), {}, {
         client_id: r2,
         redirect_uri: n2,
         authority: t2.issuer,
         response_mode: `query`,
         response_type: `code`,
         scope: u2,
-        stateStore: new gI({
+        stateStore: new vI({
           prefix: `mx_oidc_`,
           store: window.sessionStorage
         })
@@ -27863,7 +28082,7 @@ Date.now: "${Date.now()}`);
       return e2.apply(this, arguments);
     };
   })();
-  rL = (e2) => ({
+  aL = (e2) => ({
     id_token: e2.id_token,
     scope: e2.scope,
     expires_at: e2.expires_at,
@@ -27871,21 +28090,21 @@ Date.now: "${Date.now()}`);
     access_token: e2.access_token,
     token_type: `Bearer`
   });
-  iL = (function() {
+  oL = (function() {
     var e2 = l(function* (e3, t2) {
       var n2 = new URL(window.location.origin);
-      n2.searchParams.append(`code`, e3), n2.searchParams.append(`state`, t2), eI.setLogger(D);
+      n2.searchParams.append(`code`, e3), n2.searchParams.append(`state`, t2), nI.setLogger(D);
       try {
-        var r2 = new AI(n2.searchParams), i2 = new gI({
+        var r2 = new MI(n2.searchParams), i2 = new vI({
           prefix: `mx_oidc_`,
           store: window.sessionStorage
         }), a2 = yield i2.get(r2.state);
-        if (!a2) throw Error(RI.MissingOrInvalidStoredState);
-        var o2 = new LI(ZI(ZI({}, yield EI.fromStorageString(a2)), {}, {
+        if (!a2) throw Error(BI.MissingOrInvalidStoredState);
+        var o2 = new zI($I($I({}, yield OI.fromStorageString(a2)), {}, {
           stateStore: i2
         })), s2 = yield o2.processSigninResponse(n2.href), c2 = s2.userState;
-        qI(c2), YI(s2), KI(s2.id_token, o2.settings.authority, o2.settings.client_id, c2.nonce);
-        var l2 = rL(s2);
+        YI(c2), ZI(s2), JI(s2.id_token, o2.settings.authority, o2.settings.client_id, c2.nonce);
+        var l2 = aL(s2);
         return {
           oidcClientSettings: {
             clientId: o2.settings.client_id,
@@ -27899,14 +28118,14 @@ Date.now: "${Date.now()}`);
       } catch (e4) {
         D.error(`Oidc login failed`, e4);
         var u2 = e4.message;
-        throw Object.values(RI).includes(u2) ? e4 : Error(RI.CodeExchangeFailed);
+        throw Object.values(BI).includes(u2) ? e4 : Error(BI.CodeExchangeFailed);
       }
     });
     return function(t2, n2) {
       return e2.apply(this, arguments);
     };
   })();
-  function aL(e2, t2) {
+  function sL(e2, t2) {
     var n2 = Object.keys(e2);
     if (Object.getOwnPropertySymbols) {
       var r2 = Object.getOwnPropertySymbols(e2);
@@ -27916,22 +28135,22 @@ Date.now: "${Date.now()}`);
     }
     return n2;
   }
-  function oL(e2) {
+  function cL(e2) {
     for (var t2 = 1; t2 < arguments.length; t2++) {
       var n2 = arguments[t2] == null ? {} : arguments[t2];
-      t2 % 2 ? aL(Object(n2), true).forEach(function(t3) {
+      t2 % 2 ? sL(Object(n2), true).forEach(function(t3) {
         o(e2, t3, n2[t3]);
-      }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e2, Object.getOwnPropertyDescriptors(n2)) : aL(Object(n2)).forEach(function(t3) {
+      }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e2, Object.getOwnPropertyDescriptors(n2)) : sL(Object(n2)).forEach(function(t3) {
         Object.defineProperty(e2, t3, Object.getOwnPropertyDescriptor(n2, t3));
       });
     }
     return e2;
   }
-  let uL, pL;
-  sL = (function() {
+  let fL, hL;
+  lL = (function() {
     var e2 = l(function* (e3) {
       var t2 = new URL(`.well-known/openid-configuration`, e3);
-      return cL(yield (yield fetch(t2, {
+      return uL(yield (yield fetch(t2, {
         method: I.Get,
         signal: zk(5e3)
       })).json());
@@ -27940,15 +28159,15 @@ Date.now: "${Date.now()}`);
       return e2.apply(this, arguments);
     };
   })();
-  cL = (function() {
+  uL = (function() {
     var e2 = l(function* (e3) {
-      var t2 = WI(e3), n2 = new hI(new xI({
+      var t2 = KI(e3), n2 = new _I(new CI({
         authority: t2.issuer,
         metadata: t2,
         redirect_uri: ``,
         client_id: ``
       }));
-      return oL(oL({}, t2), {}, {
+      return cL(cL({}, t2), {}, {
         signingKeys: yield n2.getSigningKeys()
       });
     });
@@ -27956,20 +28175,20 @@ Date.now: "${Date.now()}`);
       return e2.apply(this, arguments);
     };
   })();
-  lL = `urn:ietf:params:oauth:grant-type:device_code`;
-  uL = (e2, t2) => {
+  dL = `urn:ietf:params:oauth:grant-type:device_code`;
+  fL = (e2, t2) => {
     if (!t2) return false;
     var n2 = new URL(t2);
     return !(n2.protocol !== e2.protocol || n2.hostname !== e2.hostname && !n2.hostname.endsWith(`.${e2.hostname}`));
   };
-  dL = (function() {
+  pL = (function() {
     var e2 = l(function* (e3, t2) {
-      if (!e3.registration_endpoint) throw Error(RI.DynamicRegistrationNotSupported);
+      if (!e3.registration_endpoint) throw Error(BI.DynamicRegistrationNotSupported);
       var n2 = [
         `authorization_code`,
         `refresh_token`
       ];
-      if (n2.some((t3) => !e3.grant_types_supported.includes(t3))) throw Error(RI.DynamicRegistrationNotSupported);
+      if (n2.some((t3) => !e3.grant_types_supported.includes(t3))) throw Error(BI.DynamicRegistrationNotSupported);
       var r2 = new URL(t2.clientUri), i2 = {
         client_name: t2.clientName,
         client_uri: t2.clientUri,
@@ -27982,9 +28201,9 @@ Date.now: "${Date.now()}`);
         token_endpoint_auth_method: `none`,
         application_type: t2.applicationType,
         contacts: t2.contacts,
-        logo_uri: uL(r2, t2.logoUri) ? t2.logoUri : void 0,
-        policy_uri: uL(r2, t2.policyUri) ? t2.policyUri : void 0,
-        tos_uri: uL(r2, t2.tosUri) ? t2.tosUri : void 0
+        logo_uri: fL(r2, t2.logoUri) ? t2.logoUri : void 0,
+        policy_uri: fL(r2, t2.policyUri) ? t2.policyUri : void 0,
+        tos_uri: fL(r2, t2.tosUri) ? t2.tosUri : void 0
       }, a2 = {
         Accept: `application/json`,
         "Content-Type": `application/json`
@@ -27995,19 +28214,19 @@ Date.now: "${Date.now()}`);
           headers: a2,
           body: JSON.stringify(i2)
         });
-        if (o2.status >= 400) throw Error(RI.DynamicRegistrationFailed);
+        if (o2.status >= 400) throw Error(BI.DynamicRegistrationFailed);
         var s2 = (yield o2.json()).client_id;
-        if (!s2 || typeof s2 != `string`) throw Error(RI.DynamicRegistrationInvalid);
+        if (!s2 || typeof s2 != `string`) throw Error(BI.DynamicRegistrationInvalid);
         return s2;
       } catch (e4) {
-        throw Object.values(RI).includes(e4.message) ? e4 : (D.error(`Dynamic registration request failed`, e4), Error(RI.DynamicRegistrationFailed));
+        throw Object.values(BI).includes(e4.message) ? e4 : (D.error(`Dynamic registration request failed`, e4), Error(BI.DynamicRegistrationFailed));
       }
     });
     return function(t2, n2) {
       return e2.apply(this, arguments);
     };
   })();
-  fL = class {
+  mL = class {
     constructor(e2, t2, n2, r2, i2) {
       this.idTokenClaims = i2, o(this, `oidcClientReady`, void 0), o(this, `oidcClient`, void 0), o(this, `inflightRefreshRequest`, void 0), this.oidcClientReady = this.initialiseOidcClient(e2, t2, r2, n2);
     }
@@ -28015,15 +28234,15 @@ Date.now: "${Date.now()}`);
       var i2 = this;
       return l(function* () {
         try {
-          var a2 = yield sL(e2), o2 = QI(n2);
-          i2.oidcClient = new LI({
+          var a2 = yield lL(e2), o2 = eL(n2);
+          i2.oidcClient = new zI({
             metadata: a2,
             signingKeys: a2.signingKeys ?? void 0,
             client_id: t2,
             scope: o2,
             redirect_uri: r2,
             authority: a2.issuer,
-            stateStore: new gI({
+            stateStore: new vI({
               prefix: `mx_oidc_`,
               store: window.sessionStorage
             })
@@ -28040,7 +28259,7 @@ Date.now: "${Date.now()}`);
         try {
           return yield t2.inflightRefreshRequest;
         } catch (e3) {
-          throw e3 instanceof uI ? new Ik(e3) : e3;
+          throw e3 instanceof fI ? new Ik(e3) : e3;
         } finally {
           t2.inflightRefreshRequest = void 0;
         }
@@ -28071,12 +28290,12 @@ Date.now: "${Date.now()}`);
       })();
     }
   };
-  pL = [
+  hL = [
     `server`,
     `limit`,
     `since`
   ];
-  function mL(e2, t2) {
+  function gL(e2, t2) {
     var n2 = Object.keys(e2);
     if (Object.getOwnPropertySymbols) {
       var r2 = Object.getOwnPropertySymbols(e2);
@@ -28086,37 +28305,37 @@ Date.now: "${Date.now()}`);
     }
     return n2;
   }
-  function hL(e2) {
+  function _L(e2) {
     for (var t2 = 1; t2 < arguments.length; t2++) {
       var n2 = arguments[t2] == null ? {} : arguments[t2];
-      t2 % 2 ? mL(Object(n2), true).forEach(function(t3) {
+      t2 % 2 ? gL(Object(n2), true).forEach(function(t3) {
         o(e2, t3, n2[t3]);
-      }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e2, Object.getOwnPropertyDescriptors(n2)) : mL(Object(n2)).forEach(function(t3) {
+      }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e2, Object.getOwnPropertyDescriptors(n2)) : gL(Object(n2)).forEach(function(t3) {
         Object.defineProperty(e2, t3, Object.getOwnPropertyDescriptor(n2, t3));
       });
     }
     return e2;
   }
-  let gL, _L, DL, OL;
-  gL = 3e3;
-  _L = 600 * 1e3;
-  vL = new T(`last_seen_user_agent`, `org.matrix.msc3852.last_seen_user_agent`);
-  yL = (function(e2) {
+  let vL, yL, kL, AL;
+  vL = 3e3;
+  yL = 600 * 1e3;
+  bL = new T(`last_seen_user_agent`, `org.matrix.msc3852.last_seen_user_agent`);
+  xL = (function(e2) {
     return e2.Chronological = `chronological`, e2.Detached = `detached`, e2;
   })({});
-  bL = new HT(`m.get_login_token`, `org.matrix.msc3882.get_login_token`);
-  xL = `uk.half-shot.msc2666`;
-  SL = `uk.half-shot.msc2666.mutual_rooms`;
-  CL = `uk.half-shot.msc2666.query_mutual_rooms`;
-  wL = `org.matrix.msc4140`;
-  TL = `uk.tcpip.msc4133`;
-  EL = `uk.tcpip.msc4133.stable`;
-  DL = `$`;
+  SL = new HT(`m.get_login_token`, `org.matrix.msc3882.get_login_token`);
+  CL = `uk.half-shot.msc2666`;
+  wL = `uk.half-shot.msc2666.mutual_rooms`;
+  TL = `uk.half-shot.msc2666.query_mutual_rooms`;
+  EL = `org.matrix.msc4140`;
+  DL = `uk.tcpip.msc4133`;
+  OL = `uk.tcpip.msc4133.stable`;
+  kL = `$`;
   X = (function(e2) {
     return e2.Sync = `sync`, e2.Event = `event`, e2.ToDeviceEvent = `toDeviceEvent`, e2.ReceivedToDeviceMessage = `receivedToDeviceMessage`, e2.AccountData = `accountData`, e2.Room = `Room`, e2.DeleteRoom = `deleteRoom`, e2.SyncUnexpectedError = `sync.unexpectedError`, e2.ClientWellKnown = `WellKnown.client`, e2.ReceivedVoipEvent = `received_voip_event`, e2.TurnServers = `turnServers`, e2.TurnServersError = `turnServers.error`, e2;
   })({});
-  OL = new T(`action`, `org.matrix.msc3824.action`);
-  kL = class extends O {
+  AL = new T(`action`, `org.matrix.msc3824.action`);
+  jL = class extends O {
     constructor(e2) {
       var t2;
       super(), t2 = this, o(this, `logger`, void 0), o(this, `reEmitter`, new hO(this)), o(this, `olmVersion`, null), o(this, `usingExternalCrypto`, false), o(this, `_store`, void 0), o(this, `deviceId`, void 0), o(this, `credentials`, void 0), o(this, `legacyPickleKey`, void 0), o(this, `scheduler`, void 0), o(this, `clientRunning`, false), o(this, `timelineSupport`, false), o(this, `urlPreviewCache`, {}), o(this, `identityServer`, void 0), o(this, `http`, void 0), o(this, `cryptoBackend`, void 0), o(this, `cryptoCallbacks`, void 0), o(this, `callEventHandler`, void 0), o(this, `groupCallEventHandler`, void 0), o(this, `supportsCallTransfer`, false), o(this, `forceTURN`, false), o(this, `iceCandidatePoolSize`, 0), o(this, `idBaseUrl`, void 0), o(this, `baseUrl`, void 0), o(this, `isVoipWithNoMediaAllowed`, void 0), o(this, `useLivekitForGroupCalls`, void 0), o(this, `canSupportVoip`, false), o(this, `peekSync`, null), o(this, `isGuestAccount`, false), o(this, `ongoingScrollbacks`, {}), o(this, `notifTimelineSet`, null), o(this, `legacyCryptoStore`, void 0), o(this, `verificationMethods`, void 0), o(this, `fallbackICEServerAllowed`, false), o(this, `syncApi`, void 0), o(this, `roomNameGenerator`, void 0), o(this, `pushRules`, void 0), o(this, `syncLeftRoomsPromise`, void 0), o(this, `syncedLeftRooms`, false), o(this, `clientOpts`, void 0), o(this, `clientWellKnownIntervalID`, void 0), o(this, `canResetTimelineCallback`, void 0), o(this, `canSupport`, /* @__PURE__ */ new Map()), o(this, `pushProcessor`, new VM(this)), o(this, `serverVersionsPromise`, void 0), o(this, `clientWellKnown`, void 0), o(this, `clientWellKnownPromise`, void 0), o(this, `turnServers`, []), o(this, `turnServersExpiry`, 0), o(this, `checkTurnServersIntervalID`, void 0), o(this, `txnCtr`, 0), o(this, `mediaHandler`, new _N(this)), o(this, `sessionId`, void 0), o(this, `eventsBeingEncrypted`, /* @__PURE__ */ new Set()), o(this, `useE2eForGroupCall`, true), o(this, `toDeviceMessageQueue`, void 0), o(this, `livekitServiceURL`, void 0), o(this, `_secretStorage`, void 0), o(this, `ignoredInvites`, void 0), o(this, `matrixRTC`, void 0), o(this, `serverCapabilitiesService`, void 0), o(this, `startCallEventHandler`, () => {
@@ -28156,9 +28375,9 @@ Date.now: "${Date.now()}`);
         return function(t3) {
           return e3.apply(this, arguments);
         };
-      })()), SM() && (this.callEventHandler = new Tj(this), this.groupCallEventHandler = new Dj(this), this.canSupportVoip = true, this.on(X.Sync, this.startCallEventHandler)), this.matrixRTC = new UF(this.logger, this), this.serverCapabilitiesService = new gA(this.logger, this.http), this.on(X.Sync, this.fixupRoomNotifications), this.timelineSupport = !!e2.timelineSupport, this.legacyCryptoStore = e2.cryptoStore, this.verificationMethods = e2.verificationMethods, this.cryptoCallbacks = e2.cryptoCallbacks || {}, this.forceTURN = e2.forceTURN || false, this.iceCandidatePoolSize = e2.iceCandidatePoolSize === void 0 ? 0 : e2.iceCandidatePoolSize, this.supportsCallTransfer = e2.supportsCallTransfer || false, this.fallbackICEServerAllowed = e2.fallbackICEServerAllowed || false, this.isVoipWithNoMediaAllowed = e2.isVoipWithNoMediaAllowed || false, e2.useE2eForGroupCall !== void 0 && (this.useE2eForGroupCall = e2.useE2eForGroupCall), this.livekitServiceURL = e2.livekitServiceURL, this.roomNameGenerator = e2.roomNameGenerator, this.toDeviceMessageQueue = new vP(this, this.logger), this.on(Z.Decrypted, (e3) => {
-        jL(this, e3);
-      }), this.ignoredInvites = new TP(this), this._secretStorage = new iF(this, e2.cryptoCallbacks ?? {}), this.setMaxListeners(0);
+      })()), SM() && (this.callEventHandler = new Tj(this), this.groupCallEventHandler = new Dj(this), this.canSupportVoip = true, this.on(X.Sync, this.startCallEventHandler)), this.matrixRTC = new GF(this.logger, this), this.serverCapabilitiesService = new gA(this.logger, this.http), this.on(X.Sync, this.fixupRoomNotifications), this.timelineSupport = !!e2.timelineSupport, this.legacyCryptoStore = e2.cryptoStore, this.verificationMethods = e2.verificationMethods, this.cryptoCallbacks = e2.cryptoCallbacks || {}, this.forceTURN = e2.forceTURN || false, this.iceCandidatePoolSize = e2.iceCandidatePoolSize === void 0 ? 0 : e2.iceCandidatePoolSize, this.supportsCallTransfer = e2.supportsCallTransfer || false, this.fallbackICEServerAllowed = e2.fallbackICEServerAllowed || false, this.isVoipWithNoMediaAllowed = e2.isVoipWithNoMediaAllowed || false, e2.useE2eForGroupCall !== void 0 && (this.useE2eForGroupCall = e2.useE2eForGroupCall), this.livekitServiceURL = e2.livekitServiceURL, this.roomNameGenerator = e2.roomNameGenerator, this.toDeviceMessageQueue = new bP(this, this.logger), this.on(Z.Decrypted, (e3) => {
+        NL(this, e3);
+      }), this.ignoredInvites = new DP(this), this._secretStorage = new oF(this, e2.cryptoCallbacks ?? {}), this.setMaxListeners(0);
     }
     set store(e2) {
       this._store = e2, this._store.setUserCreator((e3) => aO.createUser(e3, this));
@@ -28174,15 +28393,15 @@ Date.now: "${Date.now()}`);
           var n2 = t2.getUserId();
           n2 && t2.store.storeUser(new aO(n2)), t2.canSupportVoip && (t2.checkTurnServersIntervalID = setInterval(() => {
             t2.checkTurnServers();
-          }, _L), t2.checkTurnServers()), t2.syncApi && (t2.logger.error(`Still have sync object whilst not running: stopping old one`), t2.syncApi.stop());
+          }, yL), t2.checkTurnServers()), t2.syncApi && (t2.logger.error(`Still have sync object whilst not running: stopping old one`), t2.syncApi.stop());
           try {
             yield t2.getVersions();
             var { threads: r2, list: i2, fwdPagination: a2 } = yield t2.doesServerSupportThread();
-            zL.setServerSideSupport(r2), zL.setServerSideListSupport(i2), zL.setServerSideFwdPaginationSupport(a2);
+            VL.setServerSideSupport(r2), VL.setServerSideListSupport(i2), VL.setServerSideFwdPaginationSupport(a2);
           } catch (e3) {
             t2.logger.error(`Can't fetch server versions, continuing to initialise sync, this will be retried later`, e3);
           }
-          t2.clientOpts = e2 ?? {}, t2.clientOpts.fullLazyLoading && (t2.clientOpts.lazyLoadMembers === void 0 && (t2.clientOpts.lazyLoadMembers = true), t2.clientOpts.initialSyncLimit === void 0 && (t2.clientOpts.initialSyncLimit = 1)), !t2.clientOpts.slidingSync && t2.clientOpts.autoSlidingSync !== false && (yield t2.serverSupportsSimplifiedSlidingSync()) && (t2.logger.info(`Auto-enabling simplified sliding sync (server advertises MSC4186/MSC3575)`), t2.clientOpts.slidingSync = AN.create(t2, t2.clientOpts.slidingSyncOpts ?? {})), t2.clientOpts.slidingSync ? t2.syncApi = new sP(t2.clientOpts.slidingSync, t2, t2.clientOpts, t2.buildSyncApiOptions()) : t2.syncApi = new BA(t2, t2.clientOpts, t2.buildSyncApiOptions()), t2.syncApi.sync().catch((e3) => t2.logger.info(`Sync startup aborted with an error:`, e3)), t2.clientOpts.clientWellKnownPollPeriod !== void 0 && (t2.clientWellKnownIntervalID = setInterval(() => {
+          t2.clientOpts = e2 ?? {}, t2.clientOpts.fullLazyLoading && (t2.clientOpts.lazyLoadMembers === void 0 && (t2.clientOpts.lazyLoadMembers = true), t2.clientOpts.initialSyncLimit === void 0 && (t2.clientOpts.initialSyncLimit = 1)), !t2.clientOpts.slidingSync && t2.clientOpts.autoSlidingSync !== false && (yield t2.serverSupportsSimplifiedSlidingSync()) && (t2.logger.info(`Auto-enabling simplified sliding sync (server advertises MSC4186/MSC3575)`), t2.clientOpts.slidingSync = AN.create(t2, t2.clientOpts.slidingSyncOpts ?? {})), t2.clientOpts.slidingSync ? t2.syncApi = new lP(t2.clientOpts.slidingSync, t2, t2.clientOpts, t2.buildSyncApiOptions()) : t2.syncApi = new BA(t2, t2.clientOpts, t2.buildSyncApiOptions()), t2.syncApi.sync().catch((e3) => t2.logger.info(`Sync startup aborted with an error:`, e3)), t2.clientOpts.clientWellKnownPollPeriod !== void 0 && (t2.clientWellKnownIntervalID = setInterval(() => {
             t2.fetchClientWellKnown();
           }, 1e3 * t2.clientOpts.clientWellKnownPollPeriod), t2.fetchClientWellKnown()), t2.toDeviceMessageQueue.start(), t2.serverCapabilitiesService.start();
         }
@@ -28226,8 +28445,8 @@ Date.now: "${Date.now()}`);
             });
           };
           for (var i2 of [
-            `${(a2 = t2.cryptoDatabasePrefix) ?? EP}::matrix-sdk-crypto`,
-            `${(o2 = t2.cryptoDatabasePrefix) ?? EP}::matrix-sdk-crypto-meta`
+            `${(a2 = t2.cryptoDatabasePrefix) ?? OP}::matrix-sdk-crypto`,
+            `${(o2 = t2.cryptoDatabasePrefix) ?? OP}::matrix-sdk-crypto-meta`
           ]) {
             var a2, o2;
             yield* r3(i2);
@@ -28307,6 +28526,14 @@ Date.now: "${Date.now()}`);
       var t2 = this.syncApi;
       return t2 != null && t2.hasLiveSynced ? t2.hasLiveSynced(e2) : true;
     }
+    isRoomShelled(e2) {
+      var t2 = this.syncApi;
+      return t2 != null && t2.isRoomShelled ? t2.isRoomShelled(e2) : false;
+    }
+    getSlidingSyncProgress() {
+      var e2 = this.syncApi;
+      return e2 != null && e2.getSlidingSyncProgress ? e2.getSlidingSyncProgress() : null;
+    }
     getSyncStateData() {
       return this.syncApi ? this.syncApi.getSyncStateData() : null;
     }
@@ -28357,7 +28584,7 @@ Date.now: "${Date.now()}`);
         var i2 = t2.getDeviceId();
         if (i2 === null) throw Error(`Cannot enable encryption on MatrixClient with unknown deviceId: ensure deviceId is passed in createClient().`);
         t2.logger.debug(`Downloading Rust crypto library`);
-        var o2 = yield (yield a(() => import("./rust-crypto-BOC-Z_00.js").then(async (m2) => {
+        var o2 = yield (yield a(() => import("./rust-crypto-BwKKB3Bc.js").then(async (m2) => {
           await m2.__tla;
           return m2;
         }), __vite__mapDeps([0,1,2,3]))).initRustCrypto({
@@ -28367,35 +28594,35 @@ Date.now: "${Date.now()}`);
           deviceId: i2,
           secretStorage: t2.secretStorage,
           cryptoCallbacks: t2.cryptoCallbacks,
-          storePrefix: n2.useIndexedDB === false ? null : n2.cryptoDatabasePrefix ?? EP,
+          storePrefix: n2.useIndexedDB === false ? null : n2.cryptoDatabasePrefix ?? OP,
           storeKey: n2.storageKey,
           storePassphrase: n2.storagePassword,
           legacyCryptoStore: t2.legacyCryptoStore,
           legacyPickleKey: t2.legacyPickleKey ?? `DEFAULT_KEY`,
           legacyMigrationProgressListener: (e3, n3) => {
-            t2.emit(zP.LegacyCryptoStoreMigrationProgress, e3, n3);
+            t2.emit(VP.LegacyCryptoStoreMigrationProgress, e3, n3);
           }
         });
         o2.setSupportedVerificationMethods(t2.verificationMethods), t2.cryptoBackend = o2, t2.on(OD.Membership, o2.onRoomMembership.bind(o2)), t2.on(X.Event, (e3) => {
           o2.onLiveEventFromSync(e3);
         }), t2.reEmitter.reEmit(o2, [
-          zP.VerificationRequestReceived,
-          zP.UserTrustStatusChanged,
-          zP.KeyBackupStatus,
-          zP.KeyBackupSessionsRemaining,
-          zP.KeyBackupFailed,
-          zP.KeyBackupDecryptionKeyCached,
-          zP.KeysChanged,
-          zP.DevicesUpdated,
-          zP.WillUpdateDevices,
-          zP.DehydratedDeviceCreated,
-          zP.DehydratedDeviceUploaded,
-          zP.RehydrationStarted,
-          zP.RehydrationProgress,
-          zP.RehydrationCompleted,
-          zP.RehydrationError,
-          zP.DehydrationKeyCached,
-          zP.DehydratedDeviceRotationError
+          VP.VerificationRequestReceived,
+          VP.UserTrustStatusChanged,
+          VP.KeyBackupStatus,
+          VP.KeyBackupSessionsRemaining,
+          VP.KeyBackupFailed,
+          VP.KeyBackupDecryptionKeyCached,
+          VP.KeysChanged,
+          VP.DevicesUpdated,
+          VP.WillUpdateDevices,
+          VP.DehydratedDeviceCreated,
+          VP.DehydratedDeviceUploaded,
+          VP.RehydrationStarted,
+          VP.RehydrationProgress,
+          VP.RehydrationCompleted,
+          VP.RehydrationError,
+          VP.DehydrationKeyCached,
+          VP.DehydratedDeviceRotationError
         ]);
       })();
     }
@@ -28487,18 +28714,18 @@ Date.now: "${Date.now()}`);
       return this.store.getAccountData(e2);
     }
     getAccountDataFromServer(e2) {
-      var t2 = this;
+      var t2 = arguments, n2 = this;
       return l(function* () {
-        if (t2.isInitialSyncComplete()) {
-          var n2 = t2.store.getAccountData(e2);
-          return n2 ? n2.getContent() : null;
+        if (!(t2.length > 1 && t2[1] !== void 0 && t2[1]) && n2.isInitialSyncComplete()) {
+          var r2 = n2.store.getAccountData(e2);
+          return r2 ? r2.getContent() : null;
         }
-        var r2 = E(`/user/$userId/account_data/$type`, {
-          $userId: t2.credentials.userId,
+        var i2 = E(`/user/$userId/account_data/$type`, {
+          $userId: n2.credentials.userId,
           $type: e2
         });
         try {
-          return yield t2.http.authedRequest(I.Get, r2);
+          return yield n2.http.authedRequest(I.Get, i2);
         } catch (e3) {
           if (e3.data?.errcode === `M_NOT_FOUND`) return null;
           throw e3;
@@ -28654,12 +28881,12 @@ Date.now: "${Date.now()}`);
     unstable_setLiveBeacon(e2, t2) {
       var n2 = this;
       return l(function* () {
-        return n2.sendStateEvent(e2, fP.name, t2, n2.getUserId());
+        return n2.sendStateEvent(e2, mP.name, t2, n2.getUserId());
       })();
     }
     sendEvent(e2, t2, n2, r2, i2) {
       var a2, o2, s2, c2;
-      return !(t2 != null && t2.startsWith(DL)) && t2 !== null ? (c2 = r2, s2 = n2, o2 = t2, a2 = null) : (c2 = i2, s2 = r2, o2 = n2, a2 = t2), this.addThreadRelationIfNeeded(s2, a2, e2), this.sendCompleteEvent(e2, a2, {
+      return !(t2 != null && t2.startsWith(kL)) && t2 !== null ? (c2 = r2, s2 = n2, o2 = t2, a2 = null) : (c2 = i2, s2 = r2, o2 = n2, a2 = t2), this.addThreadRelationIfNeeded(s2, a2, e2), this.sendCompleteEvent(e2, a2, {
         type: o2,
         content: s2
       }, c2);
@@ -28668,21 +28895,21 @@ Date.now: "${Date.now()}`);
       var r2;
       if (t2 && !((r2 = e2[`m.relates_to`]) != null && r2.rel_type)) {
         var i2, a2 = !!((i2 = e2[`m.relates_to`]) != null && i2[`m.in_reply_to`]);
-        e2[`m.relates_to`] = hL(hL({}, e2[`m.relates_to`]), {}, {
-          rel_type: UL.name,
+        e2[`m.relates_to`] = _L(_L({}, e2[`m.relates_to`]), {}, {
+          rel_type: GL.name,
           event_id: t2,
           is_falling_back: !a2
         });
         var o2 = this.getRoom(n2)?.getThread(t2);
         o2 && !a2 && (e2[`m.relates_to`][`m.in_reply_to`] = {
-          event_id: o2.lastReply((e3) => WL(e3) && !e3.status)?.getId() ?? t2
+          event_id: o2.lastReply((e3) => KL(e3) && !e3.status)?.getId() ?? t2
         });
       }
     }
     sendCompleteEvent(e2, t2, n2, r2, i2) {
       var a2, o2;
       typeof r2 == `string` ? o2 = r2 : (a2 = r2, o2 = i2), o2 ||= this.makeTxnId();
-      var s2 = new ZL(Object.assign(n2, {
+      var s2 = new $L(Object.assign(n2, {
         event_id: `~` + e2 + `:` + o2,
         user_id: this.credentials.userId,
         sender: this.credentials.userId,
@@ -28766,15 +28993,15 @@ Date.now: "${Date.now()}`);
       if (e2.isState()) {
         var a2 = `/rooms/$roomId/state/$eventType`;
         e2.getStateKey() && e2.getStateKey().length > 0 && (a2 = `/rooms/$roomId/state/$eventType/$stateKey`), i2 = E(a2, r2);
-      } else i2 = e2.isRedaction() && e2.event.redacts ? E(`/rooms/$roomId/redact/$redactsEventId/$txnId`, hL({
+      } else i2 = e2.isRedaction() && e2.event.redacts ? E(`/rooms/$roomId/redact/$redactsEventId/$txnId`, _L({
         $redactsEventId: e2.event.redacts
       }, r2)) : E(`/rooms/$roomId/send/$eventType/$txnId`, r2);
       var o2 = e2.getWireContent();
-      return t2 ? this.http.authedRequest(I.Put, i2, AL(t2), o2) : this.http.authedRequest(I.Put, i2, void 0, o2).then((t3) => (this.logger.debug(`Event sent to ${e2.getRoomId()} with event id ${t3.event_id}`), t3));
+      return t2 ? this.http.authedRequest(I.Put, i2, ML(t2), o2) : this.http.authedRequest(I.Put, i2, void 0, o2).then((t3) => (this.logger.debug(`Event sent to ${e2.getRoomId()} with event id ${t3.event_id}`), t3));
     }
     redactEvent(e2, t2, n2, r2, i2) {
       var a2;
-      (a2 = n2) != null && a2.startsWith(DL) || (i2 = r2, r2 = n2, n2 = t2, t2 = null);
+      (a2 = n2) != null && a2.startsWith(kL) || (i2 = r2, r2 = n2, n2 = t2, t2 = null);
       var o2 = {
         reason: i2?.reason
       };
@@ -28796,25 +29023,25 @@ Date.now: "${Date.now()}`);
     }
     sendTextMessage(e2, t2, n2, r2) {
       var i2;
-      !((i2 = t2) != null && i2.startsWith(DL)) && t2 !== null && (r2 = n2, n2 = t2, t2 = null);
+      !((i2 = t2) != null && i2.startsWith(kL)) && t2 !== null && (r2 = n2, n2 = t2, t2 = null);
       var a2 = LO(n2);
       return this.sendMessage(e2, t2, a2, r2);
     }
     sendNotice(e2, t2, n2, r2) {
       var i2;
-      !((i2 = t2) != null && i2.startsWith(DL)) && t2 !== null && (r2 = n2, n2 = t2, t2 = null);
+      !((i2 = t2) != null && i2.startsWith(kL)) && t2 !== null && (r2 = n2, n2 = t2, t2 = null);
       var a2 = RO(n2);
       return this.sendMessage(e2, t2, a2, r2);
     }
     sendEmoteMessage(e2, t2, n2, r2) {
       var i2;
-      !((i2 = t2) != null && i2.startsWith(DL)) && t2 !== null && (r2 = n2, n2 = t2, t2 = null);
+      !((i2 = t2) != null && i2.startsWith(kL)) && t2 !== null && (r2 = n2, n2 = t2, t2 = null);
       var a2 = zO(n2);
       return this.sendMessage(e2, t2, a2, r2);
     }
     sendImageMessage(e2, t2, n2, r2) {
       var i2, a2 = arguments.length > 4 && arguments[4] !== void 0 ? arguments[4] : `Image`;
-      !((i2 = t2) != null && i2.startsWith(DL)) && t2 !== null && (a2 = r2 || `Image`, r2 = n2, n2 = t2, t2 = null);
+      !((i2 = t2) != null && i2.startsWith(kL)) && t2 !== null && (a2 = r2 || `Image`, r2 = n2, n2 = t2, t2 = null);
       var o2 = {
         msgtype: uD.Image,
         url: n2,
@@ -28825,7 +29052,7 @@ Date.now: "${Date.now()}`);
     }
     sendStickerMessage(e2, t2, n2, r2) {
       var i2, a2 = arguments.length > 4 && arguments[4] !== void 0 ? arguments[4] : `Sticker`;
-      !((i2 = t2) != null && i2.startsWith(DL)) && t2 !== null && (a2 = r2 || `Sticker`, r2 = n2, n2 = t2, t2 = null);
+      !((i2 = t2) != null && i2.startsWith(kL)) && t2 !== null && (a2 = r2 || `Sticker`, r2 = n2, n2 = t2, t2 = null);
       var o2 = {
         url: n2,
         info: r2,
@@ -28835,26 +29062,26 @@ Date.now: "${Date.now()}`);
     }
     sendHtmlMessage(e2, t2, n2, r2) {
       var i2;
-      !((i2 = t2) != null && i2.startsWith(DL)) && t2 !== null && (r2 = n2, n2 = t2, t2 = null);
+      !((i2 = t2) != null && i2.startsWith(kL)) && t2 !== null && (r2 = n2, n2 = t2, t2 = null);
       var a2 = PO(n2, r2);
       return this.sendMessage(e2, t2, a2);
     }
     sendHtmlNotice(e2, t2, n2, r2) {
       var i2;
-      !((i2 = t2) != null && i2.startsWith(DL)) && t2 !== null && (r2 = n2, n2 = t2, t2 = null);
+      !((i2 = t2) != null && i2.startsWith(kL)) && t2 !== null && (r2 = n2, n2 = t2, t2 = null);
       var a2 = FO(n2, r2);
       return this.sendMessage(e2, t2, a2);
     }
     sendHtmlEmote(e2, t2, n2, r2) {
       var i2;
-      !((i2 = t2) != null && i2.startsWith(DL)) && t2 !== null && (r2 = n2, n2 = t2, t2 = null);
+      !((i2 = t2) != null && i2.startsWith(kL)) && t2 !== null && (r2 = n2, n2 = t2, t2 = null);
       var a2 = IO(n2, r2);
       return this.sendMessage(e2, t2, a2);
     }
     _unstable_sendDelayedEvent(e2, t2, n2, r2, i2, a2) {
       var o2 = this;
       return l(function* () {
-        if (!(yield o2.doesServerSupportUnstableFeature(`org.matrix.msc4140`))) throw new _F(`Server does not support the delayed events API`, `sendDelayedEvent`);
+        if (!(yield o2.doesServerSupportUnstableFeature(`org.matrix.msc4140`))) throw new yF(`Server does not support the delayed events API`, `sendDelayedEvent`);
         return o2.addThreadRelationIfNeeded(i2, n2, e2), o2.sendCompleteEvent(e2, n2, {
           type: r2,
           content: i2
@@ -28865,24 +29092,24 @@ Date.now: "${Date.now()}`);
       var i2 = arguments, a2 = this;
       return l(function* () {
         var o2 = i2.length > 4 && i2[4] !== void 0 ? i2[4] : ``, s2 = i2.length > 5 && i2[5] !== void 0 ? i2[5] : {};
-        if (!(yield a2.doesServerSupportUnstableFeature(`org.matrix.msc4140`))) throw new _F(`Server does not support the delayed events API`, `sendDelayedStateEvent`);
+        if (!(yield a2.doesServerSupportUnstableFeature(`org.matrix.msc4140`))) throw new yF(`Server does not support the delayed events API`, `sendDelayedStateEvent`);
         var c2 = {
           $roomId: e2,
           $eventType: n2,
           $stateKey: o2
         }, l2 = E(`/rooms/$roomId/state/$eventType`, c2);
-        return o2 !== void 0 && (l2 = E(l2 + `/$stateKey`, c2)), a2.http.authedRequest(I.Put, l2, AL(t2), r2, s2);
+        return o2 !== void 0 && (l2 = E(l2 + `/$stateKey`, c2)), a2.http.authedRequest(I.Put, l2, ML(t2), r2, s2);
       })();
     }
     _unstable_getDelayedEvents(e2) {
       var t2 = this;
       return l(function* () {
-        if (!(yield t2.doesServerSupportUnstableFeature(`org.matrix.msc4140`))) throw new _F(`Server does not support the delayed events API`, `getDelayedEvents`);
+        if (!(yield t2.doesServerSupportUnstableFeature(`org.matrix.msc4140`))) throw new yF(`Server does not support the delayed events API`, `getDelayedEvents`);
         var n2 = e2 ? {
           from: e2
         } : void 0;
         return yield t2.http.authedRequest(I.Get, `/delayed_events`, n2, void 0, {
-          prefix: `${eA.Unstable}/${wL}`
+          prefix: `${eA.Unstable}/${EL}`
         });
       })();
     }
@@ -28890,14 +29117,14 @@ Date.now: "${Date.now()}`);
       var n2 = arguments, r2 = this;
       return l(function* () {
         var i2 = n2.length > 2 && n2[2] !== void 0 ? n2[2] : {};
-        if (!(yield r2.doesServerSupportUnstableFeature(`org.matrix.msc4140`))) throw new _F(`Server does not support the delayed events API`, `updateDelayedEvent`);
+        if (!(yield r2.doesServerSupportUnstableFeature(`org.matrix.msc4140`))) throw new yF(`Server does not support the delayed events API`, `updateDelayedEvent`);
         var a2 = E(`/delayed_events/$delayId`, {
           $delayId: e2
         }), o2 = {
           action: t2
         };
-        return yield r2.http.authedRequest(I.Post, a2, void 0, o2, hL(hL({}, i2), {}, {
-          prefix: `${eA.Unstable}/${wL}`
+        return yield r2.http.authedRequest(I.Post, a2, void 0, o2, _L(_L({}, i2), {}, {
+          prefix: `${eA.Unstable}/${EL}`
         }));
       })();
     }
@@ -28907,13 +29134,13 @@ Date.now: "${Date.now()}`);
         var a2 = r2.length > 3 && r2[3] !== void 0 ? r2[3] : false;
         if (i2.isGuest()) return Promise.resolve({});
         var o2 = i2.getRoom(e2.getRoomId());
-        if (o2 && i2.credentials.userId && (a2 || ML(e2) === `main`) && typeof o2.wouldRegressReceipt == `function` && o2.wouldRegressReceipt(i2.credentials.userId, e2, t2)) return i2.logger.debug(`sendReceipt: skipping ${t2} for ${e2.getId()} in ${e2.getRoomId()} \u2014 would not advance the read position`), Promise.resolve({});
+        if (o2 && i2.credentials.userId && (a2 || PL(e2) === `main`) && typeof o2.wouldRegressReceipt == `function` && o2.wouldRegressReceipt(i2.credentials.userId, e2, t2)) return i2.logger.debug(`sendReceipt: skipping ${t2} for ${e2.getId()} in ${e2.getRoomId()} \u2014 would not advance the read position`), Promise.resolve({});
         var s2 = E(`/rooms/$roomId/receipt/$receiptType/$eventId`, {
           $roomId: e2.getRoomId(),
           $receiptType: t2,
           $eventId: e2.getId()
-        }), c2 = !a2 && i2.supportsThreads() ? hL(hL({}, n2), {}, {
-          thread_id: ML(e2)
+        }), c2 = !a2 && i2.supportsThreads() ? _L(_L({}, n2), {}, {
+          thread_id: PL(e2)
         }) : n2, l2 = i2.http.authedRequest(I.Post, s2, void 0, c2 || {}), u2 = i2.getRoom(e2.getRoomId());
         return u2 && i2.credentials.userId && u2.addLocalEchoReceipt(i2.credentials.userId, e2, t2, a2), l2;
       })();
@@ -29071,7 +29298,7 @@ Date.now: "${Date.now()}`);
       if (!(!t2 || !n2) && t2.getMyMembership() !== j.Leave) {
         try {
           t2.currentState.setStateEvents([
-            new ZL({
+            new $L({
               type: k.RoomMember,
               state_key: n2,
               content: {
@@ -29112,7 +29339,7 @@ Date.now: "${Date.now()}`);
         var r2 = t2.length > 1 && t2[1] !== void 0 ? t2[1] : true, i2 = E(`/rooms/$room_id/forget`, {
           $room_id: e2
         }), a2 = yield n2.http.authedRequest(I.Post, i2);
-        return r2 && (n2.store.removeRoom(e2), n2.emit(X.DeleteRoom, e2)), a2;
+        return n2.applyLocalLeave(e2), r2 && (n2.store.removeRoom(e2), n2.emit(X.DeleteRoom, e2)), a2;
       })();
     }
     unban(e2, t2) {
@@ -29218,7 +29445,7 @@ Date.now: "${Date.now()}`);
       if (r2.promise) return r2.promise;
       if (r2.errorTs) {
         var i2 = Date.now() - r2.errorTs;
-        n2 = Math.max(gL - i2, 0);
+        n2 = Math.max(vL - i2, 0);
       }
       if (e2.oldState.paginationToken === null) return Promise.resolve(e2);
       var a2 = this.store.scrollback(e2, t2).length;
@@ -29265,7 +29492,7 @@ Date.now: "${Date.now()}`);
         if (!o2.event) throw Error(`'event' not in '/context' result - homeserver too old?`);
         if (e2.getTimelineForEvent(t2)) return e2.getTimelineForEvent(t2);
         var s2 = n2.getEventMapper(), c2 = s2(o2.event);
-        if (WL(c2)) {
+        if (KL(c2)) {
           n2.logger.warn(`Tried loading a regular timeline at the position of a thread event`);
           return;
         }
@@ -29296,7 +29523,7 @@ Date.now: "${Date.now()}`);
         var o2 = yield n2.http.authedRequest(I.Get, i2, a2), s2 = n2.getEventMapper(), c2 = s2(o2.event);
         if (e2.canContain(c2)) {
           var l2 = n2.canSupport.get(DA.RelationsRecursion) !== z.Unsupported;
-          if (zL.hasServerSideSupport) if (zL.hasServerSideFwdPaginationSupport) {
+          if (VL.hasServerSideSupport) if (VL.hasServerSideFwdPaginationSupport) {
             if (!e2.thread) throw Error(`could not get thread timeline: not a thread timeline`);
             var u2 = e2.thread, d2 = yield n2.fetchRelations(e2.room.roomId, u2.id, null, null, {
               dir: M.Backward,
@@ -29307,9 +29534,9 @@ Date.now: "${Date.now()}`);
               from: o2.end,
               recurse: l2 || void 0
             }), p2 = [
-              ...f2.chunk.reverse().filter(WF(u2.id)).map(s2),
+              ...f2.chunk.reverse().filter(KF(u2.id)).map(s2),
               c2,
-              ...d2.chunk.filter(WF(u2.id)).map(s2)
+              ...d2.chunk.filter(KF(u2.id)).map(s2)
             ];
             for (var m2 of p2) yield e2.thread?.processEvent(m2);
             var h2 = e2.getTimelineForEvent(c2.getId());
@@ -29321,12 +29548,12 @@ Date.now: "${Date.now()}`);
             }
             return h2.setPaginationToken(d2.next_batch ?? null, M.Backward), h2.setPaginationToken(f2.next_batch ?? null, M.Forward), n2.processAggregatedTimelineEvents(e2.room, p2), e2.getTimelineForEvent(t2) ?? h2;
           } else {
-            for (var _2 = e2.thread, v2 = yield n2.fetchRelations(e2.room.roomId, _2.id, UL.name, null, {
+            for (var _2 = e2.thread, v2 = yield n2.fetchRelations(e2.room.roomId, _2.id, GL.name, null, {
               dir: M.Backward,
               from: o2.start,
               recurse: l2 || void 0
             }), y2 = [], b2 = o2.end; b2; ) {
-              var x2 = yield n2.fetchRelations(e2.room.roomId, _2.id, UL.name, null, {
+              var x2 = yield n2.fetchRelations(e2.room.roomId, _2.id, GL.name, null, {
                 dir: M.Forward,
                 from: b2,
                 recurse: l2 || void 0
@@ -29358,9 +29585,9 @@ Date.now: "${Date.now()}`);
         if (!e2.room) throw Error(`getLatestTimeline only supports room timelines`);
         var n2;
         if (e2.threadListType !== null) n2 = (yield t2.createThreadListMessagesRequest(e2.room.roomId, null, 1, M.Backward, e2.threadListType, e2.getFilter())).chunk?.[0];
-        else if (e2.thread && zL.hasServerSideSupport) {
+        else if (e2.thread && VL.hasServerSideSupport) {
           var r2 = t2.canSupport.get(DA.RelationsRecursion) !== z.Unsupported;
-          n2 = (yield t2.fetchRelations(e2.room.roomId, e2.thread.id, UL.name, null, {
+          n2 = (yield t2.fetchRelations(e2.room.roomId, e2.thread.id, GL.name, null, {
             dir: M.Backward,
             limit: 1,
             recurse: r2 || void 0
@@ -29389,20 +29616,20 @@ Date.now: "${Date.now()}`);
       return (n2 = this.clientOpts) != null && n2.lazyLoadMembers && (c2 = Object.assign({}, SO.LAZY_LOADING_MESSAGES_FILTER)), a2 && (c2 ||= {}, Object.assign(c2, a2.getRoomTimelineFilterComponent()?.toJSON())), c2 && (s2.filter = JSON.stringify(c2)), this.http.authedRequest(I.Get, o2, s2);
     }
     createThreadListMessagesRequest(e2, t2) {
-      var n2, r2 = arguments.length > 2 && arguments[2] !== void 0 ? arguments[2] : 30, i2 = arguments.length > 3 && arguments[3] !== void 0 ? arguments[3] : M.Backward, a2 = arguments.length > 4 && arguments[4] !== void 0 ? arguments[4] : GL.All, o2 = arguments.length > 5 ? arguments[5] : void 0, s2 = E(`/rooms/$roomId/threads`, {
+      var n2, r2 = arguments.length > 2 && arguments[2] !== void 0 ? arguments[2] : 30, i2 = arguments.length > 3 && arguments[3] !== void 0 ? arguments[3] : M.Backward, a2 = arguments.length > 4 && arguments[4] !== void 0 ? arguments[4] : qL.All, o2 = arguments.length > 5 ? arguments[5] : void 0, s2 = E(`/rooms/$roomId/threads`, {
         $roomId: e2
       }), c2 = {
         limit: r2.toString(),
         dir: i2,
-        include: KL(a2)
+        include: JL(a2)
       };
       t2 && (c2.from = t2);
       var l2 = {};
-      (n2 = this.clientOpts) != null && n2.lazyLoadMembers && (l2 = hL({}, SO.LAZY_LOADING_MESSAGES_FILTER)), o2 && (l2 = hL(hL({}, l2), o2.getRoomTimelineFilterComponent()?.toJSON())), Object.keys(l2).length && (c2.filter = JSON.stringify(l2));
+      (n2 = this.clientOpts) != null && n2.lazyLoadMembers && (l2 = _L({}, SO.LAZY_LOADING_MESSAGES_FILTER)), o2 && (l2 = _L(_L({}, l2), o2.getRoomTimelineFilterComponent()?.toJSON())), Object.keys(l2).length && (c2.filter = JSON.stringify(l2));
       var u2 = {
-        prefix: zL.hasServerSideListSupport === LL.Stable ? eA.V1 : `/_matrix/client/unstable/org.matrix.msc3856`
+        prefix: VL.hasServerSideListSupport === zL.Stable ? eA.V1 : `/_matrix/client/unstable/org.matrix.msc3856`
       };
-      return this.http.authedRequest(I.Get, s2, c2, void 0, u2).then((e3) => hL(hL({}, e3), {}, {
+      return this.http.authedRequest(I.Get, s2, c2, void 0, u2).then((e3) => _L(_L({}, e3), {}, {
         chunk: e3.chunk?.reverse(),
         start: e3.prev_batch,
         end: e3.next_batch
@@ -29438,7 +29665,7 @@ Date.now: "${Date.now()}`);
       }), e2.paginationRequests[c2] = m2;
       else if (a2 !== null) {
         if (!i2) throw Error(`Unknown room ` + e2.getRoomId());
-        if (!zL.hasServerSideFwdPaginationSupport && c2 === M.Forward) throw Error(`Cannot paginate threads forwards without server-side support for MSC 3715`);
+        if (!VL.hasServerSideFwdPaginationSupport && c2 === M.Forward) throw Error(`Cannot paginate threads forwards without server-side support for MSC 3715`);
         m2 = this.createThreadListMessagesRequest(e2.getRoomId(), u2, t2.limit, c2, a2, e2.getFilter()).then((n3) => {
           if (n3.state) {
             var r3 = e2.getState(c2), a3 = n3.state.filter(UE).map(this.getEventMapper());
@@ -29460,7 +29687,7 @@ Date.now: "${Date.now()}`);
           recurse: g2 || void 0
         }).then((function() {
           var t3 = l(function* (t4) {
-            var r3 = n2.getEventMapper(), i3 = t4.chunk.filter(UE).filter(WF(o2.id)).map(r3);
+            var r3 = n2.getEventMapper(), i3 = t4.chunk.filter(UE).filter(KF(o2.id)).map(r3);
             for (var a3 of i3.slice().reverse()) {
               yield o2?.processEvent(a3);
               var l2 = a3.getSender();
@@ -29489,7 +29716,7 @@ Date.now: "${Date.now()}`);
             r3.setUnknownStateEvents(a3);
           }
           var o3 = n3.end, l2 = n3.chunk.filter(UE).map(this.getEventMapper()), u3 = e2.getTimelineSet(), [d3, f3, p3] = i2.partitionThreadedEvents(l2);
-          i2.maybeBackfillThreadRoots(d3), u3.addEventsToTimeline(d3, s2, false, e2, o3, t2.quiet), this.processAggregatedTimelineEvents(i2, d3), this.processThreadRoots(i2, d3.filter((e3) => e3.getServerAggregatedRelation(UL.name)), false), this.processThreadEvents(i2, f3, s2), p3.forEach((e3) => i2.relations.aggregateChildEvent(e3));
+          i2.maybeBackfillThreadRoots(d3), u3.addEventsToTimeline(d3, s2, false, e2, o3, t2.quiet), this.processAggregatedTimelineEvents(i2, d3), this.processThreadRoots(i2, d3.filter((e3) => e3.getServerAggregatedRelation(GL.name)), false), this.processThreadEvents(i2, f3, s2), p3.forEach((e3) => i2.relations.aggregateChildEvent(e3));
           var m3 = n3.end === void 0 || n3.end === n3.start;
           return s2 && m3 && e2.setPaginationToken(null, c2), !m3;
         }).finally(() => {
@@ -29754,7 +29981,7 @@ Date.now: "${Date.now()}`);
       return l(function* () {
         if (e2.canSupportVoip) {
           var t2 = false, n2 = e2.turnServersExpiry - Date.now();
-          if (n2 > _L) e2.logger.debug(`TURN creds are valid for another ` + n2 + ` ms: not fetching new ones.`), t2 = true;
+          if (n2 > yL) e2.logger.debug(`TURN creds are valid for another ` + n2 + ` ms: not fetching new ones.`), t2 = true;
           else {
             e2.logger.debug(`Fetching new TURN credentials`);
             try {
@@ -29834,7 +30061,7 @@ Date.now: "${Date.now()}`);
     _unstable_getSharedRooms(e2) {
       var t2 = this;
       return l(function* () {
-        var n2 = yield t2.doesServerSupportUnstableFeature(xL), r2 = yield t2.doesServerSupportUnstableFeature(SL), i2 = yield t2.doesServerSupportUnstableFeature(CL);
+        var n2 = yield t2.doesServerSupportUnstableFeature(CL), r2 = yield t2.doesServerSupportUnstableFeature(wL), i2 = yield t2.doesServerSupportUnstableFeature(TL);
         if (!n2 && !r2 && !i2) throw Error(`Server does not support the Mutual Rooms API`);
         var a2, o2;
         i2 ? (a2 = `/uk.half-shot.msc2666/user/mutual_rooms`, o2 = {
@@ -29846,7 +30073,7 @@ Date.now: "${Date.now()}`);
         do {
           var l2 = {};
           c2 != null && i2 && (l2.batch_token = c2);
-          var u2 = yield t2.http.authedRequest(I.Get, a2, hL(hL({}, o2), l2), void 0, {
+          var u2 = yield t2.http.authedRequest(I.Get, a2, _L(_L({}, o2), l2), void 0, {
             prefix: eA.Unstable
           });
           s2.push(...u2.joined), c2 = u2.next_batch_token === void 0 ? null : u2.next_batch_token;
@@ -29904,9 +30131,9 @@ Date.now: "${Date.now()}`);
       var e2 = this;
       return l(function* () {
         if (yield e2.isVersionSupported(`v1.4`)) return {
-          threads: LL.Stable,
-          list: LL.Stable,
-          fwdPagination: LL.Stable
+          threads: zL.Stable,
+          list: zL.Stable,
+          fwdPagination: zL.Stable
         };
         try {
           var [t2, n2, r2, i2, a2, o2] = yield Promise.all([
@@ -29918,15 +30145,15 @@ Date.now: "${Date.now()}`);
             e2.doesServerSupportUnstableFeature(`org.matrix.msc3715.stable`)
           ]);
           return {
-            threads: RL(n2, t2),
-            list: RL(i2, r2),
-            fwdPagination: RL(o2, a2)
+            threads: BL(n2, t2),
+            list: BL(i2, r2),
+            fwdPagination: BL(o2, a2)
           };
         } catch {
           return {
-            threads: LL.None,
-            list: LL.None,
-            fwdPagination: LL.None
+            threads: zL.None,
+            list: zL.None,
+            fwdPagination: zL.None
           };
         }
       })();
@@ -30040,7 +30267,7 @@ Date.now: "${Date.now()}`);
       return this.http.request(I.Get, `/login`);
     }
     login(e2, t2) {
-      return this.loginRequest(hL(hL({}, t2), {}, {
+      return this.loginRequest(_L(_L({}, t2), {}, {
         type: e2
       })).then((e3) => (e3.access_token && e3.user_id && (this.http.opts.accessToken = e3.access_token, this.credentials = {
         userId: e3.user_id
@@ -30060,7 +30287,7 @@ Date.now: "${Date.now()}`);
       n2 && (i2 += `/` + n2);
       var a2 = {
         redirectUrl: e2,
-        [OL.unstable]: r2
+        [AL.unstable]: r2
       };
       return this.http.getUrl(i2, a2).href;
     }
@@ -30119,7 +30346,7 @@ Date.now: "${Date.now()}`);
       var i2 = arguments.length > 4 && arguments[4] !== void 0 ? arguments[4] : {
         dir: M.Backward
       };
-      zL.hasServerSideFwdPaginationSupport === LL.Experimental && (i2 = rE(`dir`, `org.matrix.msc3715.dir`, i2)), this.canSupport.get(DA.RelationsRecursion) === z.Unstable && (i2 = rE(`recurse`, `org.matrix.msc3981.recurse`, i2));
+      VL.hasServerSideFwdPaginationSupport === zL.Experimental && (i2 = rE(`dir`, `org.matrix.msc3715.dir`, i2)), this.canSupport.get(DA.RelationsRecursion) === z.Unstable && (i2 = rE(`recurse`, `org.matrix.msc3981.recurse`, i2));
       var a2 = nE(i2), o2 = `/rooms/$roomId/relations/$eventId`;
       n2 === null ? r2 !== null && (this.logger.warn(`eventType: ${r2} ignored when fetching
             relations as relationType is null`), r2 = null) : (o2 += `/$relationType`, r2 !== null && (o2 += `/$eventType`));
@@ -30209,7 +30436,7 @@ Date.now: "${Date.now()}`);
       return this.http.authedRequest(I.Get, t2);
     }
     publicRooms() {
-      var e2 = arguments.length > 0 && arguments[0] !== void 0 ? arguments[0] : {}, { server: t2, limit: n2, since: r2 } = e2, i2 = rO(e2, pL);
+      var e2 = arguments.length > 0 && arguments[0] !== void 0 ? arguments[0] : {}, { server: t2, limit: n2, since: r2 } = e2, i2 = rO(e2, hL);
       if (Object.keys(i2).length === 0) {
         var a2 = {
           server: t2,
@@ -30220,7 +30447,7 @@ Date.now: "${Date.now()}`);
       } else {
         var o2 = {
           server: t2
-        }, s2 = hL({
+        }, s2 = _L({
           limit: n2,
           since: r2
         }, i2);
@@ -30604,7 +30831,7 @@ Date.now: "${Date.now()}`);
         var a2 = {};
         if (i2.algorithms.includes(`sha256`)) r2.addresses = yield Promise.all(e2.map((function() {
           var e3 = l(function* (e4) {
-            var t3 = aj(yield GF(`${e4[0].toLowerCase()} ${e4[1].toLowerCase()} ${r2.pepper}`));
+            var t3 = aj(yield qF(`${e4[0].toLowerCase()} ${e4[1].toLowerCase()} ${r2.pepper}`));
             return a2[t3] = e4[0], t3;
           });
           return function(t3) {
@@ -30765,7 +30992,7 @@ Date.now: "${Date.now()}`);
         var { room_id: n2 } = yield t2.createRoom({
           name: e2,
           preset: QM.PrivateChat,
-          power_level_content_override: hL(hL({}, fN), {}, {
+          power_level_content_override: _L(_L({}, fN), {}, {
             users: {
               [t2.getUserId()]: 100
             }
@@ -30900,25 +31127,25 @@ Date.now: "${Date.now()}`);
             var { issuer: n2 } = yield e2.http.request(I.Get, `/auth_issuer`, void 0, void 0, {
               prefix: eA.Unstable + `/org.matrix.msc2965`
             });
-            return sL(n2);
+            return lL(n2);
           }
           throw t3;
         }
-        return cL(t2);
+        return uL(t2);
       })();
     }
   };
-  o(kL, `RESTORE_BACKUP_ERROR_BAD_KEY`, `RESTORE_BACKUP_ERROR_BAD_KEY`);
-  function AL(e2) {
+  o(jL, `RESTORE_BACKUP_ERROR_BAD_KEY`, `RESTORE_BACKUP_ERROR_BAD_KEY`);
+  function ML(e2) {
     return Object.fromEntries(Object.entries(e2).map((e3) => {
       var [t2, n2] = e3;
       return [
-        `${wL}.${t2}`,
+        `${EL}.${t2}`,
         n2
       ];
     }));
   }
-  jL = function(e2, t2) {
+  NL = function(e2, t2) {
     var n2, r2 = e2.getUserId(), i2 = t2.getId(), a2 = e2.getRoom(t2.getRoomId());
     if (!(!a2 || !r2 || !i2)) {
       if (!a2.findEventById(i2)) {
@@ -30943,13 +31170,13 @@ Date.now: "${Date.now()}`);
       }
     }
   };
-  ML = function(e2) {
-    return NL(e2) ? YT : e2.threadRootId;
+  PL = function(e2) {
+    return FL(e2) ? YT : e2.threadRootId;
   };
-  NL = function(e2) {
-    return !e2.threadRootId || e2.isThreadRoot ? true : e2.isRelation() ? WL(e2) ? false : e2.relationEventId === e2.threadRootId : (D.warn(`Event is not a relation or a thread root, but still has a threadRootId! id=${e2.getId()}`), true);
+  FL = function(e2) {
+    return !e2.threadRootId || e2.isThreadRoot ? true : e2.isRelation() ? KL(e2) ? false : e2.relationEventId === e2.threadRootId : (D.warn(`Event is not a relation or a thread root, but still has a threadRootId! id=${e2.getId()}`), true);
   };
-  function PL(e2, t2) {
+  function IL(e2, t2) {
     var n2 = Object.keys(e2);
     if (Object.getOwnPropertySymbols) {
       var r2 = Object.getOwnPropertySymbols(e2);
@@ -30959,38 +31186,38 @@ Date.now: "${Date.now()}`);
     }
     return n2;
   }
-  function FL(e2) {
+  function LL(e2) {
     for (var t2 = 1; t2 < arguments.length; t2++) {
       var n2 = arguments[t2] == null ? {} : arguments[t2];
-      t2 % 2 ? PL(Object(n2), true).forEach(function(t3) {
+      t2 % 2 ? IL(Object(n2), true).forEach(function(t3) {
         o(e2, t3, n2[t3]);
-      }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e2, Object.getOwnPropertyDescriptors(n2)) : PL(Object(n2)).forEach(function(t3) {
+      }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e2, Object.getOwnPropertyDescriptors(n2)) : IL(Object(n2)).forEach(function(t3) {
         Object.defineProperty(e2, t3, Object.getOwnPropertyDescriptor(n2, t3));
       });
     }
     return e2;
   }
-  IL = (function(e2) {
+  RL = (function(e2) {
     return e2.New = `Thread.new`, e2.Update = `Thread.update`, e2.NewReply = `Thread.newReply`, e2.ViewThread = `Thread.viewThread`, e2.Delete = `Thread.delete`, e2;
   })({});
-  LL = (function(e2) {
+  zL = (function(e2) {
     return e2[e2.None = 0] = `None`, e2[e2.Experimental = 1] = `Experimental`, e2[e2.Stable = 2] = `Stable`, e2;
   })({});
-  RL = function(e2, t2) {
-    return e2 ? LL.Stable : t2 ? LL.Experimental : LL.None;
+  BL = function(e2, t2) {
+    return e2 ? zL.Stable : t2 ? zL.Experimental : zL.None;
   };
-  zL = class e2 extends rk {
+  VL = class e2 extends rk {
     constructor(t2, n2, r2) {
       var i2;
       if (super(), i2 = this, this.id = t2, this.rootEvent = n2, o(this, `timelineSet`, void 0), o(this, `_currentUserParticipated`, false), o(this, `reEmitter`, void 0), o(this, `lastEvent`, void 0), o(this, `replyCount`, 0), o(this, `lastPendingEvent`, void 0), o(this, `pendingReplyCount`, 0), o(this, `room`, void 0), o(this, `client`, void 0), o(this, `pendingEventOrdering`, void 0), o(this, `processRootEventPromise`, void 0), o(this, `initialEventsFetched`, !e2.hasServerSideSupport), o(this, `initalEventFetchProm`, void 0), o(this, `replayEvents`, []), o(this, `onTimelineReset`, l(function* () {
         yield i2.processRootEventPromise, i2.processRootEventPromise = void 0;
       })), o(this, `onBeforeRedaction`, (e3, t3) => {
-        WL(e3) && this.room.eventShouldLiveIn(e3).threadId === this.id && e3.getId() !== this.id && !t3.status && (this.replyCount--, this.updatePendingReplyCount(), this.emit(IL.Update, this));
+        KL(e3) && this.room.eventShouldLiveIn(e3).threadId === this.id && e3.getId() !== this.id && !t3.status && (this.replyCount--, this.updatePendingReplyCount(), this.emit(RL.Update, this));
       }), o(this, `onRedaction`, (function() {
         var e3 = l(function* (e4, t3, n3) {
           if (n3 === i2.id) if (i2.replyCount <= 0) {
             for (var r3 of i2.timeline) i2.clearEventMetadata(r3);
-            i2.lastEvent = i2.rootEvent, i2._currentUserParticipated = false, i2.emit(IL.Delete, i2);
+            i2.lastEvent = i2.rootEvent, i2._currentUserParticipated = false, i2.emit(RL.Delete, i2);
           } else i2.lastEvent?.getId() === e4.getAssociatedId() && (yield i2.processRootEventPromise, i2.processRootEventPromise = void 0), yield i2.updateThreadMetadata();
         });
         return function(t3, n3, r3) {
@@ -30999,20 +31226,20 @@ Date.now: "${Date.now()}`);
       })()), o(this, `onTimelineEvent`, (e3, t3, n3) => {
         if (!n3) {
           var r3 = e3.getSender();
-          r3 && t3 && this.shouldSendLocalEchoReceipt(r3, e3) && t3.addLocalEchoReceipt(r3, e3, JT.Read), e3.getId() !== this.id && WL(e3) && this.replyCount++;
+          r3 && t3 && this.shouldSendLocalEchoReceipt(r3, e3) && t3.addLocalEchoReceipt(r3, e3, JT.Read), e3.getId() !== this.id && KL(e3) && this.replyCount++;
         }
         this.onEcho(e3, n3 ?? false);
       }), o(this, `onLocalEcho`, (e3) => {
         this.onEcho(e3, false);
       }), o(this, `onEcho`, (function() {
         var e3 = l(function* (e4, t3) {
-          e4.threadRootId === i2.id && i2.lastEvent !== e4 && (yield i2.updateThreadMetadata(), WL(e4) && (t3 || (i2.lastEvent = void 0, i2.emit(IL.NewReply, i2, e4))));
+          e4.threadRootId === i2.id && i2.lastEvent !== e4 && (yield i2.updateThreadMetadata(), KL(e4) && (t3 || (i2.lastEvent = void 0, i2.emit(RL.NewReply, i2, e4))));
         });
         return function(t3, n3) {
           return e3.apply(this, arguments);
         };
       })()), this.setMaxListeners(1e3), !(r2 != null && r2.room)) throw Error(`element-web#22141: A thread requires a room in order to function`);
-      this.room = r2.room, this.client = r2.client, this.pendingEventOrdering = r2.pendingEventOrdering ?? yL.Chronological, this.timelineSet = new fO(this.room, {
+      this.room = r2.room, this.client = r2.client, this.pendingEventOrdering = r2.pendingEventOrdering ?? xL.Chronological, this.timelineSet = new fO(this.room, {
         timelineSupport: true,
         pendingEvents: true
       }, this.client, this), this.reEmitter = new hO(this), this.reEmitter.reEmit(this.timelineSet, [
@@ -31033,7 +31260,7 @@ Date.now: "${Date.now()}`);
       })();
     }
     static setServerSideSupport(t2) {
-      e2.hasServerSideSupport = t2, t2 !== LL.Stable && (VL.setPreferUnstable(true), HL.setPreferUnstable(true), UL.setPreferUnstable(true));
+      e2.hasServerSideSupport = t2, t2 !== zL.Stable && (UL.setPreferUnstable(true), WL.setPreferUnstable(true), GL.setPreferUnstable(true));
     }
     static setServerSideListSupport(t2) {
       e2.hasServerSideListSupport = t2;
@@ -31078,7 +31305,7 @@ Date.now: "${Date.now()}`);
         this.addRelatedThreadEvent(t2, n2);
         return;
       } else !n2 && a2 ? (this.addEventToTimeline(t2, false), this.fetchEditsWhereNeeded(t2)) : n2 ? this.addEventToTimeline(t2, n2) : this.insertEventIntoTimeline(t2);
-      t2.getId() !== this.id && WL(t2) && !n2 && a2 && (this.lastEvent = void 0), r2 && (this.emit(IL.NewReply, this, t2), this.updateThreadMetadata());
+      t2.getId() !== this.id && KL(t2) && !n2 && a2 && (this.lastEvent = void 0), r2 && (this.emit(RL.NewReply, this, t2), this.updateThreadMetadata());
     }
     addRelatedThreadEvent(e3, t2) {
       if (this.initialEventsFetched) (this.client.canSupport.get(DA.RelationsRecursion) ?? z.Unsupported) === z.Unsupported ? this.insertEventIntoTimeline(e3) : this.addEventToTimeline(e3, t2);
@@ -31100,19 +31327,19 @@ Date.now: "${Date.now()}`);
       for (var { eventId: e3, receiptType: t2, userId: n2, receipt: r2, synthetic: i2 } of arguments.length > 0 && arguments[0] !== void 0 ? arguments[0] : []) this.addReceiptToStructure(e3, t2, n2, r2, i2);
     }
     getRootEventBundledRelationship() {
-      return (arguments.length > 0 && arguments[0] !== void 0 ? arguments[0] : this.rootEvent)?.getServerAggregatedRelation(UL.name);
+      return (arguments.length > 0 && arguments[0] !== void 0 ? arguments[0] : this.rootEvent)?.getServerAggregatedRelation(GL.name);
     }
     processRootEvent() {
       var t2 = this;
       return l(function* () {
         var n2 = t2.getRootEventBundledRelationship();
-        e2.hasServerSideSupport && n2 && (t2.replyCount = n2.count, t2._currentUserParticipated = !!n2.current_user_participated, t2.lastEvent = t2.client.getEventMapper()(FL(FL({}, n2.latest_event), {}, {
+        e2.hasServerSideSupport && n2 && (t2.replyCount = n2.count, t2._currentUserParticipated = !!n2.current_user_participated, t2.lastEvent = t2.client.getEventMapper()(LL(LL({}, n2.latest_event), {}, {
           room_id: t2.roomId
         })), t2.updatePendingReplyCount(), yield t2.processEvent(t2.lastEvent));
       })();
     }
     updatePendingReplyCount() {
-      var e3 = (this.pendingEventOrdering === yL.Detached ? this.room.getPendingEvents() : this.events).filter((e4) => e4.threadRootId === this.id && WL(e4) && e4.status !== null && e4.getId() !== this.lastEvent?.getId());
+      var e3 = (this.pendingEventOrdering === xL.Detached ? this.room.getPendingEvents() : this.events).filter((e4) => e4.threadRootId === this.id && KL(e4) && e4.status !== null && e4.getId() !== this.lastEvent?.getId());
       this.lastPendingEvent = e3.length ? e3[e3.length - 1] : void 0, this.pendingReplyCount = e3.length;
     }
     resetLiveTimeline(e3, t2) {
@@ -31146,7 +31373,7 @@ Date.now: "${Date.now()}`);
         } catch (t3) {
           D.error(`Failed to load start of newly created thread: `, t3), e3.initialEventsFetched = false;
         }
-        e3.emit(IL.Update, e3);
+        e3.emit(RL.Update, e3);
       })();
     }
     fetchEditsWhereNeeded() {
@@ -31154,7 +31381,7 @@ Date.now: "${Date.now()}`);
       return l(function* () {
         if ((t2.client.canSupport.get(DA.RelationsRecursion) ?? z.Unsupported) === z.Unsupported) {
           for (var n2 = e3.length, r2 = Array(n2), i2 = 0; i2 < n2; i2++) r2[i2] = e3[i2];
-          return Promise.all(r2.filter(BL).map((function() {
+          return Promise.all(r2.filter(HL).map((function() {
             var e4 = l(function* (e5) {
               try {
                 var n3 = yield t2.client.relations(t2.roomId, e5.getId(), A.Replace, e5.getType(), {
@@ -31181,14 +31408,14 @@ Date.now: "${Date.now()}`);
     clearEventMetadata(e3) {
       if (e3) {
         var t2;
-        e3.setThread(void 0), (t2 = e3.event) == null || (t2 = t2.unsigned) == null || (t2 = t2[`m.relations`]) == null || delete t2[UL.name];
+        e3.setThread(void 0), (t2 = e3.event) == null || (t2 = t2.unsigned) == null || (t2 = t2[`m.relations`]) == null || delete t2[GL.name];
       }
     }
     findEventById(e3) {
       return this.timelineSet.findEventById(e3);
     }
     lastReply() {
-      for (var e3 = arguments.length > 0 && arguments[0] !== void 0 ? arguments[0] : (e4) => WL(e4), t2 = this.timeline.length - 1; t2 >= 0; t2--) {
+      for (var e3 = arguments.length > 0 && arguments[0] !== void 0 ? arguments[0] : (e4) => KL(e4), t2 = this.timeline.length - 1; t2 >= 0; t2--) {
         var n2 = this.timeline[t2];
         if (e3(n2)) return n2;
       }
@@ -31210,7 +31437,7 @@ Date.now: "${Date.now()}`);
       return this.liveTimeline.getEvents();
     }
     has(e3) {
-      return this.timelineSet.findEventById(e3) instanceof ZL;
+      return this.timelineSet.findEventById(e3) instanceof $L;
     }
     get hasCurrentUserParticipated() {
       return this._currentUserParticipated;
@@ -31256,46 +31483,46 @@ Date.now: "${Date.now()}`);
       return this.room.getLastUnthreadedReceiptFor(e3);
     }
   };
-  o(zL, `hasServerSideSupport`, LL.None), o(zL, `hasServerSideListSupport`, LL.None), o(zL, `hasServerSideFwdPaginationSupport`, LL.None);
-  function BL(e2) {
-    return e2.isEncrypted() && (WL(e2) || e2.isThreadRoot);
+  o(VL, `hasServerSideSupport`, zL.None), o(VL, `hasServerSideListSupport`, zL.None), o(VL, `hasServerSideFwdPaginationSupport`, zL.None);
+  function HL(e2) {
+    return e2.isEncrypted() && (KL(e2) || e2.isThreadRoot);
   }
-  VL = new UT(`related_by_senders`, `io.element.relation_senders`);
-  HL = new UT(`related_by_rel_types`, `io.element.relation_types`);
-  UL = new UT(`m.thread`, `io.element.thread`);
-  WL = function(e2) {
+  UL = new UT(`related_by_senders`, `io.element.relation_senders`);
+  WL = new UT(`related_by_rel_types`, `io.element.relation_types`);
+  GL = new UT(`m.thread`, `io.element.thread`);
+  KL = function(e2) {
     var t2 = e2.getRelation()?.rel_type;
-    return typeof t2 == `string` ? t2 === UL.stable || t2 === UL.unstable : false;
+    return typeof t2 == `string` ? t2 === GL.stable || t2 === GL.unstable : false;
   };
-  GL = (function(e2) {
+  qL = (function(e2) {
     return e2[e2.My = 0] = `My`, e2[e2.All = 1] = `All`, e2;
   })({});
-  KL = function(e2) {
+  JL = function(e2) {
     switch (e2) {
-      case GL.My:
+      case qL.My:
         return `participated`;
       default:
         return `all`;
     }
   };
-  qL = class extends Error {
+  YL = class extends Error {
     constructor(e2, t2, n2) {
-      super(t2), this.code = e2, o(this, `detailedString`, void 0), this.name = `DecryptionError`, this.detailedString = JL(this, n2);
+      super(t2), this.code = e2, o(this, `detailedString`, void 0), this.name = `DecryptionError`, this.detailedString = XL(this, n2);
     }
   };
-  function JL(e2, t2) {
+  function XL(e2, t2) {
     var n2 = e2.name + `[msg: ` + e2.message;
     return t2 && (n2 += `, ` + Object.keys(t2).map((e3) => e3 + `: ` + t2[e3]).join(`, `)), n2 += `]`, n2;
   }
-  let YL, XL, QL, $L, eR;
-  YL = tO();
-  XL = Object.freeze({
+  let ZL, QL, eR, tR, nR;
+  ZL = tO();
+  QL = Object.freeze({
     visible: true
   });
   Z = (function(e2) {
     return e2.Decrypted = `Event.decrypted`, e2.BeforeRedaction = `Event.beforeRedaction`, e2.VisibilityChange = `Event.visibilityChange`, e2.LocalEventIdReplaced = `Event.localEventIdReplaced`, e2.Status = `Event.status`, e2.Replaced = `Event.replaced`, e2.RelationsCreated = `Event.relationsCreated`, e2.SentinelUpdated = `Event.sentinelUpdated`, e2;
   })({});
-  ZL = class e2 extends O {
+  $L = class e2 extends O {
     setMetadata(e3, t2) {
       var n2, r2, i2 = this.isState() && this.getType() === k.RoomMember && this.getSender() === this.getStateKey(), a2 = false;
       if (i2 || !((n2 = this.sender) != null && (n2 = n2.events) != null && n2.member)) {
@@ -31310,7 +31537,7 @@ Date.now: "${Date.now()}`);
     }
     constructor() {
       var e3 = arguments.length > 0 && arguments[0] !== void 0 ? arguments[0] : {};
-      super(), this.event = e3, o(this, `pushDetails`, {}), o(this, `_replacingEvent`, null), o(this, `_localRedactionEvent`, null), o(this, `_isCancelled`, false), o(this, `clearEvent`, void 0), o(this, `visibility`, XL), o(this, `_hasCachedExtEv`, false), o(this, `_cachedExtEv`, void 0), o(this, `_decryptionFailureReason`, null), o(this, `senderCurve25519Key`, null), o(this, `claimedEd25519Key`, null), o(this, `forwardingCurve25519KeyChain`, []), o(this, `untrusted`, null), o(this, `decryptionPromise`, null), o(this, `retryDecryption`, false), o(this, `txnId`, void 0), o(this, `thread`, void 0), o(this, `threadId`, void 0), o(this, `localTimestamp`, void 0), o(this, `sender`, null), o(this, `target`, null), o(this, `status`, null), o(this, `error`, null), o(this, `forwardLooking`, true), o(this, `reEmitter`, void 0), [
+      super(), this.event = e3, o(this, `pushDetails`, {}), o(this, `_replacingEvent`, null), o(this, `_localRedactionEvent`, null), o(this, `_isCancelled`, false), o(this, `clearEvent`, void 0), o(this, `visibility`, QL), o(this, `_hasCachedExtEv`, false), o(this, `_cachedExtEv`, void 0), o(this, `_decryptionFailureReason`, null), o(this, `senderCurve25519Key`, null), o(this, `claimedEd25519Key`, null), o(this, `forwardingCurve25519KeyChain`, []), o(this, `untrusted`, null), o(this, `decryptionPromise`, null), o(this, `retryDecryption`, false), o(this, `txnId`, void 0), o(this, `thread`, void 0), o(this, `threadId`, void 0), o(this, `localTimestamp`, void 0), o(this, `sender`, null), o(this, `target`, null), o(this, `status`, null), o(this, `error`, null), o(this, `forwardLooking`, true), o(this, `reEmitter`, void 0), [
         `state_key`,
         `type`,
         `sender`,
@@ -31334,7 +31561,7 @@ Date.now: "${Date.now()}`);
       this.localTimestamp = t2 === void 0 ? this.getTs() ?? Date.now() : Date.now() - t2, this.reEmitter = new hO(this);
     }
     get unstableExtensibleEvent() {
-      return this._hasCachedExtEv || (this._cachedExtEv = YL.ExtensibleEvents.parse(this.getEffectiveEvent())), this._cachedExtEv;
+      return this._hasCachedExtEv || (this._cachedExtEv = ZL.ExtensibleEvents.parse(this.getEffectiveEvent())), this._cachedExtEv;
     }
     invalidateExtensibleEvent() {
       this._hasCachedExtEv = false;
@@ -31393,7 +31620,7 @@ Date.now: "${Date.now()}`);
     get threadRootId() {
       if (!this.isState()) {
         var e3 = this.getWireContent()?.[`m.relates_to`];
-        if (e3?.rel_type === UL.name) return e3.event_id;
+        if (e3?.rel_type === GL.name) return e3.event_id;
         if (this.thread) return this.thread.id;
         if (this.threadId !== void 0) return this.threadId;
         var t2 = this.getUnsigned();
@@ -31401,7 +31628,7 @@ Date.now: "${Date.now()}`);
       }
     }
     get isThreadRoot() {
-      return this.isState() ? false : !!this.getServerAggregatedRelation(UL.name) || this.threadRootId === this.getId();
+      return this.isState() ? false : !!this.getServerAggregatedRelation(GL.name) || this.threadRootId === this.getId();
     }
     get replyEventId() {
       var e3;
@@ -31483,12 +31710,12 @@ Date.now: "${Date.now()}`);
             var a2 = yield e3.decryptEvent(n2);
             r2.isRetry === true && D.info(`Decrypted event on retry (${n2.getDetails()})`), n2.setClearData(a2), n2._decryptionFailureReason = null;
           } catch (e4) {
-            var o2 = e4 instanceof qL ? e4.detailedString : String(e4);
+            var o2 = e4 instanceof YL ? e4.detailedString : String(e4);
             if (i2 = e4, n2.retryDecryption) {
               D.log(`Error decrypting event (${n2.getDetails()}), but retrying: ${o2}`);
               continue;
             }
-            D.warn(`Error decrypting event (${n2.getDetails()}): ${o2}`), n2.setClearDataForDecryptionFailure(String(e4)), n2._decryptionFailureReason = e4 instanceof qL ? e4.code : BP.UNKNOWN_ERROR;
+            D.warn(`Error decrypting event (${n2.getDetails()}): ${o2}`), n2.setClearDataForDecryptionFailure(String(e4)), n2._decryptionFailureReason = e4 instanceof YL ? e4.code : HP.UNKNOWN_ERROR;
           }
           n2.decryptionPromise = null, n2.retryDecryption = false, n2.setPushDetails(), r2.emit !== false && n2.emit(Z.Decrypted, n2, i2);
           return;
@@ -31545,7 +31772,7 @@ Date.now: "${Date.now()}`);
     }
     applyVisibilityEvent(e3) {
       var t2 = e3?.visible ?? true, n2 = e3?.reason ?? null, r2 = false;
-      this.visibility.visible === t2 ? !this.visibility.visible && this.visibility.reason !== n2 && (r2 = true) : r2 = true, r2 && (t2 ? this.visibility = XL : this.visibility = Object.freeze({
+      this.visibility.visible === t2 ? !this.visibility.visible && this.visibility.reason !== n2 && (r2 = true) : r2 = true, r2 && (t2 ? this.visibility = QL : this.visibility = Object.freeze({
         visible: false,
         reason: n2
       }), this.emit(Z.VisibilityChange, this, t2));
@@ -31555,9 +31782,9 @@ Date.now: "${Date.now()}`);
     }
     makeRedacted(e3, t2) {
       if (!e3.event) throw Error(`invalid redactionEvent in makeRedacted`);
-      for (var n2 in this._localRedactionEvent = null, this.emit(Z.BeforeRedaction, this, e3), this._replacingEvent = null, this.event.unsigned || (this.event.unsigned = {}), this.event.unsigned.redacted_because = e3.event, this.event) this.event.hasOwnProperty(n2) && !QL.has(n2) && delete this.event[n2];
+      for (var n2 in this._localRedactionEvent = null, this.emit(Z.BeforeRedaction, this, e3), this._replacingEvent = null, this.event.unsigned || (this.event.unsigned = {}), this.event.unsigned.redacted_because = e3.event, this.event) this.event.hasOwnProperty(n2) && !eR.has(n2) && delete this.event[n2];
       this.isEncrypted() && (this.clearEvent = void 0);
-      var r2 = this.getType() in $L ? $L[this.getType()] : {}, i2 = this.getContent();
+      var r2 = this.getType() in tR ? tR[this.getType()] : {}, i2 = this.getContent();
       for (var a2 in i2) i2.hasOwnProperty(a2) && !r2[a2] && delete i2[a2];
       !this.isThreadRoot && this.threadRootId && this.threadRootId !== this.getId() && (this.moveAllRelatedToMainTimeline(t2), e3.moveToMainTimeline(t2)), this.invalidateExtensibleEvent();
     }
@@ -31704,9 +31931,9 @@ Date.now: "${Date.now()}`);
     }
     setThread(e3) {
       this.isState() || (this.thread && this.reEmitter.stopReEmitting(this.thread, [
-        IL.Update
+        RL.Update
       ]), this.thread = e3, this.setThreadId(e3?.id), e3 && this.reEmitter.reEmit(e3, [
-        IL.Update
+        RL.Update
       ]));
     }
     getThread() {
@@ -31716,7 +31943,7 @@ Date.now: "${Date.now()}`);
       this.threadId = e3;
     }
   };
-  QL = /* @__PURE__ */ new Set([
+  eR = /* @__PURE__ */ new Set([
     `event_id`,
     `type`,
     `room_id`,
@@ -31728,7 +31955,7 @@ Date.now: "${Date.now()}`);
     `unsigned`,
     `origin_server_ts`
   ]);
-  $L = {
+  tR = {
     [k.RoomMember]: {
       membership: 1
     },
@@ -31746,7 +31973,7 @@ Date.now: "${Date.now()}`);
       users_default: 1
     }
   };
-  eR = [
+  nR = [
     `1`,
     `2`,
     `3`,
@@ -31759,20 +31986,20 @@ Date.now: "${Date.now()}`);
     `10`,
     `11`
   ];
-  function tR(e2) {
-    return !eR.includes(e2);
+  function rR(e2) {
+    return !nR.includes(e2);
   }
-  let nR;
-  nR = (function(e2) {
+  let iR;
+  iR = (function(e2) {
     return e2[e2.NotStarted = 0] = `NotStarted`, e2[e2.InProgress = 1] = `InProgress`, e2[e2.Finished = 2] = `Finished`, e2;
-  })(nR || {});
+  })(iR || {});
   Q = (function(e2) {
     return e2.Events = `RoomState.events`, e2.Members = `RoomState.members`, e2.NewMember = `RoomState.newMember`, e2.Update = `RoomState.update`, e2.BeaconLiveness = `RoomState.BeaconLiveness`, e2.Marker = `RoomState.Marker`, e2;
   })({});
-  rR = class e2 extends O {
+  aR = class e2 extends O {
     constructor(e3) {
       var t2 = arguments.length > 1 && arguments[1] !== void 0 ? arguments[1] : {
-        status: nR.NotStarted
+        status: iR.NotStarted
       };
       super(), this.roomId = e3, this.oobMemberFlags = t2, o(this, `reEmitter`, new hO(this)), o(this, `sentinels`, {}), o(this, `displayNameToUserIds`, /* @__PURE__ */ new Map()), o(this, `userIdsToDisplayNames`, {}), o(this, `tokenToInvite`, {}), o(this, `joinedMemberCount`, null), o(this, `summaryJoinedMemberCount`, null), o(this, `invitedMemberCount`, null), o(this, `summaryInvitedMemberCount`, null), o(this, `modified`, -1), o(this, `members`, {}), o(this, `events`, /* @__PURE__ */ new Map()), o(this, `paginationToken`, null), o(this, `beacons`, /* @__PURE__ */ new Map()), o(this, `_liveBeaconIds`, []), o(this, `getVersionWarning`, false), this.updateModifiedTime();
     }
@@ -31823,9 +32050,9 @@ Date.now: "${Date.now()}`);
     }
     clone() {
       var t2 = new e2(this.roomId, this.oobMemberFlags), n2 = this.oobMemberFlags.status;
-      return this.oobMemberFlags.status = nR.NotStarted, Array.from(this.events.values()).forEach((e3) => {
+      return this.oobMemberFlags.status = iR.NotStarted, Array.from(this.events.values()).forEach((e3) => {
         t2.setStateEvents(Array.from(e3.values()));
-      }), this.oobMemberFlags.status = n2, this.summaryInvitedMemberCount !== null && t2.setInvitedMemberCount(this.getInvitedMemberCount()), this.summaryJoinedMemberCount !== null && t2.setJoinedMemberCount(this.getJoinedMemberCount()), this.oobMemberFlags.status == nR.Finished && this.getMembers().forEach((e3) => {
+      }), this.oobMemberFlags.status = n2, this.summaryInvitedMemberCount !== null && t2.setInvitedMemberCount(this.getInvitedMemberCount()), this.summaryJoinedMemberCount !== null && t2.setJoinedMemberCount(this.getJoinedMemberCount()), this.oobMemberFlags.status == iR.Finished && this.getMembers().forEach((e3) => {
         if (e3.isOutOfBand()) {
           var n3;
           (n3 = t2.getMember(e3.userId)) == null || n3.markOutOfBand();
@@ -31839,7 +32066,7 @@ Date.now: "${Date.now()}`);
     setStateEvents(e3, t2) {
       this.updateModifiedTime(), e3.forEach((e4) => {
         if (!(e4.getRoomId() !== this.roomId || !e4.isState())) {
-          fP.matches(e4.getType()) && this.setBeacon(e4);
+          mP.matches(e4.getType()) && this.setBeacon(e4);
           var t3 = this.getStateEventMatching(e4);
           this.setStateEvent(e4), e4.getType() === k.RoomMember && (this.updateDisplayNameCache(e4.getStateKey(), e4.getContent().displayname ?? ``), this.updateThirdPartyTokenCache(e4)), this.emit(Q.Events, e4, this, t3);
         }
@@ -31851,11 +32078,11 @@ Date.now: "${Date.now()}`);
           r2.setMembershipEvent(e4, this), this.updateMember(r2), this.emit(Q.Members, e4, this, r2);
         } else if (e4.getType() === k.RoomPowerLevels) {
           if (e4.getStateKey() !== ``) return;
-          var i2 = Object.values(this.members), a2 = this.getStateEvents(k.RoomCreate, ``), o2 = iR(this.getRoomVersion(), a2);
+          var i2 = Object.values(this.members), a2 = this.getStateEvents(k.RoomCreate, ``), o2 = oR(this.getRoomVersion(), a2);
           i2.forEach((t3) => {
             var n3 = t3.getLastModifiedTime();
             if (a2) {
-              var r3 = aR(t3.userId, e4, o2);
+              var r3 = sR(t3.userId, e4, o2);
               t3.setPowerLevel(r3, e4);
             }
             n3 !== t3.getLastModifiedTime() && this.emit(Q.Members, e4, this, t3);
@@ -31870,7 +32097,7 @@ Date.now: "${Date.now()}`);
           var r2 = [
             ...n2.beacons.values()
           ].reduce((e4, t3) => (e4[t3.beaconInfoId] = t3, e4), {}), i2 = (e4, t3) => {
-            if (pP.matches(t3.getType())) {
+            if (hP.matches(t3.getType())) {
               var n3 = r2[e4];
               n3 && n3.addLocations([
                 t3
@@ -31878,7 +32105,7 @@ Date.now: "${Date.now()}`);
             }
           }, a2 = function* (e4) {
             var n3 = e4.getRelation()?.event_id;
-            if (!n3 || !r2[n3] || !pP.matches(e4.getType()) && !e4.isEncrypted()) return {
+            if (!n3 || !r2[n3] || !hP.matches(e4.getType()) && !e4.isEncrypted()) return {
               v: void 0
             };
             try {
@@ -31929,39 +32156,57 @@ Date.now: "${Date.now()}`);
     updateMember(e3) {
       var t2 = this.getStateEvents(k.RoomCreate, ``), n2 = this.getStateEvents(k.RoomPowerLevels, ``);
       if (n2 && t2) {
-        var r2 = aR(e3.userId, n2, iR(this.getRoomVersion(), t2));
+        var r2 = sR(e3.userId, n2, oR(this.getRoomVersion(), t2));
         e3.setPowerLevel(r2, n2);
       }
       delete this.sentinels[e3.userId], this.members[e3.userId] = e3, this.joinedMemberCount = null, this.invitedMemberCount = null;
     }
     needsOutOfBandMembers() {
-      return this.oobMemberFlags.status === nR.NotStarted;
+      return this.oobMemberFlags.status === iR.NotStarted;
     }
     outOfBandMembersReady() {
-      return this.oobMemberFlags.status === nR.Finished;
+      return this.oobMemberFlags.status === iR.Finished;
     }
     markOutOfBandMembersStarted() {
-      this.oobMemberFlags.status === nR.NotStarted && (this.oobMemberFlags.status = nR.InProgress);
+      this.oobMemberFlags.status === iR.NotStarted && (this.oobMemberFlags.status = iR.InProgress);
     }
     markOutOfBandMembersFailed() {
-      this.oobMemberFlags.status === nR.InProgress && (this.oobMemberFlags.status = nR.NotStarted);
+      this.oobMemberFlags.status === iR.InProgress && (this.oobMemberFlags.status = iR.NotStarted);
     }
     clearOutOfBandMembers() {
       var e3 = 0;
       Object.keys(this.members).forEach((t2) => {
         this.members[t2].isOutOfBand() && (++e3, delete this.members[t2]);
-      }), D.log(`LL: RoomState removed ${e3} members...`), this.oobMemberFlags.status = nR.NotStarted;
+      }), D.log(`LL: RoomState removed ${e3} members...`), this.oobMemberFlags.status = iR.NotStarted;
     }
     setOutOfBandMembers(e3) {
-      D.log(`LL: RoomState about to set ${e3.length} OOB members ...`), this.oobMemberFlags.status === nR.InProgress && (D.log(`LL: RoomState put in finished state ...`), this.oobMemberFlags.status = nR.Finished, e3.forEach((e4) => this.setOutOfBandMember(e4)), this.emit(Q.Update, this));
+      D.log(`LL: RoomState about to set ${e3.length} OOB members ...`), this.oobMemberFlags.status === iR.InProgress && (D.log(`LL: RoomState put in finished state ...`), this.oobMemberFlags.status = iR.Finished, e3.forEach((e4) => this.setOutOfBandMember(e4)), this.emit(Q.Update, this));
+    }
+    reconcileOutOfBandMembers(e3) {
+      if (D.log(`LL: RoomState reconciling ${e3.length} full OOB members ...`), this.oobMemberFlags.status === iR.InProgress) {
+        this.oobMemberFlags.status = iR.Finished;
+        var t2 = /* @__PURE__ */ new Set();
+        for (var n2 of e3) if (n2.getType() === k.RoomMember) {
+          var r2 = n2.getStateKey();
+          r2 && (t2.add(r2), this.setOutOfBandMember(n2, true));
+        }
+        for (var i2 of this.getMembers()) if (i2.membership && i2.membership !== j.Leave && !t2.has(i2.userId)) {
+          var a2 = i2.membership;
+          i2.membership = j.Leave, i2.markOutOfBand(), this.updateMember(i2), i2.events.member && i2.emit(OD.Membership, i2.events.member, i2, a2);
+        }
+        this.emit(Q.Update, this);
+      }
     }
     setOutOfBandMember(e3) {
+      var t2 = arguments.length > 1 && arguments[1] !== void 0 ? arguments[1] : false;
       if (e3.getType() === k.RoomMember) {
-        var t2 = e3.getStateKey(), n2 = this.getMember(t2);
-        if (!(n2 && !n2.isOutOfBand())) {
-          var r2 = this.getOrCreateMember(t2, e3);
-          r2.setMembershipEvent(e3, this), r2.markOutOfBand(), this.updateDisplayNameCache(r2.userId, r2.name), this.setStateEvent(e3), this.updateMember(r2), this.emit(Q.Members, e3, this, r2);
+        var n2 = e3.getStateKey(), r2 = this.getMember(n2);
+        if (r2 && !r2.isOutOfBand()) {
+          var i2 = e3.getDirectionalContent().membership, a2 = r2.events.member, o2 = a2?.getId() && a2.getId() === e3.getId(), s2 = i2 !== void 0 && i2 !== r2.membership, c2 = (e3.getTs() || 0) > (a2?.getTs() || 0);
+          if (!t2 || o2 || !s2 && !c2) return;
         }
+        var l2 = this.getOrCreateMember(n2, e3);
+        l2.setMembershipEvent(e3, this), l2.markOutOfBand(), this.updateDisplayNameCache(l2.userId, l2.name), this.setStateEvent(e3), this.updateMember(l2), this.emit(Q.Members, e3, this, l2);
       }
     }
     setTypingEvent(e3) {
@@ -32077,9 +32322,9 @@ Date.now: "${Date.now()}`);
       }
     }
   };
-  function iR(e2, t2) {
+  function oR(e2, t2) {
     var n2 = /* @__PURE__ */ new Set();
-    if (tR(e2) && t2) {
+    if (rR(e2) && t2) {
       var r2 = t2.getSender();
       r2 && n2.add(r2);
       var i2 = t2.getDirectionalContent().additional_creators;
@@ -32087,17 +32332,17 @@ Date.now: "${Date.now()}`);
     }
     return n2;
   }
-  function aR(e2, t2, n2) {
+  function sR(e2, t2, n2) {
     if (n2.has(e2)) return 1 / 0;
     var r2 = t2.getDirectionalContent(), i2 = r2.users || {};
     return i2[e2] !== void 0 && Number.isInteger(i2[e2]) ? i2[e2] : r2.users_default === void 0 ? 0 : r2.users_default;
   }
-  oR = (function(e2) {
+  cR = (function(e2) {
     return e2[e2.Blocked = -1] = `Blocked`, e2[e2.Unverified = 0] = `Unverified`, e2[e2.Verified = 1] = `Verified`, e2;
   })({});
-  sR = class {
+  lR = class {
     constructor(e2) {
-      o(this, `deviceId`, void 0), o(this, `userId`, void 0), o(this, `algorithms`, void 0), o(this, `keys`, void 0), o(this, `verified`, void 0), o(this, `signatures`, void 0), o(this, `displayName`, void 0), o(this, `dehydrated`, false), this.deviceId = e2.deviceId, this.userId = e2.userId, this.algorithms = e2.algorithms, this.keys = e2.keys, this.verified = e2.verified || oR.Unverified, this.signatures = e2.signatures || /* @__PURE__ */ new Map(), this.displayName = e2.displayName, this.dehydrated = !!e2.dehydrated;
+      o(this, `deviceId`, void 0), o(this, `userId`, void 0), o(this, `algorithms`, void 0), o(this, `keys`, void 0), o(this, `verified`, void 0), o(this, `signatures`, void 0), o(this, `displayName`, void 0), o(this, `dehydrated`, false), this.deviceId = e2.deviceId, this.userId = e2.userId, this.algorithms = e2.algorithms, this.keys = e2.keys, this.verified = e2.verified || cR.Unverified, this.signatures = e2.signatures || /* @__PURE__ */ new Map(), this.displayName = e2.displayName, this.dehydrated = !!e2.dehydrated;
     }
     getFingerprint() {
       return this.keys.get(`ed25519:${this.deviceId}`);
@@ -32106,7 +32351,7 @@ Date.now: "${Date.now()}`);
       return this.keys.get(`curve25519:${this.deviceId}`);
     }
   };
-  cR = function(e2, t2) {
+  uR = function(e2, t2) {
     return new Promise((n2, r2) => {
       var i2 = true, a2 = e2.open(t2);
       a2.onupgradeneeded = () => {
@@ -32116,24 +32361,24 @@ Date.now: "${Date.now()}`);
       }, a2.onerror = () => r2(a2.error);
     });
   };
-  var lR = `crypto.`, uR = lR + `migration`, dR = lR + `account`, fR = lR + `cross_signing_keys`, pR = lR + `inboundgroupsessions/`, mR = lR + `inboundgroupsessions.withheld/`, hR = lR + `rooms/`, gR = lR + `sessionsneedingbackup`;
-  function _R(e2) {
-    return lR + `sessions/` + e2;
+  var dR = `crypto.`, fR = dR + `migration`, pR = dR + `account`, mR = dR + `cross_signing_keys`, hR = dR + `inboundgroupsessions/`, gR = dR + `inboundgroupsessions.withheld/`, _R = dR + `rooms/`, vR = dR + `sessionsneedingbackup`;
+  function yR(e2) {
+    return dR + `sessions/` + e2;
   }
-  function vR(e2, t2) {
-    return pR + e2 + `/` + t2;
+  function bR(e2, t2) {
+    return hR + e2 + `/` + t2;
   }
-  function yR(e2, t2) {
-    return mR + e2 + `/` + t2;
+  function xR(e2, t2) {
+    return gR + e2 + `/` + t2;
   }
-  function bR(e2) {
-    return hR + e2;
+  function SR(e2) {
+    return _R + e2;
   }
-  xR = class e2 extends ZE {
+  CR = class e2 extends ZE {
     static exists(e3) {
       for (var t2 = e3.length, n2 = 0; n2 < t2; n2++) {
         var r2;
-        if ((r2 = e3.key(n2)) != null && r2.startsWith(lR)) return true;
+        if ((r2 = e3.key(n2)) != null && r2.startsWith(dR)) return true;
       }
       return false;
     }
@@ -32149,27 +32394,27 @@ Date.now: "${Date.now()}`);
     getMigrationState() {
       var e3 = this;
       return l(function* () {
-        return SR(e3.store, uR) ?? KE.NOT_STARTED;
+        return wR(e3.store, fR) ?? KE.NOT_STARTED;
       })();
     }
     setMigrationState(e3) {
       var t2 = this;
       return l(function* () {
-        CR(t2.store, uR, e3);
+        TR(t2.store, fR, e3);
       })();
     }
     countEndToEndSessions(e3, t2) {
       for (var n2 = 0, r2 = 0; r2 < this.store.length; ++r2) {
         var i2 = this.store.key(r2);
-        if (i2 != null && i2.startsWith(_R(``))) {
-          var a2 = SR(this.store, i2);
+        if (i2 != null && i2.startsWith(yR(``))) {
+          var a2 = wR(this.store, i2);
           n2 += Object.keys(a2 ?? {}).length;
         }
       }
       t2(n2);
     }
     _getEndToEndSessions(e3) {
-      var t2 = SR(this.store, _R(e3)), n2 = {};
+      var t2 = wR(this.store, yR(e3)), n2 = {};
       for (var [r2, i2] of Object.entries(t2 || {})) typeof i2 == `string` ? n2[r2] = {
         session: i2
       } : n2[r2] = i2;
@@ -32183,14 +32428,14 @@ Date.now: "${Date.now()}`);
     }
     storeEndToEndSession(e3, t2, n2, r2) {
       var i2 = this._getEndToEndSessions(e3) || {};
-      i2[t2] = n2, CR(this.store, _R(e3), i2);
+      i2[t2] = n2, TR(this.store, yR(e3), i2);
     }
     getEndToEndSessionsBatch() {
       var e3 = this;
       return l(function* () {
         for (var t2 = [], n2 = 0; n2 < e3.store.length; ++n2) {
           var r2;
-          if ((r2 = e3.store.key(n2)) != null && r2.startsWith(_R(``))) {
+          if ((r2 = e3.store.key(n2)) != null && r2.startsWith(yR(``))) {
             var i2 = e3.store.key(n2).split(`/`)[1];
             for (var a2 of Object.values(e3._getEndToEndSessions(i2))) if (t2.push(a2), t2.length >= 50) return t2;
           }
@@ -32203,22 +32448,22 @@ Date.now: "${Date.now()}`);
       return l(function* () {
         for (var { deviceKey: n2, sessionId: r2 } of e3) {
           var i2 = t2._getEndToEndSessions(n2) || {};
-          delete i2[r2], Object.keys(i2).length === 0 ? t2.store.removeItem(_R(n2)) : CR(t2.store, _R(n2), i2);
+          delete i2[r2], Object.keys(i2).length === 0 ? t2.store.removeItem(yR(n2)) : TR(t2.store, yR(n2), i2);
         }
       })();
     }
     getEndToEndInboundGroupSession(e3, t2, n2, r2) {
-      r2(SR(this.store, vR(e3, t2)), SR(this.store, yR(e3, t2)));
+      r2(wR(this.store, bR(e3, t2)), wR(this.store, xR(e3, t2)));
     }
     storeEndToEndInboundGroupSession(e3, t2, n2, r2) {
-      CR(this.store, vR(e3, t2), n2);
+      TR(this.store, bR(e3, t2), n2);
     }
     countEndToEndInboundGroupSessions() {
       var e3 = this;
       return l(function* () {
         for (var t2 = 0, n2 = 0; n2 < e3.store.length; ++n2) {
           var r2 = e3.store.key(n2);
-          r2 != null && r2.startsWith(pR) && (t2 += 1);
+          r2 != null && r2.startsWith(hR) && (t2 += 1);
         }
         return t2;
       })();
@@ -32226,14 +32471,14 @@ Date.now: "${Date.now()}`);
     getEndToEndInboundGroupSessionsBatch() {
       var e3 = this;
       return l(function* () {
-        for (var t2 = SR(e3.store, gR) || {}, n2 = [], r2 = 0; r2 < e3.store.length; ++r2) {
+        for (var t2 = wR(e3.store, vR) || {}, n2 = [], r2 = 0; r2 < e3.store.length; ++r2) {
           var i2 = e3.store.key(r2);
-          if (i2 != null && i2.startsWith(pR)) {
-            var a2 = i2.slice(pR.length);
+          if (i2 != null && i2.startsWith(hR)) {
+            var a2 = i2.slice(hR.length);
             if (n2.push({
               senderKey: a2.slice(0, 43),
               sessionId: a2.slice(44),
-              sessionData: SR(e3.store, i2),
+              sessionData: wR(e3.store, i2),
               needsBackup: a2 in t2
             }), n2.length >= 50) return n2;
           }
@@ -32245,49 +32490,49 @@ Date.now: "${Date.now()}`);
       var t2 = this;
       return l(function* () {
         for (var { senderKey: n2, sessionId: r2 } of e3) {
-          var i2 = vR(n2, r2);
+          var i2 = bR(n2, r2);
           t2.store.removeItem(i2);
         }
       })();
     }
     getEndToEndRooms(e3, t2) {
-      for (var n2 = {}, r2 = bR(``), i2 = 0; i2 < this.store.length; ++i2) {
+      for (var n2 = {}, r2 = SR(``), i2 = 0; i2 < this.store.length; ++i2) {
         var a2 = this.store.key(i2);
         if (a2 != null && a2.startsWith(r2)) {
           var o2 = a2.slice(r2.length);
-          n2[o2] = SR(this.store, a2);
+          n2[o2] = wR(this.store, a2);
         }
       }
       t2(n2);
     }
     markSessionsNeedingBackup(e3) {
-      var t2 = SR(this.store, gR) || {};
+      var t2 = wR(this.store, vR) || {};
       for (var n2 of e3) t2[n2.senderKey + `/` + n2.sessionId] = true;
-      return CR(this.store, gR, t2), Promise.resolve();
+      return TR(this.store, vR, t2), Promise.resolve();
     }
     deleteAllData() {
-      return this.store.removeItem(dR), Promise.resolve();
+      return this.store.removeItem(pR), Promise.resolve();
     }
     getAccount(e3, t2) {
-      t2(SR(this.store, dR));
+      t2(wR(this.store, pR));
     }
     storeAccount(e3, t2) {
-      CR(this.store, dR, t2);
+      TR(this.store, pR, t2);
     }
     getCrossSigningKeys(e3, t2) {
-      t2(SR(this.store, fR));
+      t2(wR(this.store, mR));
     }
     getSecretStorePrivateKey(e3, t2, n2) {
-      t2(SR(this.store, lR + `ssss_cache.${n2}`));
+      t2(wR(this.store, dR + `ssss_cache.${n2}`));
     }
     storeSecretStorePrivateKey(e3, t2, n2) {
-      CR(this.store, lR + `ssss_cache.${t2}`, n2);
+      TR(this.store, dR + `ssss_cache.${t2}`, n2);
     }
     doTxn(e3, t2, n2) {
       return Promise.resolve(n2(null));
     }
   };
-  function SR(e2, t2) {
+  function wR(e2, t2) {
     try {
       return JSON.parse(e2.getItem(t2));
     } catch (e3) {
@@ -32295,10 +32540,10 @@ Date.now: "${Date.now()}`);
     }
     return null;
   }
-  function CR(e2, t2, n2) {
+  function TR(e2, t2, n2) {
     e2.setItem(t2, JSON.stringify(n2));
   }
-  var wR = false, TR = class {
+  var ER = false, DR = class {
     constructor(e2) {
       this.db = e2, o(this, `nextTxnId`, 0), e2.onversionchange = () => {
         D.log(`versionchange for indexeddb ${this.db.name}: closing`), e2.close();
@@ -32350,7 +32595,7 @@ Date.now: "${Date.now()}`);
         try {
           t2(n2.result || null);
         } catch (t3) {
-          AR(e2, t3);
+          MR(e2, t3);
         }
       };
     }
@@ -32363,7 +32608,7 @@ Date.now: "${Date.now()}`);
         try {
           t2(n2.result || null);
         } catch (t3) {
-          AR(e2, t3);
+          MR(e2, t3);
         }
       };
     }
@@ -32373,7 +32618,7 @@ Date.now: "${Date.now()}`);
         try {
           t2(r2.result || null);
         } catch (t3) {
-          AR(e2, t3);
+          MR(e2, t3);
         }
       };
     }
@@ -32386,7 +32631,7 @@ Date.now: "${Date.now()}`);
         try {
           t2(n2.result);
         } catch (t3) {
-          AR(e2, t3);
+          MR(e2, t3);
         }
       };
     }
@@ -32401,7 +32646,7 @@ Date.now: "${Date.now()}`);
         else try {
           n2(i2);
         } catch (e4) {
-          AR(t2, e4);
+          MR(t2, e4);
         }
       };
     }
@@ -32417,7 +32662,7 @@ Date.now: "${Date.now()}`);
             lastReceivedMessageTs: i2.result.lastReceivedMessageTs
           }) : r2(null);
         } catch (e3) {
-          AR(n2, e3);
+          MR(n2, e3);
         }
       };
     }
@@ -32442,7 +32687,7 @@ Date.now: "${Date.now()}`);
               var r2 = n2.result;
               r2 && (t2.push(r2.value), t2.length < 50 && r2.continue());
             } catch (t3) {
-              AR(e3, t3);
+              MR(e3, t3);
             }
           };
         }), t2.length === 0 ? null : t2;
@@ -32467,7 +32712,7 @@ Date.now: "${Date.now()}`);
               };
               for (var { deviceKey: i2, sessionId: a2 } of e2) yield* r2();
             } catch (e3) {
-              AR(t4, e3);
+              MR(t4, e3);
             }
           });
           return function(e3) {
@@ -32485,7 +32730,7 @@ Date.now: "${Date.now()}`);
         try {
           i2 = o2.result ? o2.result.session : null, a2 !== false && r2(i2, a2);
         } catch (e3) {
-          AR(n2, e3);
+          MR(n2, e3);
         }
       };
       var s2 = n2.objectStore(`inbound_group_sessions_withheld`).get([
@@ -32496,7 +32741,7 @@ Date.now: "${Date.now()}`);
         try {
           a2 = s2.result ? s2.result.session : null, i2 !== false && r2(i2, a2);
         } catch (e3) {
-          AR(n2, e3);
+          MR(n2, e3);
         }
       };
     }
@@ -32545,7 +32790,7 @@ Date.now: "${Date.now()}`);
                 };
               }
             } catch (t3) {
-              AR(e3, t3);
+              MR(e3, t3);
             }
           };
         }), t2.length === 0 ? null : t2;
@@ -32570,7 +32815,7 @@ Date.now: "${Date.now()}`);
               };
               for (var { senderKey: i2, sessionId: a2 } of e2) yield* r2();
             } catch (e3) {
-              AR(t4, e3);
+              MR(t4, e3);
             }
           });
           return function(e3) {
@@ -32585,7 +32830,7 @@ Date.now: "${Date.now()}`);
         try {
           t2(n2.result || null);
         } catch (t3) {
-          AR(e2, t3);
+          MR(e2, t3);
         }
       };
     }
@@ -32597,7 +32842,7 @@ Date.now: "${Date.now()}`);
         else try {
           t2(n2);
         } catch (t3) {
-          AR(e2, t3);
+          MR(e2, t3);
         }
       };
     }
@@ -32617,12 +32862,12 @@ Date.now: "${Date.now()}`);
     }
     doTxn(e2, t2, n2) {
       var r2 = arguments.length > 3 && arguments[3] !== void 0 ? arguments[3] : D, i2, a2;
-      if (wR) {
+      if (ER) {
         var o2 = this.nextTxnId++;
         i2 = Date.now(), a2 = `${e2} crypto store transaction ${o2} in ${t2}`, r2.debug(`Starting ${a2}`);
       }
-      var s2 = this.db.transaction(t2, e2), c2 = jR(s2), l2 = n2(s2);
-      return wR && c2.then(() => {
+      var s2 = this.db.transaction(t2, e2), c2 = NR(s2), l2 = n2(s2);
+      return ER && c2.then(() => {
         var e3 = Date.now() - i2;
         r2.debug(`Finished ${a2}, took ${e3} ms`);
       }, () => {
@@ -32630,9 +32875,9 @@ Date.now: "${Date.now()}`);
         r2.error(`Failed ${a2}, took ${e3} ms`);
       }), c2.then(() => l2);
     }
-  }, ER = [
+  }, OR = [
     (e2) => {
-      kR(e2);
+      jR(e2);
     },
     (e2) => {
       e2.createObjectStore(`account`);
@@ -32702,13 +32947,13 @@ Date.now: "${Date.now()}`);
         ]
       });
     }
-  ], DR = ER.length;
-  function OR(e2, t2) {
-    D.log(`Upgrading IndexedDBCryptoStore from version ${t2} to ${DR}`), ER.forEach((n2, r2) => {
+  ], kR = OR.length;
+  function AR(e2, t2) {
+    D.log(`Upgrading IndexedDBCryptoStore from version ${t2} to ${kR}`), OR.forEach((n2, r2) => {
       t2 <= r2 && n2(e2);
     });
   }
-  function kR(e2) {
+  function jR(e2) {
     var t2 = e2.createObjectStore(`outgoingRoomKeyRequests`, {
       keyPath: `requestId`
     });
@@ -32717,14 +32962,14 @@ Date.now: "${Date.now()}`);
       `requestBody.session_id`
     ]), t2.createIndex(`state`, `state`);
   }
-  function AR(e2, t2) {
+  function MR(e2, t2) {
     e2._mx_abortexception = t2;
     try {
       e2.abort();
     } catch {
     }
   }
-  function jR(e2) {
+  function NR(e2) {
     return new Promise((t2, n2) => {
       e2.oncomplete = () => {
         e2._mx_abortexception !== void 0 && n2(e2._mx_abortexception), t2(null);
@@ -32737,7 +32982,7 @@ Date.now: "${Date.now()}`);
   }
   $ = class e2 {
     static exists(e3, t2) {
-      return cR(e3, t2);
+      return uR(e3, t2);
     }
     static existsAndIsNotMigrated(t2, n2) {
       return new Promise((r2, i2) => {
@@ -32776,17 +33021,17 @@ Date.now: "${Date.now()}`);
           return;
         }
         D.log(`connecting to indexeddb ${this.dbName}`);
-        var n2 = this.indexedDB.open(this.dbName, DR);
+        var n2 = this.indexedDB.open(this.dbName, kR);
         n2.onupgradeneeded = (e4) => {
           var t3 = n2.result, r2 = e4.oldVersion;
-          OR(t3, r2);
+          AR(t3, r2);
         }, n2.onblocked = () => {
           D.log(`can't yet open IndexedDBCryptoStore because it is open elsewhere`);
         }, n2.onerror = (e4) => {
           D.log(`Error connecting to indexeddb`, e4), t2(n2.error);
         }, n2.onsuccess = () => {
           var t3 = n2.result;
-          D.log(`connected to indexeddb ${this.dbName}`), e3(new TR(t3));
+          D.log(`connected to indexeddb ${this.dbName}`), e3(new DR(t3));
         };
       }).then((t2) => t2.doTxn(`readonly`, [
         e2.STORE_INBOUND_GROUP_SESSIONS,
@@ -32795,11 +33040,11 @@ Date.now: "${Date.now()}`);
         t2.getEndToEndInboundGroupSession(``, ``, e3, () => {
         });
       }).then(() => t2)).catch((e3) => {
-        if (e3.name === `VersionError`) throw D.warn(`Crypto DB is too new for us to use!`, e3), new mF(pF.TooNew);
+        if (e3.name === `VersionError`) throw D.warn(`Crypto DB is too new for us to use!`, e3), new gF(hF.TooNew);
         D.warn(`unable to connect to indexeddb ${this.dbName}: falling back to localStorage store: ${e3}`);
         try {
           if (!(globalThis.localStorage instanceof Storage)) throw Error(`localStorage is not available`);
-          return new xR(globalThis.localStorage);
+          return new CR(globalThis.localStorage);
         } catch (e4) {
           return D.warn(`Unable to open localStorage: falling back to in-memory store: ${e4}`), new ZE();
         }
@@ -32889,242 +33134,242 @@ Date.now: "${Date.now()}`);
     }
   };
   o($, `STORE_ACCOUNT`, `account`), o($, `STORE_SESSIONS`, `sessions`), o($, `STORE_INBOUND_GROUP_SESSIONS`, `inbound_group_sessions`), o($, `STORE_INBOUND_GROUP_SESSIONS_WITHHELD`, `inbound_group_sessions_withheld`), o($, `STORE_SHARED_HISTORY_INBOUND_GROUP_SESSIONS`, `shared_history_inbound_group_sessions`), o($, `STORE_PARKED_SHARED_HISTORY`, `parked_shared_history`), o($, `STORE_DEVICE_DATA`, `device_data`), o($, `STORE_ROOMS`, `rooms`), o($, `STORE_BACKUP`, `sessions_needing_backup`);
-  MR = (function(e2) {
+  PR = (function(e2) {
     return e2.Sas = `m.sas.v1`, e2.ShowQrCode = `m.qr_code.show.v1`, e2.ScanQrCode = `m.qr_code.scan.v1`, e2.Reciprocate = `m.reciprocate.v1`, e2;
   })({});
 })();
 export {
-  VF as $,
+  UF as $,
   ZO as $n,
   ZE as $r,
   TM as $t,
-  vL as A,
+  bL as A,
   tA as An,
   bD as Ar,
   EN as At,
-  cL as B,
+  uL as B,
   Mk as Bn,
   xD as Br,
   JM as Bt,
-  bL as C,
+  SL as C,
   CA as Cn,
   rO as Cr,
-  OP as Ct,
-  SL as D,
+  AP as Ct,
+  wL as D,
   gA as Dn,
   SD as Dr,
-  pP as Dt,
-  EL as E,
+  hP as Dt,
+  OL as E,
   hA as En,
   j as Er,
-  hP as Et,
-  ML as F,
+  _P as Et,
+  PL as F,
   Wk as Fn,
   dD as Fr,
   $M as Ft,
-  QI as G,
+  eL as G,
   pk as Gn,
   _D as Gr,
   UM as Gt,
-  eL as H,
+  nL as H,
   Ik as Hn,
   hD as Hr,
   GM as Ht,
-  fL as I,
+  mL as I,
   zk as In,
   fD as Ir,
   QM as It,
-  YI as J,
+  ZI as J,
   lk as Jn,
   O as Jr,
   EM as Jt,
-  GI as K,
+  qI as K,
   dk as Kn,
   gD as Kr,
   HM as Kt,
-  lL as L,
+  dL as L,
   Lk as Ln,
   pD as Lr,
   eN as Lt,
-  wL as M,
+  EL as M,
   Bk as Mn,
   wD as Mr,
   hN as Mt,
-  jL as N,
+  NL as N,
   Kk as Nn,
   CD as Nr,
   tN as Nt,
-  CL as O,
+  TL as O,
   fA as On,
   k as Or,
-  fP as Ot,
-  NL as P,
+  mP as Ot,
+  FL as P,
   Vk as Pn,
   A as Pr,
   nN as Pt,
-  HF as Q,
+  WF as Q,
   sk as Qn,
   nD as Qr,
   jM as Qt,
-  dL as R,
+  pL as R,
   Pk as Rn,
   DD as Rr,
   ZM as Rt,
   X as S,
   L as Sn,
   iO as Sr,
-  PP as St,
-  yL as T,
+  IP as St,
+  xL as T,
   TA as Tn,
   OD as Tr,
-  kP as Tt,
-  tL as U,
+  jP as Tt,
+  rL as U,
   Nk as Un,
   mD as Ur,
   KM as Ut,
-  iL as V,
+  oL as V,
   Fk as Vn,
   yD as Vr,
   qM as Vt,
-  nL as W,
+  iL as W,
   I as Wn,
   vD as Wr,
   WM as Wt,
-  qI as X,
+  YI as X,
   ok as Xn,
   oD as Xr,
   wM as Xt,
-  KI as Y,
+  JI as Y,
   ak as Yn,
   sD as Yr,
   DM as Yt,
-  RI as Z,
+  BI as Z,
   ck as Zn,
   D as Zr,
   AM as Zt,
-  IL as _,
+  RL as _,
   __tla,
   l as _i,
   BA as _n,
   cO as _r,
-  GP as _t,
-  sR as a,
+  qP as _t,
+  lR as a,
   LE as ai,
   Yj as an,
   DO as ar,
-  _F as at,
-  WL as b,
+  yF as at,
+  KL as b,
   z as bn,
   N as br,
-  LP as bt,
+  zP as bt,
   Q as c,
   BE as ci,
   Xj as cn,
   OO as cr,
-  nF as ct,
-  qL as d,
+  iF as ct,
+  YL as d,
   JT as di,
   fj as dn,
   gO as dr,
-  KP as dt,
+  JP as dt,
   KE as ei,
   OM as en,
   F as er,
-  BF as et,
-  HL as f,
+  HF as et,
+  WL as f,
   WT as fi,
   sj as fn,
   hO as fr,
-  BP as ft,
-  zL as g,
+  HP as ft,
+  VL as g,
   T as gi,
   LA as gn,
   fO as gr,
-  JP as gt,
-  UL as h,
+  XP as gt,
+  GL as h,
   KT as hi,
   aj as hn,
   dO as hr,
-  qP as ht,
-  cR as i,
+  YP as ht,
+  uR as i,
   E as ii,
   H as in,
   AO as ir,
-  hF as it,
-  TL as j,
+  _F as it,
+  DL as j,
   nA as jn,
   uD as jr,
   gN as jt,
-  xL as k,
+  CL as k,
   eA as kn,
   TD as kr,
-  sP as kt,
-  ZL as l,
+  lP as kt,
+  $L as l,
   _E as li,
   Uj as ln,
   kO as lr,
-  eF as lt,
-  LL as m,
+  nF as lt,
+  zL as m,
   qT as mi,
   ij as mn,
   P as mr,
-  WP as mt,
+  KP as mt,
   $ as n,
   sE as ni,
   CM as nn,
   YO as nr,
-  mF as nt,
-  oR as o,
+  gF as nt,
+  cR as o,
   vE as oi,
   U as on,
   TO as or,
-  fF as ot,
-  VL as p,
+  mF as ot,
+  UL as p,
   GT as pi,
   rj as pn,
   pO as pr,
-  VP as pt,
-  WI as q,
+  UP as pt,
+  KI as q,
   mk as qn,
   lD as qr,
   kM as qt,
-  xR as r,
+  CR as r,
   oE as ri,
   iM as rn,
   jO as rr,
-  pF as rt,
-  rR as s,
+  hF as rt,
+  aR as s,
   wE as si,
   Qj as sn,
   EO as sr,
-  rF as st,
-  MR as t,
+  aF as st,
+  PR as t,
   WE as ti,
   K as tn,
   XO as tr,
-  gF as tt,
+  vF as tt,
   Z as u,
   YT as ui,
   xj as un,
   SO as ur,
-  HP as ut,
-  GL as v,
+  WP as ut,
+  qL as v,
   B as vn,
   oO as vr,
-  UP as vt,
-  kL as w,
+  GP as vt,
+  jL as w,
   R as wn,
   kD as wr,
-  DP as wt,
-  KL as x,
+  kP as wt,
+  JL as x,
   bA as xn,
   aO as xr,
-  FP as xt,
-  RL as y,
+  LP as xt,
+  BL as y,
   DA as yn,
   M as yr,
-  zP as yt,
-  sL as z,
+  VP as yt,
+  lL as z,
   jk as zn,
   ED as zr,
   XM as zt
