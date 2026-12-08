@@ -217,22 +217,32 @@ function O({ widgetApi: e2 }) {
   }, [F, S2]), W = (0, c.useCallback)(async (r3, a3, s3) => {
     let c2 = a3;
     if (s3) {
-      let e3 = O2.current.find((e4) => e4.stateKey === r3), o3 = e3 ? e3.content : { _deleted: true }, { merged: l2, conflicts: u2 } = n(s3.content, a3, o3);
-      i(t2, u2, o3, l2), c2 = l2;
+      let e3 = O2.current.find((e4) => e4.stateKey === r3), o3 = e3 ? e3.content : { _deleted: true }, { merged: l3, conflicts: u2 } = n(s3.content, a3, o3);
+      i(t2, u2, o3, l3), c2 = l3;
     }
-    await e2.sendStateEvent(`eu.kiefte.issue`, r3, c2), o2((e3) => {
+    let l2 = await e2.sendStateEvent(`eu.kiefte.issue`, r3, c2);
+    o2((e3) => {
       let t3 = e3.find((e4) => e4.stateKey === r3);
-      return [...e3.filter((e4) => e4.stateKey !== r3), { stateKey: r3, eventId: ``, content: c2, sender: z, creatorId: t3?.creatorId ?? z, ts: Date.now() }];
+      return [...e3.filter((e4) => e4.stateKey !== r3), { stateKey: r3, eventId: l2?.event_id || t3?.eventId || ``, content: c2, sender: z, creatorId: t3?.creatorId ?? z, ts: Date.now() }];
     }), C2(null);
   }, [e2, z, t2]), G = (0, c.useCallback)(async (t3) => {
     await e2.sendStateEvent(`eu.kiefte.issue`, t3, { _deleted: true }), o2((e3) => e3.filter((e4) => e4.stateKey !== t3)), C2(null);
   }, [e2]), K = (0, c.useCallback)(async (t3) => {
-    r2(t3), A2(false), await e2.sendStateEvent(`eu.kiefte.issues.schema`, ``, t3);
+    await e2.sendStateEvent(`eu.kiefte.issues.schema`, ``, t3), r2(t3), A2(false);
   }, [e2]), q = (0, c.useCallback)(async (t3, n2) => {
     let r3 = _(n2), i2 = { msgtype: `m.text`, body: n2, "eu.kiefte.issue_id": t3 };
     r3.length > 0 && (i2[`m.mentions`] = { user_ids: r3 });
-    let a3 = { event_id: `local-${Date.now()}`, type: `m.room.message`, sender: z, origin_server_ts: Date.now(), content: i2, room_id: ``, unsigned: {} };
-    I((e3) => [...e3, a3]), await e2.sendRoomEvent(`m.room.message`, i2);
+    let a3 = `local-${Date.now()}-${Math.random().toString(36).slice(2, 6)}`, o3 = { event_id: a3, type: `m.room.message`, sender: z, origin_server_ts: Date.now(), content: i2, room_id: ``, unsigned: {} };
+    I((e3) => [...e3, o3]);
+    try {
+      let t4 = await e2.sendRoomEvent(`m.room.message`, i2);
+      if (t4?.event_id) {
+        let e3 = t4.event_id;
+        I((t5) => t5.some((t6) => t6.event_id === e3) ? t5.filter((e4) => e4.event_id !== a3) : t5.map((t6) => t6.event_id === a3 ? { ...t6, event_id: e3 } : t6));
+      }
+    } catch (e3) {
+      throw I((e4) => e4.filter((e5) => e5.event_id !== a3)), e3;
+    }
   }, [e2, z]), J = (0, c.useCallback)(async (t3, n2) => {
     let r3 = a2.find((e3) => e3.stateKey === t3);
     if (!r3?.eventId) return;
